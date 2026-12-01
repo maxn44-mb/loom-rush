@@ -1,0 +1,88 @@
+{
+  "device": "iPhone 18 Pro Simulator",
+  "method": "GameWorld final sentry, room 1 to 2. Scene membership and travel sampled on the courier action before removal. Distances in world units.",
+  "clears": {
+    "first": {
+      "launched": {
+        "rings": 0,
+        "yTravel": 0,
+        "lamps": 0,
+        "inScene": true,
+        "kills": 1,
+        "clears": 1,
+        "wingWidth": 9.99999999525535,
+        "state": "launched",
+        "alpha": 1,
+        "xTravel": 0,
+        "room": 2
+      },
+      "visible": {
+        "state": "visible",
+        "wingWidth": 9.99999999525535,
+        "room": 2,
+        "clears": 1,
+        "lamps": 0,
+        "alpha": 1,
+        "yTravel": 33.930046271328905,
+        "inScene": true,
+        "xTravel": 19.96197301001098,
+        "kills": 1,
+        "rings": 0
+      },
+      "finished": {
+        "state": "finished",
+        "wingWidth": 9.99999999525535,
+        "room": 2,
+        "clears": 1,
+        "lamps": 0,
+        "alpha": 0,
+        "yTravel": 64.00013360929727,
+        "inScene": true,
+        "xTravel": 40.000006168042844,
+        "kills": 1,
+        "rings": 0
+      }
+    },
+    "twelfth": {
+      "launched": {
+        "wingWidth": 9.99999999525535,
+        "lamps": 0,
+        "kills": 1,
+        "xTravel": 0,
+        "yTravel": 0,
+        "state": "launched",
+        "inScene": true,
+        "room": 2,
+        "clears": 1,
+        "alpha": 1,
+        "rings": 0
+      },
+      "visible": {
+        "inScene": true,
+        "state": "visible",
+        "alpha": 1,
+        "room": 2,
+        "wingWidth": 9.99999999525535,
+        "kills": 1,
+        "rings": 1,
+        "yTravel": 33.930046271328905,
+        "clears": 1,
+        "xTravel": 19.961966822989545,
+        "lamps": 1
+      },
+      "finished": {
+        "inScene": true,
+        "state": "finished",
+        "alpha": 0,
+        "room": 2,
+        "wingWidth": 9.99999999525535,
+        "kills": 1,
+        "rings": 1,
+        "yTravel": 64.00013360929727,
+        "clears": 1,
+        "xTravel": 39.99999379399997,
+        "lamps": 1
+      }
+    }
+  }
+}

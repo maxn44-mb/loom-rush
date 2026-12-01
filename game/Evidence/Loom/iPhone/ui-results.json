@@ -1,0 +1,60 @@
+{
+  "device": "iPhone 18 Pro simulator",
+  "os": "iOS 27.2",
+  "runs": [
+    {
+      "name": "full-scheme",
+      "passed": 9,
+      "failed": 3,
+      "scenarios": {
+        "InterfaceGalleryTests/testInterfaceGallery": "passed",
+        "PhysicalControlTests/testCoordinatePressesMoveAndJumpOnLiveRoom": "passed",
+        "PhysicalControlTests/testKeyboardPausesAndResumesAnActiveRoom": "passed",
+        "PhysicalControlTests/testRushRechargesAndOpeningHuntFlowsIntoRelay": "passed",
+        "PlayableHomeTests/testWalkThroughEntranceWithHeldThumbThenReturnToHome": "passed",
+        "RoomRushUITests/testFirstShiftTouchPauseAndColdResume": "passed",
+        "RoomRushUITests/testSettingsJournalDailyAndDebrief": "passed",
+        "RoomRushUITests/testUpgradeSelectionBellkeeperAndRotation": "passed",
+        "TouchZoneTests/testIndependentThumbsReachOppositeSidesTogether": "failed",
+        "TouchZoneTests/testOffSymbolHoldsThumbRollAndPause": "failed",
+        "ViewportTests/testRoomUsesEntireWindowAndKeepsLandingsAndControlsOnScreenAfterRotation": "passed",
+        "WorkbenchInteractionTests/testRackFreezesRoomAndRejectsOutsidePress": "failed"
+      }
+    },
+    {
+      "name": "corrected-native-gestures-and-visibility",
+      "passed": 5,
+      "failed": 0,
+      "scenarios": {
+        "PhysicalControlTests/testRushRechargesAndOpeningHuntFlowsIntoRelay": "passed",
+        "TouchZoneTests/testIndependentThumbsReachOppositeSidesTogether": "passed",
+        "TouchZoneTests/testOffSymbolHoldsThumbRollAndPause": "passed",
+        "ViewportTests/testRoomUsesEntireWindowAndKeepsLandingsAndControlsOnScreenAfterRotation": "passed",
+        "WorkbenchInteractionTests/testRackFreezesRoomAndRejectsOutsidePress": "passed"
+      }
+    },
+    {
+      "name": "cold-saved-draft-rotation",
+      "passed": 1,
+      "failed": 0,
+      "scenarios": {
+        "WorkbenchInteractionTests/testRackFreezesRoomAndRejectsOutsidePress": "passed"
+      }
+    }
+  ],
+  "latestScenarioResults": {
+    "InterfaceGalleryTests/testInterfaceGallery": "passed",
+    "PhysicalControlTests/testCoordinatePressesMoveAndJumpOnLiveRoom": "passed",
+    "PhysicalControlTests/testKeyboardPausesAndResumesAnActiveRoom": "passed",
+    "PhysicalControlTests/testRushRechargesAndOpeningHuntFlowsIntoRelay": "passed",
+    "PlayableHomeTests/testWalkThroughEntranceWithHeldThumbThenReturnToHome": "passed",
+    "RoomRushUITests/testFirstShiftTouchPauseAndColdResume": "passed",
+    "RoomRushUITests/testSettingsJournalDailyAndDebrief": "passed",
+    "RoomRushUITests/testUpgradeSelectionBellkeeperAndRotation": "passed",
+    "TouchZoneTests/testIndependentThumbsReachOppositeSidesTogether": "passed",
+    "TouchZoneTests/testOffSymbolHoldsThumbRollAndPause": "passed",
+    "ViewportTests/testRoomUsesEntireWindowAndKeepsLandingsAndControlsOnScreenAfterRotation": "passed",
+    "WorkbenchInteractionTests/testRackFreezesRoomAndRejectsOutsidePress": "passed"
+  },
+  "latestPassedCount": 12
+}

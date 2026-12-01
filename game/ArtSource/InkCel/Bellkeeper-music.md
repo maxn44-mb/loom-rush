@@ -1,0 +1,7 @@
+# The Crooked Peal
+
+The Bellkeeper has a three-part original suite, composed directly for Loom Rush. The opening takes two bars of 6/8 (2.60 seconds). A low D calls to A-flat and A, then short pizzicato notes accelerate into the fight. The 24-bar battle loop runs 31.20 seconds. A more sustained middle section opens up the harmony before the original phrase returns with a low countervoice. The nine-eighth-note release (1.95 seconds) settles the same three pitches into D major as the bell falls silent.
+
+The standard arrangement uses muted brass, mechanical plucks, a pitched bass and brushed percussion. The chamber arrangement gives the melody to a sustained reed, with pizzicato responses and a softer leather-drum accent. Both use the same form, tempo and downbeats. There are no sample libraries, recordings or external musical sources.
+
+Run `python3 ArtSource/compose_belfry.py` on macOS to synthesize both arrangements. The shared additive synthesizer writes 22.05 kHz stereo PCM. AudioToolbox encodes the chamber edition as AAC. The original entry and victory sound effects in `ArtSource/compose.py` share the D–A-flat–A tuning. They remain audible independently through the Effects preference. `ArtSource/check_audio.swift` decodes every score and cue, checks both editions’ timings, their crescendos, the loop joins, warning-to-score levels and the mixed peak through an offline AVAudioEngine.

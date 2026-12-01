@@ -1,0 +1,56 @@
+{
+  "method": "Offline source-pixel composites and SpriteKit projection bounds, independent of simulator capture.",
+  "neutralMaximumRGBAErrorOf255": {
+    "brass": 0,
+    "grove": 0,
+    "kiln": 0,
+    "nave": 0,
+    "conservatory": 0
+  },
+  "viewportPoints": [
+    [
+      375,
+      667
+    ],
+    [
+      667,
+      375
+    ],
+    [
+      402,
+      874
+    ],
+    [
+      874,
+      402
+    ],
+    [
+      669,
+      951
+    ],
+    [
+      951,
+      669
+    ],
+    [
+      820,
+      1180
+    ],
+    [
+      1180,
+      820
+    ],
+    [
+      640,
+      640
+    ]
+  ],
+  "sourceBoundsChecks": 6480,
+  "inputs": "Nine tilt combinations and both signed envelope extremes (including the 2x DEBUG multiplier clamp). Castle adds three deck heights, three player positions and four camera contributions. Arrival adds three scripted pans.",
+  "minimumCoverageMarginPoints": {
+    "district": 1.0,
+    "castle": 1.15031,
+    "arrival": 1.0
+  },
+  "exposedCanvasEdges": 0
+}

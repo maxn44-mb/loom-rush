@@ -1,0 +1,11 @@
+{
+  "outerFramebufferPixels": [
+    2034,
+    1398
+  ],
+  "scale": 3,
+  "titleLetteringShiftPixels": 126,
+  "titleLetteringShiftPoints": 42.0,
+  "normalizedCorrelation": 0.99999,
+  "method": "Matched the same printed title region at the same vertical position in the two port 1 captures."
+}

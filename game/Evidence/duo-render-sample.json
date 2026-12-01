@@ -1,0 +1,40 @@
+{
+  "appOS": "Version 27.2 (Build 24B91016s)",
+  "biome": "kiln",
+  "build": "Debug",
+  "callbackIntervalsMs": {
+    "max": 16.666666670062114,
+    "p50": 16.666666666424135,
+    "p95": 16.666666670062114,
+    "p99": 16.666666670062114
+  },
+  "callbacks": 480,
+  "conditions": "Open iPhone Duo, iOS 27.2 simulator. Debug, room 23. iPhone 18 Pro and iPad simulator shutdown requested before this sample.",
+  "device": "iPhone Duo",
+  "durationSeconds": 8,
+  "footprintMiB": {
+    "end": 22.22113037109375,
+    "sampledPeak": 22.39300537109375,
+    "start": 22.29925537109375
+  },
+  "intervalsOver33_4ms": 0,
+  "meanCallbacksPerSecond": 60,
+  "peakCounts": {
+    "effectNodes": 11,
+    "enemies": 9,
+    "shots": 7
+  },
+  "playfieldPoints": [
+    951,
+    576
+  ],
+  "requestedRefreshHz": 60,
+  "room": 23,
+  "updateWorkMs": {
+    "max": 1.6993333301797975,
+    "p50": 0.410333330364665,
+    "p95": 0.6502500000351574,
+    "p99": 0.8001666683412623
+  },
+  "warmupSeconds": 1
+}

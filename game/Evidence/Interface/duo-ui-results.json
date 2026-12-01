@@ -1,0 +1,52 @@
+{
+  "devicesAndConfigurations" : [
+    {
+      "device" : {
+        "architecture" : "arm64",
+        "deviceId" : "C7096FA2-16AC-4688-9850-02A6268D626F",
+        "deviceName" : "iPhone Duo",
+        "modelName" : "iPhone",
+        "osBuildNumber" : "24B91016s",
+        "osVersion" : "27.2",
+        "platform" : "iOS Simulator"
+      },
+      "expectedFailures" : 0,
+      "failedTests" : 1,
+      "passedTests" : 7,
+      "skippedTests" : 0,
+      "testPlanConfiguration" : {
+        "configurationId" : "1",
+        "configurationName" : "Test Scheme Action"
+      }
+    }
+  ],
+  "environmentDescription" : "RoomRush · Built with macOS 27.3",
+  "expectedFailures" : 0,
+  "failedTests" : 1,
+  "finishTime" : 1795997305.095,
+  "passedTests" : 7,
+  "result" : "Failed",
+  "runtimeWarnings" : [
+
+  ],
+  "skippedTests" : 0,
+  "startTime" : 1795996903.33,
+  "statistics" : [
+
+  ],
+  "testFailures" : [
+    {
+      "failureText" : "XCTAssertTrue failed",
+      "targetName" : "RoomRushUITests",
+      "testIdentifier" : 3,
+      "testIdentifierString" : "PhysicalControlTests/testKeyboardPausesAndResumesAnActiveRoom()",
+      "testIdentifierURL" : "test://com.apple.xcode/RoomRush/RoomRushUITests/PhysicalControlTests/testKeyboardPausesAndResumesAnActiveRoom",
+      "testName" : "testKeyboardPausesAndResumesAnActiveRoom()"
+    }
+  ],
+  "title" : "Test - RoomRush",
+  "topInsights" : [
+
+  ],
+  "totalTestCount" : 8
+}

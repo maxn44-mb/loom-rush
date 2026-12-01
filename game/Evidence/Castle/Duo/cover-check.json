@@ -1,0 +1,33 @@
+{
+  "target": "iPhone Duo simulator, iOS 27.2",
+  "scenario": "Opened the restored Entrance Hall, changed the running simulator to Closed in Device Hub, then selected Open without relaunching the app.",
+  "launchArguments": [
+    "-qa",
+    "-fresh",
+    "-restored",
+    "-frame-sample"
+  ],
+  "cover": {
+    "display": 1,
+    "framebufferPixels": [
+      1398,
+      2034
+    ],
+    "appPID": 72186,
+    "screenshot": "restored-hall-cover.jpg"
+  },
+  "reopened": {
+    "display": 3,
+    "framebufferPixels": [
+      2853,
+      2007
+    ],
+    "appPID": 72186
+  },
+  "observedInBoth": [
+    "Loom beside the open Sanctuary arch",
+    "Lit moth rose, reading lamp and bronze bell",
+    "Arcade threshold and four touch-control glyphs visible"
+  ],
+  "finalPose": "Open"
+}

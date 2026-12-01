@@ -1,0 +1,217 @@
+{
+  "hardware": "iPhone Duo unfolded, 951 x 669 pt, 2853 x 2007 physical screenshot pixels",
+  "configuration": "Development build -O with DEBUG sampling, same local project, compiler flags, isolated bundle and device. The candidate incorporates the latest shared checkout and changes the opening matte. Standard uses hardware fused motion. Each fresh process starts from the recorded cinematic bookmark. The sampler waits 1 second and measures 8 seconds. The pointed-arch transition runs at 21.85 through 24.00 seconds. The 4-second bookmark serves as a same-scene control before the transition.",
+  "baseline": "Dynamic SKShapeNode with a newly built inverse path each frame inside SKCropNode.",
+  "candidate": "Analytic inverse of the same two quadratic curves on a fixed viewport-sized SKSpriteNode matte inside SKCropNode. Bounds remain fixed as the opening expands.",
+  "referenceFirstThresholdSample": "physical-6-arrival-standard.json",
+  "runs": {
+    "baseline": [
+      {
+        "openingBookmarkSeconds": 16,
+        "durationSeconds": 8.000602416694164,
+        "callbacks": 960,
+        "meanCallbacksPerSecond": 119.99096442998481,
+        "callbackIntervalsMs": {
+          "max": 8.523999946191907,
+          "p50": 8.33400001283735,
+          "p95": 8.369833347387612,
+          "p99": 8.40337498812005
+        },
+        "updateWorkMs": {
+          "max": 0.3133332938887179,
+          "p50": 0.03512500552460551,
+          "p95": 0.0588749535381794,
+          "p99": 0.10366667993366718
+        },
+        "footprintMiB": {
+          "end": 320.48626708984375,
+          "sampledPeak": 328.98631286621094,
+          "start": 203.34557342529297
+        },
+        "estimatedMissedCallbacksVsRequestedRate": 0,
+        "thermalState": 0,
+        "lowPowerMode": false,
+        "observedSensorHz": 99.86634641226152,
+        "reducedMotion": false,
+        "displayMaximumHz": 120
+      },
+      {
+        "openingBookmarkSeconds": 4,
+        "durationSeconds": 8.000649249996059,
+        "callbacks": 960,
+        "meanCallbacksPerSecond": 119.9902620403554,
+        "callbackIntervalsMs": {
+          "max": 8.757750038057566,
+          "p50": 8.333291683811694,
+          "p95": 8.385416644159704,
+          "p99": 8.414583338890225
+        },
+        "updateWorkMs": {
+          "max": 1.5741667011752725,
+          "p50": 0.044916640035808086,
+          "p95": 0.07095834007486701,
+          "p99": 0.09004166349768639
+        },
+        "footprintMiB": {
+          "end": 139.26740264892578,
+          "sampledPeak": 178.61115264892578,
+          "start": 178.61115264892578
+        },
+        "estimatedMissedCallbacksVsRequestedRate": 0,
+        "thermalState": 0,
+        "lowPowerMode": false,
+        "observedSensorHz": 99.86502790784475,
+        "reducedMotion": false,
+        "displayMaximumHz": 120
+      },
+      {
+        "openingBookmarkSeconds": 16,
+        "durationSeconds": 8.000693250040058,
+        "callbacks": 960,
+        "meanCallbacksPerSecond": 119.98960215043783,
+        "callbackIntervalsMs": {
+          "max": 8.45570833189413,
+          "p50": 8.333874982781708,
+          "p95": 8.378625032491982,
+          "p99": 8.412124996539205
+        },
+        "updateWorkMs": {
+          "max": 0.30770833836868405,
+          "p50": 0.03866665065288544,
+          "p95": 0.07604167331010103,
+          "p99": 0.12224999954923987
+        },
+        "footprintMiB": {
+          "end": 319.72059631347656,
+          "sampledPeak": 320.72059631347656,
+          "start": 178.03302764892578
+        },
+        "estimatedMissedCallbacksVsRequestedRate": 0,
+        "thermalState": 0,
+        "lowPowerMode": false,
+        "observedSensorHz": 99.86417991215176,
+        "reducedMotion": false,
+        "displayMaximumHz": 120
+      }
+    ],
+    "candidate": [
+      {
+        "openingBookmarkSeconds": 16,
+        "durationSeconds": 8.000668749969918,
+        "callbacks": 960,
+        "meanCallbacksPerSecond": 119.98996958893086,
+        "callbackIntervalsMs": {
+          "max": 8.437749987933785,
+          "p50": 8.33433330990374,
+          "p95": 8.380874991416931,
+          "p99": 8.405000029597431
+        },
+        "updateWorkMs": {
+          "max": 0.3524583298712969,
+          "p50": 0.035999983083456755,
+          "p95": 0.0543333007954061,
+          "p99": 0.07883337093517184
+        },
+        "footprintMiB": {
+          "end": 178.00180053710938,
+          "sampledPeak": 183.23617553710938,
+          "start": 176.81427764892578
+        },
+        "estimatedMissedCallbacksVsRequestedRate": 0,
+        "thermalState": 0,
+        "lowPowerMode": false,
+        "observedSensorHz": 99.8651642746639,
+        "reducedMotion": false,
+        "displayMaximumHz": 120
+      },
+      {
+        "openingBookmarkSeconds": 4,
+        "durationSeconds": 8.00062841665931,
+        "callbacks": 960,
+        "meanCallbacksPerSecond": 119.99057449050375,
+        "callbackIntervalsMs": {
+          "max": 8.472208341117948,
+          "p50": 8.333833306096494,
+          "p95": 8.373000018764287,
+          "p99": 8.406416629441082
+        },
+        "updateWorkMs": {
+          "max": 0.2026250003837049,
+          "p50": 0.03524997737258673,
+          "p95": 0.048291636630892754,
+          "p99": 0.07437501335516572
+        },
+        "footprintMiB": {
+          "end": 139.20492553710938,
+          "sampledPeak": 176.67367553710938,
+          "start": 176.54867553710938
+        },
+        "estimatedMissedCallbacksVsRequestedRate": 0,
+        "thermalState": 0,
+        "lowPowerMode": false,
+        "observedSensorHz": 99.86535849087399,
+        "reducedMotion": false,
+        "displayMaximumHz": 120
+      },
+      {
+        "openingBookmarkSeconds": 16,
+        "durationSeconds": 8.00064383330755,
+        "callbacks": 958,
+        "meanCallbacksPerSecond": 119.74036339572348,
+        "callbackIntervalsMs": {
+          "max": 24.974833359010518,
+          "p50": 8.333958336152136,
+          "p95": 8.378833357710391,
+          "p99": 8.411916671320796
+        },
+        "updateWorkMs": {
+          "max": 0.40541664930060506,
+          "p50": 0.03683334216475487,
+          "p95": 0.05383329698815942,
+          "p99": 0.06866664625704288
+        },
+        "footprintMiB": {
+          "end": 177.92369842529297,
+          "sampledPeak": 201.32992553710938,
+          "start": 201.32992553710938
+        },
+        "estimatedMissedCallbacksVsRequestedRate": 2,
+        "thermalState": 0,
+        "lowPowerMode": false,
+        "observedSensorHz": 99.86604404799824,
+        "reducedMotion": false,
+        "displayMaximumHz": 120
+      }
+    ]
+  },
+  "frozenVisualComparison": {
+    "method": "Byte-channel comparison of matched physical display screenshots at fixed playhead positions with tilt disabled. All pixels included; 8 refers to eight levels on a 0\u2013255 single-channel scale.",
+    "timesInSeconds": {
+      "22.45": {
+        "pixels": 5725971,
+        "identicalFraction": 0.9971697376741866,
+        "fractionWithChannelDifferenceOver8": 0.00010443643532249814,
+        "meanMaxChannelDifference": 0.0061338068250782266,
+        "baselinePNG_SHA256": "4f098157f6682168cf5d6b2412fd0e54644c583242c432a1568aa05ef009e57f",
+        "candidatePNG_SHA256": "3b99c63b3ae62bd4bf8256b4bdb758d31c4e868ff95e9ca58e5f93ea4f0870d6"
+      },
+      "22.9": {
+        "pixels": 5725971,
+        "identicalFraction": 0.9315548402183664,
+        "fractionWithChannelDifferenceOver8": 0.003938895254621443,
+        "meanMaxChannelDifference": 0.184387591205055,
+        "baselinePNG_SHA256": "b91b94d52d07e40127a98c0d98df2d003f20eec8099ae6afed021792aac59c07",
+        "candidatePNG_SHA256": "bb8e8a490ecf580c58a4807619089566b694297daccd058bfe42408062b82978"
+      },
+      "23.35": {
+        "pixels": 5725971,
+        "identicalFraction": 1.0,
+        "fractionWithChannelDifferenceOver8": 0.0,
+        "meanMaxChannelDifference": 0.0,
+        "baselinePNG_SHA256": "b2b006568026928a48c64cd99dc8404e6da28cd894bbb64f628a17e8f8246af4",
+        "candidatePNG_SHA256": "b2b006568026928a48c64cd99dc8404e6da28cd894bbb64f628a17e8f8246af4"
+      }
+    }
+  },
+  "interpretation": "The original 74.93 ms callback was not reproduced on either baseline repeat. Replacing the changing path lowered both crossing sampled peaks and end footprints on this device. One candidate run had a 24.97 ms callback; the two repeated crossings do not establish a worst-case hitch bound."
+}

@@ -1,0 +1,6 @@
+Test Case '-[RoomRushUITests.CastleTests testFirstArrivalLandsInPlayableHallAndCompletionSurvivesRelaunch]' started.
+/Users/maxnichols/Desktop/roomrush/Builds/FireflyBuild7Source/UITests/CastleTests.swift:18: error: -[RoomRushUITests.CastleTests testFirstArrivalLandsInPlayableHallAndCompletionSurvivesRelaunch] : Failed to get screenshot: Timed out while requesting screenshot.
+Test Case '-[RoomRushUITests.CastleTests testFirstArrivalLandsInPlayableHallAndCompletionSurvivesRelaunch]' failed (752.434 seconds).
+	 Executed 1 test, with 1 failure (0 unexpected) in 752.434 (752.462) seconds
+	 Executed 1 test, with 1 failure (0 unexpected) in 752.434 (752.469) seconds
+	 Executed 1 test, with 1 failure (0 unexpected) in 752.434 (752.485) seconds

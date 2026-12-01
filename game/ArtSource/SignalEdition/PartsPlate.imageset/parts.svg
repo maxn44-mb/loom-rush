@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="336" viewBox="0 0 720 336">
+<title>Room Rush. Fifteen fittings for a lampkeeper's tools.</title>
+<!-- Each 144 by 112 plate is drawn as a separate profile, with four solid printing inks. -->
+<g fill="#ead9b6" stroke="#192a32" stroke-width="2.1" stroke-linejoin="round" stroke-linecap="round">
+<!-- Silk Spring: a turned spring, seen obliquely between drilled end plates. -->
+<g transform="translate(0 0) rotate(17 72 55)">
+<ellipse cx="71" cy="92" rx="23" ry="5" fill="#192a32" stroke="none"/>
+<path d="M44 83 Q42 77 69 74 Q96 70 100 78 L98 84 Q90 91 67 92 Q45 94 44 87Z" fill="#c69957"/>
+<ellipse cx="71" cy="80" rx="27" ry="7"/><ellipse cx="72" cy="79" rx="13" ry="3" fill="#192a32"/>
+<path d="M59 77V26L74 22L81 26V77Z" fill="#54777b"/>
+<path d="M54 71C52 78 95 74 93 64 C91 55 50 66 51 56 C51 47 96 53 93 44 C90 35 50 46 51 36 C52 28 93 35 93 24" fill="none" stroke-width="9"/>
+<path d="M54 70C54 74 92 70 90 64 C88 60 50 65 54 55 C58 49 93 51 90 44 C85 39 50 45 54 35 C58 29 91 31 90 25" fill="none" stroke="#c69b58" stroke-width="4"/>
+<ellipse cx="71" cy="22" rx="25" ry="7" fill="#c69957"/><ellipse cx="71" cy="20" rx="23" ry="6"/><ellipse cx="71" cy="20" rx="11" ry="2.7" fill="#192a32"/>
+</g>
+<!-- Blast Sole: forged boot cleat with a bellows and two impact studs. -->
+<g transform="translate(144)">
+<path d="M21 61L45 51L55 26L76 19L85 50L111 57L124 68L118 77L41 96L17 79Z" fill="#192a32"/>
+<path d="M19 65L43 57L51 61L46 68L32 73ZM49 59L58 31L74 25L80 50L65 62Z" fill="#54777b"/>
+<path d="M53 46L71 40M55 38L70 33M51 52L74 46" stroke="#ead9b6" stroke-width="2"/>
+<path d="M22 68L41 79L112 60L121 68L42 89L20 76Z" fill="#c69957"/>
+<path d="M32 72L42 75L108 58M51 76L57 80M62 73L68 77M74 70L80 74M85 67L91 71" fill="none"/>
+<path d="M29 82L35 92L42 93V87M86 78L91 87L100 83V75" fill="#bd563c"/>
+<circle cx="65" cy="56" r="6" fill="#c69957"/><circle cx="65" cy="56" r="2.4" fill="#192a32"/>
+</g>
+<!-- Arc Spool: bobbin wrapped in wire with bent fork terminals. -->
+<g transform="translate(288) rotate(-20 72 58)">
+<path d="M48 31H91V83H48Z" fill="#54777b"/>
+<path d="M43 29Q70 17 98 28V34Q77 44 44 36Z" fill="#c69957"/><ellipse cx="71" cy="28" rx="27" ry="7"/><ellipse cx="71" cy="28" rx="11" ry="3" fill="#192a32"/>
+<path d="M49 39Q71 47 91 38M49 46Q71 54 91 45M49 53Q71 61 91 52M49 60Q71 68 91 59M49 67Q71 75 91 66M49 74Q71 82 91 73" fill="none" stroke-width="3.1"/>
+<path d="M51 40Q58 43 66 43M51 47L66 50M51 54L66 57M51 61L66 64M51 68L66 71M51 75L66 78" stroke="#ead9b6" fill="none"/>
+<path d="M43 76Q66 88 96 75V85Q72 96 43 84Z" fill="#c69957"/>
+<path d="M71 24V11L78 7M47 61L31 65L28 55L19 57M96 82L107 89L116 85" fill="none" stroke-width="3.6"/>
+</g>
+<!-- Halo Mote: perforated gimbal with a freely turning caged bead. -->
+<g transform="translate(432)">
+<path d="M37 80C16 61 54 22 86 18C108 16 117 31 108 50C95 78 54 96 37 80Z" fill="#c69957"/>
+<path d="M42 75C27 60 60 28 87 25C104 23 107 34 100 48C89 70 56 86 42 75Z" fill="#efe3c7"/>
+<path d="M39 35C53 18 91 38 102 66C110 83 103 92 90 91C66 88 32 56 39 35Z" fill="none" stroke-width="6"/>
+<path d="M42 34C52 23 88 39 100 67C107 83 101 89 92 88" fill="none" stroke="#54777b" stroke-width="3"/>
+<circle cx="72" cy="55" r="14" fill="#bd563c"/><path d="M62 53Q66 41 77 45" fill="none" stroke="#ead9b6" stroke-width="2.8"/>
+<path d="M48 76L51 79M56 76L57 80M87 30L90 24M94 32L98 28" fill="none"/>
+<circle cx="37" cy="69" r="5" fill="#192a32"/><circle cx="98" cy="36" r="4" fill="#c69957"/>
+</g>
+<!-- Forked Wick: bifurcated nozzle keyed into a brass ferrule. -->
+<g transform="translate(576)">
+<path d="M34 84L52 68L60 69L79 49L78 38L97 13L88 42L91 45L116 27L99 53L89 56L70 75L69 83L46 100Z" fill="#192a32"/>
+<path d="M40 83L55 70L66 80L47 94Z" fill="#c69957"/><path d="M44 82L52 88M48 78L56 84M52 74L60 80"/>
+<path d="M61 67L80 47L85 48L68 72Z" fill="#54777b"/><path d="M80 41L89 26L85 42ZM91 50L105 40L98 50Z" fill="#c69957"/>
+<path d="M39 89L30 98M44 94L38 102" stroke-width="3"/>
+</g>
+<!-- Glasswing: segmented leaded-glass insect wing, with a pivot. -->
+<g transform="translate(0 112)">
+<path d="M30 82C38 62 55 25 107 11C122 10 117 31 106 48C89 74 59 77 40 86L34 96L25 93Z" fill="#54777b"/>
+<path d="M35 82L108 17Q95 35 77 47L57 53ZM42 79L67 58L90 50L77 64ZM65 46L74 30L99 18Z" fill="#ead9b6"/>
+<path d="M77 49L110 24L104 39L94 47ZM39 81L67 64L57 75Z" fill="#c69957"/>
+<path d="M42 80Q77 46 110 18M47 67L54 46M53 74L78 68" fill="none"/>
+<ellipse cx="35" cy="86" rx="9" ry="8" fill="#c69957"/><circle cx="35" cy="86" r="3" fill="#192a32"/>
+</g>
+<!-- Pollen Lure: open horseshoe with turned end shoes and pollen grains. -->
+<g transform="translate(144 112) rotate(-20 70 56)">
+<path d="M37 30H53V61Q53 77 68 77Q85 77 85 61V30H104V63Q104 94 70 96Q35 94 35 63Z" fill="#192a32"/>
+<path d="M33 26H51V59Q51 76 67 76Q84 76 84 59V26H102V61Q101 88 69 91Q34 91 33 60Z" fill="#bd563c"/>
+<path d="M34 25H52V42H34ZM84 25H102V42H84Z" fill="#c69957"/><path d="M38 60Q39 76 47 80M88 46V59" fill="none" stroke="#ead9b6" stroke-width="2.5"/>
+<path d="M56 73L61 81M63 76L67 85M71 76L74 84M78 73L81 81"/>
+<path d="M53 14L57 10L61 14L57 18ZM69 35L73 30L77 35L73 40ZM81 14L84 10L87 14L84 18Z" fill="#c69957"/>
+</g>
+<!-- Hot Filament: angled glass lamp, coiled element and threaded socket. -->
+<g transform="translate(288 112) rotate(23 72 55)">
+<path d="M58 69C57 56 43 47 45 32C46 16 59 10 72 10C92 10 103 23 99 39C96 51 84 57 84 69Z" fill="#91a5a0"/>
+<path d="M54 33Q54 19 66 16M53 40L56 46" fill="none" stroke="#f2e5c8" stroke-width="3"/>
+<path d="M63 66L57 40L65 45L67 33L72 45L77 33L79 45L87 37L79 66" fill="none" stroke="#973e2c" stroke-width="2.7"/>
+<path d="M56 65H86V73L82 85L76 92H66L59 84Z" fill="#c69957"/><path d="M58 72L84 69M59 78L83 74M61 83L81 79M65 89L78 85"/>
+</g>
+<!-- Shell Ward: domed escutcheon. -->
+<g transform="translate(432 112) rotate(12 72 54)">
+<path d="M71 10L104 27L103 56Q98 75 76 95Q55 86 43 69Q36 52 39 31Z" fill="#192a32"/>
+<path d="M69 10L100 25L98 54Q92 75 72 89Q48 76 41 56L38 29Z" fill="#c69957"/>
+<path d="M69 18L92 29L90 52Q83 71 71 79Q52 68 47 52L46 34Z" fill="#54777b"/>
+<path d="M68 25Q50 49 70 73M69 24Q64 50 71 72M70 24Q87 49 72 72M70 26Q75 45 72 68" fill="none" stroke="#e1d3b1" stroke-width="2"/>
+<circle cx="69" cy="17" r="2" fill="#192a32"/><circle cx="44" cy="32" r="2"/><circle cx="93" cy="28" r="2"/><circle cx="72" cy="82" r="2"/>
+</g>
+<!-- Bank Shot: triangular brass deflector with visible fixing screws. -->
+<g transform="translate(576 112)">
+<path d="M22 77L48 65L87 14L115 35L100 83L52 96Z" fill="#192a32"/>
+<path d="M23 73L52 64L86 16L111 34L95 78L52 89Z" fill="#c69957"/>
+<path d="M41 74L58 68L86 29L98 37L86 70L54 81Z" fill="#54777b"/>
+<path d="M57 73L85 43L79 64Z" fill="#ead9b6"/>
+<path d="M95 25L98 30M98 28L101 33M101 31L104 36M29 75L46 85" fill="none"/>
+<circle cx="85" cy="24" r="2.8"/><circle cx="92" cy="75" r="3"/><circle cx="51" cy="84" r="2.5"/>
+</g>
+<!-- Briar Crown: woven thorny iron with elongated spurs. -->
+<g transform="translate(0 224)">
+<path d="M24 54L39 64L42 79Q70 98 105 76L111 56L123 39L107 47L107 31L97 54L85 64L83 26L73 43L67 12L60 49L47 36L52 63L37 49L21 34Z" fill="#192a32"/>
+<path d="M30 48L47 64L64 72L62 55L68 34L73 51L81 48L80 70L96 62L104 53L100 73Q72 86 46 75L42 63Z" fill="#a95542"/>
+<path d="M42 70Q69 85 102 68L99 76Q74 94 45 79Z" fill="#c69957"/>
+<path d="M49 74L56 80M59 77L65 84M73 78L78 83M85 76L90 81"/>
+</g>
+<!-- Ash Bloom: five folded ignition leaves on an armoured seedpod. -->
+<g transform="translate(144 224)">
+<path d="M62 68Q39 70 27 48L51 49Q39 31 41 17Q53 21 63 39L66 9Q82 19 83 40L103 20Q111 38 95 55L117 51Q104 72 84 75L73 95L62 90Z" fill="#192a32"/>
+<path d="M65 57Q46 41 44 24Q58 33 65 48ZM73 54Q68 37 70 18Q80 29 78 46ZM82 58Q93 37 103 27Q103 42 93 53ZM59 62Q46 62 33 51L49 53ZM91 63L106 57L97 66Z" fill="#bd563c"/>
+<path d="M59 67Q68 61 81 63L86 71L77 88L65 91L58 79Z" fill="#c69957"/><path d="M61 73L80 68M63 79L81 73M66 84L78 79"/>
+</g>
+<!-- Heart Glass: stopper, cut facets and a deep red reservoir. -->
+<g transform="translate(288 224) rotate(-13 72 55)">
+<path d="M64 28L63 16L80 14L82 26L86 34C102 29 112 43 106 57Q101 72 73 95Q43 78 36 58C31 41 43 30 59 36Z" fill="#192a32"/>
+<path d="M61 37L66 28L80 27L84 37Q97 31 103 44Q105 53 97 66L74 87L46 67Q33 48 45 40Q50 36 61 41Z" fill="#bd563c"/>
+<path d="M42 47L54 41L60 48L49 60Z" fill="#ead9b6"/><path d="M57 45L71 37L84 44L73 55ZM53 63L69 80L66 60Z" fill="#dca978"/>
+<path d="M74 80L76 55L93 42L93 58Z" fill="none"/><path d="M63 19L81 17L82 26L64 29Z" fill="#c69957"/><path d="M66 20L68 26M71 19L73 25M77 18L79 24"/>
+</g>
+<!-- Pollen Cache: shuttered field tin with its clasp sprung open. -->
+<g transform="translate(432 224)">
+<path d="M26 48L34 25L80 12L101 35L113 48V77L68 96L27 79Z" fill="#192a32"/>
+<path d="M29 46L36 28L79 16L98 35L69 50Z" fill="#54777b"/><path d="M39 31L77 21L86 31L64 42L35 43Z" fill="#192a32"/>
+<path d="M33 49L71 36L107 50L67 66Z" fill="#c69957"/>
+<path d="M40 49L46 42L52 49L46 54ZM55 48L62 39L69 47L62 54ZM72 49L78 42L85 49L78 56ZM56 55L62 49L68 55L62 60Z" fill="#f0cf80"/>
+<path d="M29 50L67 66V89L30 76Z" fill="#54777b"/><path d="M68 66L109 51V74L68 90Z" fill="#c69957"/>
+<path d="M35 59L58 68M35 63L58 72M35 67L58 76M82 65L90 62L90 69L82 72Z" fill="none"/>
+</g>
+<!-- Quick Match: a small packet of signal matches in a metal striker. -->
+<g transform="translate(576 224) rotate(-22 72 60)">
+<path d="M45 93L42 52L58 49L55 24L60 17L66 22L67 47L75 44L78 15L84 11L89 19L84 46L96 43L100 84L56 98Z" fill="#192a32"/>
+<path d="M58 27L64 25L66 51L60 53ZM78 24L85 22L80 49L75 49Z" fill="#c69957"/>
+<path d="M55 22Q55 13 60 13Q66 14 66 21Q65 26 61 27Q55 27 55 22ZM79 17Q80 9 85 9Q91 11 89 19Q88 23 83 23Q78 21 79 17Z" fill="#bd563c"/>
+<path d="M44 53L56 59L97 46L99 80L57 94L46 88Z" fill="#c69957"/>
+<path d="M58 64L93 53L94 72L59 83Z" fill="#54777b"/><path d="M61 74L68 62M67 75L75 60M74 73L82 57M81 70L89 56" stroke="#ead9b6" stroke-width="1.4"/>
+</g>
+</g></svg>

@@ -1,0 +1,73 @@
+{
+  "platform": "iOS 27.2 iPhone Duo simulator",
+  "build": 4,
+  "source": "Device Hub pose controls and focused host keyboard; simctl io screenshots of the named active display. JPEG files use a 1380-pixel long edge.",
+  "frames": [
+    {
+      "file": "home-cover.jpg",
+      "screenID": 1,
+      "framebufferPixels": [
+        1398,
+        2034
+      ],
+      "viewPoints": [
+        466,
+        678
+      ]
+    },
+    {
+      "file": "relay-open.jpg",
+      "screenID": 3,
+      "framebufferPixels": [
+        2853,
+        2007
+      ],
+      "viewPoints": [
+        951,
+        669
+      ]
+    },
+    {
+      "file": "relay-refolded.jpg",
+      "screenID": 1,
+      "framebufferPixels": [
+        1398,
+        2034
+      ],
+      "viewPoints": [
+        466,
+        678
+      ]
+    }
+  ],
+  "sequence": [
+    "Fresh home on cover",
+    "Launch room 2 relay on cover",
+    "Open device while room is running",
+    "Press P in the compact game preview",
+    "Press P again",
+    "Close device while room is running"
+  ],
+  "keyboard": {
+    "afterFirstP": "Pause actions included Resume, Restart and Save & return.",
+    "afterSecondP": "Room 2 HUD and Pause game returned."
+  },
+  "roomSamples": [
+    {
+      "pose": "open",
+      "room": 2,
+      "hearts": 4,
+      "lampsLit": 0,
+      "lampsRequired": 3,
+      "simulationSeconds": 22.67
+    },
+    {
+      "pose": "refolded",
+      "room": 2,
+      "hearts": 4,
+      "lampsLit": 0,
+      "lampsRequired": 3,
+      "simulationSeconds": 55.5
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "devicesAndConfigurations" : [
+    {
+      "device" : {
+        "architecture" : "arm64",
+        "deviceId" : "C39F3601-6A93-48C6-A862-ED4B3ED920AD",
+        "deviceName" : "Loom Ink Cel Studio Duo",
+        "modelName" : "iPhone",
+        "osBuildNumber" : "24B91016s",
+        "osVersion" : "27.2",
+        "platform" : "iOS Simulator"
+      },
+      "expectedFailures" : 0,
+      "failedTests" : 0,
+      "passedTests" : 3,
+      "skippedTests" : 0,
+      "testPlanConfiguration" : {
+        "configurationId" : "1",
+        "configurationName" : "Test Scheme Action"
+      }
+    }
+  ],
+  "environmentDescription" : "RoomRush · Built with macOS 27.3",
+  "expectedFailures" : 0,
+  "failedTests" : 0,
+  "finishTime" : 1796048945.09,
+  "passedTests" : 3,
+  "result" : "Passed",
+  "runtimeWarnings" : [
+
+  ],
+  "skippedTests" : 0,
+  "startTime" : 1796048489.973,
+  "statistics" : [
+
+  ],
+  "testFailures" : [
+
+  ],
+  "title" : "Test - RoomRush",
+  "topInsights" : [
+
+  ],
+  "totalTestCount" : 3
+}

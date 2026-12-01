@@ -1,0 +1,52 @@
+{
+  "device": "B7DFAF1B-5FBB-4B35-95AE-7818ACDAFC4F",
+  "model": "iPhone 17e",
+  "runtime": "iOS 27.0",
+  "app": "games.lumenworks.roomrush.lanterncheck",
+  "events": [
+    {
+      "event": "bossIntro",
+      "room": 6,
+      "combatSeconds": 0.0,
+      "position": [
+        160.0,
+        154.0
+      ],
+      "pollen": 0,
+      "bells": 0
+    },
+    {
+      "event": "bossReady",
+      "room": 6,
+      "combatSeconds": 0.049999999999999996,
+      "position": [
+        160.0,
+        154.0
+      ],
+      "pollen": 0,
+      "bells": 0
+    },
+    {
+      "event": "bossDefeat",
+      "room": 6,
+      "combatSeconds": 4.016666666666656,
+      "position": [
+        245.59090655155381,
+        167.90473780432
+      ],
+      "pollen": 0,
+      "bells": 1
+    },
+    {
+      "event": "roomClear",
+      "room": 6,
+      "combatSeconds": 4.633333333333353,
+      "position": [
+        297.25,
+        13.0
+      ],
+      "pollen": 9,
+      "bells": 1
+    }
+  ]
+}

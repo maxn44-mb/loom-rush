@@ -1,0 +1,288 @@
+{
+  "method": "Live SpriteKit update callback cadence and wall time inside RushStage.update on iPad Pro 11-inch (M5), iPadOS 27.2 simulator. DEBUG, one second warmup, eight seconds of play per sample. Footprint uses task_vm_info.phys_footprint sampled every 30 updates and at the boundaries. Scene seed 54. Player idle. Peak object counts are rendered scenario counts.",
+  "diagnosis": "A separate 12-second stack sample of the Room Rush process at 3 ms intervals captured 41 stacks in the SpriteKit update callback. 36 of those traversed GCController.current and 23 traversed LoadGameControllerUIFramework. Controller discovery now uses an asynchronous notification-driven cache. Small combat sheets are preloaded at stage construction.",
+  "conditions": "Alternate device UI tests had finished before the timing series. Other simulator and build activity varied during development. Simulator callback timing does not establish physical-device frame rate, GPU presentation latency, battery consumption or thermal behaviour. The stack-sampling run is excluded from timing measurements.",
+  "reproduce": "Run a Debug simulator build with launch arguments -qa -fresh -room 23 -frame-sample (use room 6 for the boss). After one second of warmup and eight seconds of play, read Documents/FrameSample.json from the app data container.",
+  "samples": [
+    {
+      "scenario": "Initial boss",
+      "appOS": "Version 27.2 (Build 24B8117)",
+      "biome": "kiln",
+      "build": "Debug",
+      "callbackIntervalsMs": {
+        "max": 88.38495833333582,
+        "p50": 16.666666666424135,
+        "p95": 16.666666668243124,
+        "p99": 20.572749999701045
+      },
+      "callbacks": 470,
+      "device": "iPad Pro 11-inch (M5)",
+      "durationSeconds": 8,
+      "footprintMiB": {
+        "end": 25.783653259277344,
+        "sampledPeak": 26.033653259277344,
+        "start": 22.721153259277344
+      },
+      "intervalsOver33_4ms": 3,
+      "meanCallbacksPerSecond": 58.75,
+      "peakCounts": {
+        "effectNodes": 10,
+        "enemies": 1,
+        "shots": 11
+      },
+      "playfieldPoints": [
+        834,
+        1128
+      ],
+      "requestedRefreshHz": 60,
+      "room": 6,
+      "updateWorkMs": {
+        "max": 62.68137499864679,
+        "p50": 0.1377916651108535,
+        "p95": 0.33333333340124227,
+        "p99": 6.202499998835265
+      },
+      "warmupSeconds": 1
+    },
+    {
+      "scenario": "Initial boss repeat",
+      "appOS": "Version 27.2 (Build 24B8117)",
+      "biome": "kiln",
+      "build": "Debug",
+      "callbackIntervalsMs": {
+        "max": 177.28400000123656,
+        "p50": 16.666666666424135,
+        "p95": 16.666666668243124,
+        "p99": 90.95858333421347
+      },
+      "callbacks": 436,
+      "device": "iPad Pro 11-inch (M5)",
+      "durationSeconds": 8,
+      "footprintMiB": {
+        "end": 25.674278259277344,
+        "sampledPeak": 25.846153259277344,
+        "start": 22.643028259277344
+      },
+      "intervalsOver33_4ms": 9,
+      "meanCallbacksPerSecond": 54.5,
+      "peakCounts": {
+        "effectNodes": 10,
+        "enemies": 1,
+        "shots": 11
+      },
+      "playfieldPoints": [
+        834,
+        1128
+      ],
+      "requestedRefreshHz": 60,
+      "room": 6,
+      "updateWorkMs": {
+        "max": 87.71029166746303,
+        "p50": 0.12962500113644637,
+        "p95": 1.1381250005797483,
+        "p99": 20.740416666740202
+      },
+      "warmupSeconds": 1
+    },
+    {
+      "scenario": "Initial room 23",
+      "appOS": "Version 27.2 (Build 24B8117)",
+      "biome": "kiln",
+      "build": "Debug",
+      "callbackIntervalsMs": {
+        "max": 1020.296500000768,
+        "p50": 16.666666666424135,
+        "p95": 16.666666668243124,
+        "p99": 121.7208333328017
+      },
+      "callbacks": 381,
+      "device": "iPad Pro 11-inch (M5)",
+      "durationSeconds": 8.00115304166684,
+      "footprintMiB": {
+        "end": 25.361778259277344,
+        "sampledPeak": 25.424278259277344,
+        "start": 23.314903259277344
+      },
+      "intervalsOver33_4ms": 7,
+      "meanCallbacksPerSecond": 47.61813678802327,
+      "peakCounts": {
+        "effectNodes": 11,
+        "enemies": 9,
+        "shots": 7
+      },
+      "playfieldPoints": [
+        834,
+        1131
+      ],
+      "requestedRefreshHz": 60,
+      "room": 23,
+      "updateWorkMs": {
+        "max": 133.67016666779818,
+        "p50": 0.21608333372569177,
+        "p95": 0.5520416652871063,
+        "p99": 7.856250000259024
+      },
+      "warmupSeconds": 1
+    },
+    {
+      "scenario": "Preloaded sheets only",
+      "appOS": "Version 27.2 (Build 24B8117)",
+      "biome": "kiln",
+      "build": "Debug",
+      "callbackIntervalsMs": {
+        "max": 1022.333749999234,
+        "p50": 16.666666666424135,
+        "p95": 16.666666668243124,
+        "p99": 107.7614583336981
+      },
+      "callbacks": 373,
+      "device": "iPad Pro 11-inch (M5)",
+      "durationSeconds": 8.014863500000502,
+      "footprintMiB": {
+        "end": 25.83050537109375,
+        "sampledPeak": 26.00238037109375,
+        "start": 23.23675537109375
+      },
+      "intervalsOver33_4ms": 10,
+      "meanCallbacksPerSecond": 46.53853431190396,
+      "peakCounts": {
+        "effectNodes": 11,
+        "enemies": 9,
+        "shots": 7
+      },
+      "playfieldPoints": [
+        834,
+        1131
+      ],
+      "requestedRefreshHz": 60,
+      "room": 23,
+      "updateWorkMs": {
+        "max": 53.62491666528513,
+        "p50": 0.2534583327360451,
+        "p95": 0.43724999886762816,
+        "p99": 15.237916666592355
+      },
+      "warmupSeconds": 1
+    },
+    {
+      "scenario": "Final room 23",
+      "appOS": "Version 27.2 (Build 24B8117)",
+      "biome": "kiln",
+      "build": "Debug",
+      "callbackIntervalsMs": {
+        "max": 169.46820833254606,
+        "p50": 16.666666666424135,
+        "p95": 16.666666668243124,
+        "p99": 37.09304166659422
+      },
+      "callbacks": 459,
+      "device": "iPad Pro 11-inch (M5)",
+      "durationSeconds": 8.001392208332618,
+      "footprintMiB": {
+        "end": 25.97113037109375,
+        "sampledPeak": 25.98675537109375,
+        "start": 23.68988037109375
+      },
+      "intervalsOver33_4ms": 5,
+      "meanCallbacksPerSecond": 57.36501699316767,
+      "peakCounts": {
+        "effectNodes": 11,
+        "enemies": 9,
+        "shots": 7
+      },
+      "playfieldPoints": [
+        834,
+        1131
+      ],
+      "requestedRefreshHz": 60,
+      "room": 23,
+      "updateWorkMs": {
+        "max": 24.722291665966623,
+        "p50": 0.17820833272708114,
+        "p95": 0.5875833339814562,
+        "p99": 11.204375001398148
+      },
+      "warmupSeconds": 1
+    },
+    {
+      "scenario": "Final boss",
+      "appOS": "Version 27.2 (Build 24B8117)",
+      "biome": "kiln",
+      "build": "Debug",
+      "callbackIntervalsMs": {
+        "max": 93.0081666665501,
+        "p50": 16.666666666424135,
+        "p95": 16.666666668243124,
+        "p99": 16.666666668243124
+      },
+      "callbacks": 474,
+      "device": "iPad Pro 11-inch (M5)",
+      "durationSeconds": 8.01279437500125,
+      "footprintMiB": {
+        "end": 26.002403259277344,
+        "sampledPeak": 26.252403259277344,
+        "start": 23.736778259277344
+      },
+      "intervalsOver33_4ms": 2,
+      "meanCallbacksPerSecond": 59.15539296488263,
+      "peakCounts": {
+        "effectNodes": 11,
+        "enemies": 1,
+        "shots": 11
+      },
+      "playfieldPoints": [
+        834,
+        1128
+      ],
+      "requestedRefreshHz": 60,
+      "room": 6,
+      "updateWorkMs": {
+        "max": 9.106666666411911,
+        "p50": 0.21587499941233546,
+        "p95": 0.391249999665888,
+        "p99": 1.7341666662105126
+      },
+      "warmupSeconds": 1
+    },
+    {
+      "scenario": "Final room 23 repeat",
+      "appOS": "Version 27.2 (Build 24B8117)",
+      "biome": "kiln",
+      "build": "Debug",
+      "callbackIntervalsMs": {
+        "max": 39.934499998707906,
+        "p50": 16.666666666424135,
+        "p95": 16.666666668243124,
+        "p99": 16.666666668243124
+      },
+      "callbacks": 477,
+      "device": "iPad Pro 11-inch (M5)",
+      "durationSeconds": 8,
+      "footprintMiB": {
+        "end": 23.768028259277344,
+        "sampledPeak": 23.768028259277344,
+        "start": 22.549278259277344
+      },
+      "intervalsOver33_4ms": 2,
+      "meanCallbacksPerSecond": 59.625,
+      "peakCounts": {
+        "effectNodes": 11,
+        "enemies": 9,
+        "shots": 7
+      },
+      "playfieldPoints": [
+        834,
+        1131
+      ],
+      "requestedRefreshHz": 60,
+      "room": 23,
+      "updateWorkMs": {
+        "max": 5.447208333862363,
+        "p50": 0.34504166615079157,
+        "p95": 0.5744166664953809,
+        "p99": 2.092708333293558
+      },
+      "warmupSeconds": 1
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+Room Rush • portable Release verification
+Optimized Swift tests on the arm64 macOS host. Simulation timings exclude rendering and audio.
+
+Test Suite 'CabinetTests' passed at 2026-11-29 22:43:08.803.
+Executed 9 tests, with 0 failures (0 unexpected) in 0.028 (0.029) seconds
+Test Suite 'RushSaveTests.xctest' passed at 2026-11-29 22:43:08.803.
+Executed 9 tests, with 0 failures (0 unexpected) in 0.028 (0.029) seconds
+Test Suite 'All tests' passed at 2026-11-29 22:43:08.803.
+Executed 9 tests, with 0 failures (0 unexpected) in 0.028 (0.034) seconds
+Test Suite 'EncounterTests' passed at 2026-11-29 22:43:09.443.
+Executed 5 tests, with 0 failures (0 unexpected) in 0.447 (0.450) seconds
+Test Suite 'PadContactsTests' passed at 2026-11-29 22:43:09.444.
+Executed 3 tests, with 0 failures (0 unexpected) in 0.001 (0.001) seconds
+Test Suite 'SimulationTests' passed at 2026-11-29 22:43:09.537.
+Executed 9 tests, with 0 failures (0 unexpected) in 0.092 (0.093) seconds
+Test Suite 'RushCoreTests.xctest' passed at 2026-11-29 22:43:09.537.
+Executed 17 tests, with 0 failures (0 unexpected) in 0.539 (0.544) seconds
+Test Suite 'All tests' passed at 2026-11-29 22:43:09.537.
+Executed 17 tests, with 0 failures (0 unexpected) in 0.539 (0.546) seconds
+45-minute input session: 3 restarts, 500 room clears, 81 boss victories.
+Saturated model: 2500 60Hz frames, 14 enemies, 96 projectiles, 64 grains; mean 0.0142214804 ms, p99 0.086 ms.
+Validated 3072 rooms, 2579 distinct platform layouts in 0.08639097213745117s.
+Public-input run: 15 rooms, 80 kills, 2 bells in 107 simulation seconds.

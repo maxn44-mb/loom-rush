@@ -1,0 +1,597 @@
+{
+  "mode": "inkAndCel",
+  "status": "Established IDs record the Ink & Cel edition surveyed on 2026-11-30. Later edits to their artwork require their own review.",
+  "catalogue": "App/Art/RoomArt/cel_inventory.json",
+  "palette_reference": "ArtDirection/Palettes/swatches.png",
+  "families": [
+    {
+      "name": "Loom and worn dyes",
+      "purpose": "Living actor and equipment in the castle, runs, cinematics and mirror.",
+      "references": [
+        "ArtDirection/References/Characters/loom-model.jpg",
+        "ArtDirection/References/Animation/wing-cycle.gif"
+      ],
+      "palette": "Ivory face and wings, russet cap, red silk, brass lamp. Dye only designated cloth.",
+      "creation": "Reference-conditioned model and exposure sheets, registered and region-dyed by register_exposures.py.",
+      "animation": "Five reels on a 144 × 148 grid, eight breath cells, twelve each elsewhere. The eight-cell mirror is sampled from the reels.",
+      "limitations": "Generated scarf contours and fine grain vary between drawings. Check eyes and wings across both turning directions.",
+      "sources": [
+        "ArtSource/InkCel/register_exposures.py",
+        "ArtSource/InkCel/wing-registration.json"
+      ],
+      "ids": [
+        "cel_motion_cinder_acting",
+        "cel_motion_cinder_breath",
+        "cel_motion_cinder_evening",
+        "cel_motion_cinder_flight",
+        "cel_motion_cinder_parade",
+        "cel_motion_fern_acting",
+        "cel_motion_fern_breath",
+        "cel_motion_fern_evening",
+        "cel_motion_fern_flight",
+        "cel_motion_fern_parade",
+        "cel_motion_foxglove_acting",
+        "cel_motion_foxglove_breath",
+        "cel_motion_foxglove_evening",
+        "cel_motion_foxglove_flight",
+        "cel_motion_foxglove_parade",
+        "cel_motion_tarnSilk_acting",
+        "cel_motion_tarnSilk_breath",
+        "cel_motion_tarnSilk_evening",
+        "cel_motion_tarnSilk_flight",
+        "cel_motion_tarnSilk_parade",
+        "cel_motion_wick_acting",
+        "cel_motion_wick_breath",
+        "cel_motion_wick_evening",
+        "cel_motion_wick_flight",
+        "cel_motion_wick_parade",
+        "cel_pilot_cinder",
+        "cel_pilot_fern",
+        "cel_pilot_wick",
+        "cel_wear_foxglove",
+        "cel_wear_tarnSilk"
+      ],
+      "review_status": "established"
+    },
+    {
+      "name": "Lamp works company",
+      "purpose": "Combatants, screen portraits and the Bellkeeper encounter.",
+      "references": [
+        "ArtDirection/References/Characters/company-models.jpg",
+        "ArtDirection/References/Environments/stages.jpg"
+      ],
+      "palette": "Copper, celadon, green lacquer or purple eyespots by creature. Retain the heated coral tell.",
+      "creation": "Blocked silhouettes, reference-conditioned painted exposure sheets, register_company.py. The portrait is a dedicated painting.",
+      "animation": "Sixteen exposure slots per beast, including holds. The first six also form the menu strip. The boss has a separate still portrait.",
+      "limitations": "The portrait has more detail than the small stage actor. Review warning and strike against the actual target lanes.",
+      "sources": [
+        "ArtSource/InkCel/register_company.py",
+        "ArtSource/InkCel/Exposures/bellkeeper.png"
+      ],
+      "ids": [
+        "cel_beast_bellkeeper",
+        "cel_beast_charger",
+        "cel_beast_crawler",
+        "cel_beast_hopper",
+        "cel_beast_moth",
+        "cel_beast_sentry",
+        "cel_bell_portrait",
+        "cel_foe_bellkeeper",
+        "cel_foe_charger",
+        "cel_foe_crawler",
+        "cel_foe_hopper",
+        "cel_foe_moth",
+        "cel_foe_sentry"
+      ],
+      "review_status": "established"
+    },
+    {
+      "name": "Painted sets and depth",
+      "purpose": "Register sky, scenery and undercroft around the independent action and touch planes.",
+      "references": [
+        "ArtDirection/References/Environments/stages.jpg"
+      ],
+      "palette": "Cool upper-left slate with honey at physical sources. Grove, brass, kiln and the tarn each have a local accent.",
+      "creation": "Reference-conditioned paintings, isolated foreground cutouts, reconstruction and registration in paint_scenery.py and paint_set_dressing.py.",
+      "animation": "Four registered painter planes per room at two texels per world unit, plus runtime atmosphere. Arrival has independent silhouettes and a driven approach.",
+      "limitations": "Compositions and depth relationships are precedents. Current background density is a review finding. Judge revised colour and contrast in play.",
+      "sources": [
+        "ArtSource/InkCel/paint_scenery.py",
+        "ArtSource/InkCel/scenery_mattes.py",
+        "ArtSource/InkCel/Plates/nave.jpg"
+      ],
+      "ids": [
+        "cel_arrival_moon",
+        "cel_arrival_reeds",
+        "cel_arrival_willow",
+        "cel_castle_dyer",
+        "cel_castle_island",
+        "cel_castle_tarn"
+      ],
+      "review_status": "established"
+    },
+    {
+      "name": "Painted sets and depth · build 9 retakes",
+      "purpose": "Register sky, scenery and undercroft around the independent action and touch planes.",
+      "references": [
+        "ArtDirection/References/Environments/stages.jpg"
+      ],
+      "palette": "Cool upper-left slate with honey at physical sources. Grove, brass, kiln and the tarn each have a local accent.",
+      "creation": "Reference-conditioned paintings, isolated foreground cutouts, reconstruction and registration in paint_scenery.py and paint_set_dressing.py.",
+      "animation": "Four registered painter planes per room at two texels per world unit, plus runtime atmosphere. Arrival has independent silhouettes and a driven approach.",
+      "limitations": "Compositions and depth relationships are precedents. Current background density is a review finding. Judge revised colour and contrast in play.",
+      "sources": [
+        "ArtSource/InkCel/paint_scenery.py",
+        "ArtSource/InkCel/scenery_mattes.py",
+        "ArtSource/InkCel/Plates/nave.jpg"
+      ],
+      "ids": [
+        "cel_atrium-brass",
+        "cel_atrium-grove",
+        "cel_atrium-kiln",
+        "cel_castle_conservatory",
+        "cel_castle_crypt",
+        "cel_depth_bellkeeper_decoration",
+        "cel_depth_bellkeeper_distance",
+        "cel_depth_bellkeeper_sky",
+        "cel_depth_bellkeeper_structure",
+        "cel_depth_brass_decoration",
+        "cel_depth_brass_distance",
+        "cel_depth_brass_sky",
+        "cel_depth_brass_structure",
+        "cel_depth_conservatory_decoration",
+        "cel_depth_conservatory_distance",
+        "cel_depth_conservatory_sky",
+        "cel_depth_conservatory_structure",
+        "cel_depth_grove_decoration",
+        "cel_depth_grove_distance",
+        "cel_depth_grove_sky",
+        "cel_depth_grove_structure",
+        "cel_depth_kiln_decoration",
+        "cel_depth_kiln_distance",
+        "cel_depth_kiln_sky",
+        "cel_depth_kiln_structure"
+      ],
+      "review_status": "reviewed",
+      "review_record": "Evidence/InkCel/Release9/scenery-review.md"
+    },
+    {
+      "name": "Fixtures, dressings and playable rims",
+      "purpose": "Restoration, fittings, station cues and floor contact in the castle and districts.",
+      "references": [
+        "ArtDirection/References/Environments/stages.jpg"
+      ],
+      "palette": "Pigment follows each set. Honey rims working lamps and playable invitations. Ivy and glass share cool shadows.",
+      "creation": "Cutouts from the garden, hardware, joinery and sill sheets with authored pen drawings and glaze variants in paint_set_dressing.py.",
+      "animation": "Horizontal lips meet collision. Furniture sits on its foot anchor. Crown, vines and couriers move independently when enabled.",
+      "limitations": "Tinted states and earned props can look similar at a distance. Check locked, earned and interaction states with the character on stage.",
+      "sources": [
+        "ArtSource/InkCel/paint_set_dressing.py",
+        "ArtSource/InkCel/Plates/sills.png"
+      ],
+      "ids": [
+        "cel_atelier_countercloth",
+        "cel_atelier_dewJar",
+        "cel_atelier_foxglove",
+        "cel_atelier_glassThread",
+        "cel_atelier_honeyStitch",
+        "cel_atelier_moonStandard",
+        "cel_atelier_tarnSilk",
+        "cel_castle_armillary",
+        "cel_castle_bellflowers",
+        "cel_castle_lamp_cold",
+        "cel_castle_lamp_warm",
+        "cel_castle_lantern_crown",
+        "cel_castle_ledger",
+        "cel_castle_memorial",
+        "cel_castle_nest",
+        "cel_castle_swatches",
+        "cel_castle_threshold",
+        "cel_castle_velvet_moth",
+        "cel_castle_vine_wall",
+        "cel_castle_wardrobe",
+        "cel_castle_wicket",
+        "cel_castle_wicket_closed",
+        "cel_castle_woven_bower",
+        "cel_firefly_courier",
+        "cel_fixture_flywheel",
+        "cel_fixture_lamp",
+        "cel_fixture_leaf",
+        "cel_fixture_valve",
+        "cel_fixture_vent_cold",
+        "cel_fixture_vent_hot",
+        "cel_fixture_vent_warn",
+        "cel_ground_brass",
+        "cel_ground_grove",
+        "cel_ground_kiln",
+        "cel_home_beacon",
+        "cel_home_gateway",
+        "cel_home_handloom",
+        "cel_home_nav_crew",
+        "cel_home_nav_daily",
+        "cel_home_nav_journal",
+        "cel_home_nav_settings",
+        "cel_home_waypost",
+        "cel_home_winder",
+        "cel_ledge_brass",
+        "cel_ledge_grove",
+        "cel_ledge_kiln",
+        "cel_mooring_brass",
+        "cel_mooring_grove",
+        "cel_mooring_kiln",
+        "cel_relay_lit",
+        "cel_relay_open"
+      ],
+      "review_status": "established"
+    },
+    {
+      "name": "Fixtures, dressings and playable rims · build 9 retakes",
+      "purpose": "Restoration, fittings, station cues and floor contact in the castle and districts.",
+      "references": [
+        "ArtDirection/References/Environments/stages.jpg"
+      ],
+      "palette": "Pigment follows each set. Honey rims working lamps and playable invitations. Ivy and glass share cool shadows.",
+      "creation": "Cutouts from the garden, hardware, joinery and sill sheets with authored pen drawings and glaze variants in paint_set_dressing.py.",
+      "animation": "Horizontal lips meet collision. Furniture sits on its foot anchor. Crown, vines and couriers move independently when enabled.",
+      "limitations": "Tinted states and earned props can look similar at a distance. Check locked, earned and interaction states with the character on stage.",
+      "sources": [
+        "ArtSource/InkCel/paint_set_dressing.py",
+        "ArtSource/InkCel/Plates/sills.png"
+      ],
+      "ids": [
+        "cel_firefly_leaves"
+      ],
+      "review_status": "reviewed",
+      "review_record": "Evidence/InkCel/Release9/scenery-review.md"
+    },
+    {
+      "name": "Journal, controls and title",
+      "purpose": "Keeper’s illustrated pages, controls, health, workbench exhibits and title.",
+      "references": [
+        "ArtDirection/References/Interface/printed-interface.jpg"
+      ],
+      "palette": "Midnight bookcloth, parchment and brass. Willow for movement, honey for Rush and active choices.",
+      "creation": "Four local painted print masters and hand-authored pen geometry, registered with draw_interface.cjs.",
+      "animation": "Four control drawings, 27 indexed marks, fifteen fitting specimens, three lighting panels. Text and hit targets use native layout.",
+      "limitations": "Review cropped nine-slice margins and live type with large accessibility sizes. The print proof cannot show touch or focus.",
+      "sources": [
+        "ArtSource/InkCel/draw_interface.cjs",
+        "ArtSource/InkCel/Interface-proof.jpg"
+      ],
+      "ids": [
+        "cel_control_glyphs",
+        "cel_guide_home_lights",
+        "cel_guide_ribbon",
+        "cel_guide_target",
+        "cel_guide_vellum",
+        "cel_guide_wisp",
+        "cel_loom_wordmark",
+        "cel_ui_marks",
+        "cel_works_fittings",
+        "cel_works_housing",
+        "cel_works_window"
+      ],
+      "review_status": "established"
+    },
+    {
+      "name": "Action marks and finish",
+      "purpose": "Aim, contact, travel, damage, collectible and farewell cues.",
+      "references": [
+        "ArtDirection/References/Effects/last-spark.jpg",
+        "ArtDirection/References/Environments/stages.jpg"
+      ],
+      "palette": "Warm wick and pollen. Mint and ivory Rush strokes. Threats carry a distinct warm shape.",
+      "creation": "Supersampled pen shapes and painted alpha from paint_sparks.py, with the static optical plate from finish.py.",
+      "animation": "Four-cell Rush strokes, dust and projectile reels. Single shadows, wick and farewell props follow simulation and shot timing.",
+      "limitations": "Soft alpha is reserved for localized light or atmosphere. At native scale verify the first warning, end of stroke and Reduced Motion behavior.",
+      "sources": [
+        "ArtSource/InkCel/paint_sparks.py",
+        "ArtSource/InkCel/finish.py"
+      ],
+      "ids": [
+        "cel_farewell_blazon",
+        "cel_farewell_cloth",
+        "cel_farewell_seed",
+        "cel_farewell_wick",
+        "cel_foot_dust",
+        "cel_paper_finish",
+        "cel_prop_coin",
+        "cel_prop_crest",
+        "cel_prop_dust",
+        "cel_prop_ember",
+        "cel_prop_halo",
+        "cel_prop_hostile",
+        "cel_prop_needle",
+        "cel_prop_orbit",
+        "cel_prop_return",
+        "cel_prop_shadow",
+        "cel_prop_shard",
+        "cel_prop_spark",
+        "cel_prop_warden",
+        "cel_prop_warning",
+        "cel_prop_wave",
+        "cel_rush_lines"
+      ],
+      "review_status": "established"
+    },
+    {
+      "name": "Shrine procession intake",
+      "review_status": "reviewed",
+      "purpose": "Two light states of the niches receiving the castle procession.",
+      "references": [
+        "ArtDirection/References/Environments/stages.jpg"
+      ],
+      "palette": "Slate stone and brass with local honey inside the lit well.",
+      "creation": "One painted source, sole-registered on a 120 × 150 field. The unlit state locally cools the same drawing.",
+      "animation": "The two stills share a placement. Runtime tints and the travelling spark signal arrivals.",
+      "limitations": "Concurrent feature intake. Review actual-size contrast against the undercroft, placement through the procession and Reduced Motion before promoting either ID.",
+      "sources": [
+        "ArtSource/InkCel/paint_shrines.py",
+        "ArtSource/InkCel/QuietPlates/shrine.png"
+      ],
+      "ids": [
+        "cel_shrine_lit",
+        "cel_shrine_unlit"
+      ],
+      "review_record": "Evidence/InkCel/Release9/scenery-review.md"
+    },
+    {
+      "name": "The five-world journey · painted settings",
+      "purpose": "Four chapter-specific stage compositions with a walkable ledge, floor and undercroft mounted above the controls.",
+      "references": [
+        "ArtDirection/References/Environments/stages.jpg",
+        "ArtDirection/References/Characters/loom-model.jpg"
+      ],
+      "palette": "Petrol, weathered copper, soft celadon, wine cloth and local honey. Landings carry the sharper rim.",
+      "creation": "Project-conditioned painting masters with traced, extended independent planes and registered sill atlas.",
+      "animation": "Motion-responsive sky, distance, structure and decoration with atmosphere in its established runtime plane.",
+      "limitations": "The same setting accompanies hunts, relays and its guardian. Confirm the playable rim at both travel extremes and on the open cloud deck.",
+      "sources": [
+        "ArtSource/InkCel/paint_journey.py",
+        "ArtSource/InkCel/JourneyPlates/sills.png"
+      ],
+      "ids": [
+        "cel_atrium-clouds",
+        "cel_atrium-dungeons",
+        "cel_atrium-rooftops",
+        "cel_atrium-royal",
+        "cel_bridge_clouds",
+        "cel_bridge_rooftops",
+        "cel_depth_clouds_decoration",
+        "cel_depth_clouds_distance",
+        "cel_depth_clouds_sky",
+        "cel_depth_clouds_structure",
+        "cel_depth_dungeons_decoration",
+        "cel_depth_dungeons_distance",
+        "cel_depth_dungeons_sky",
+        "cel_depth_dungeons_structure",
+        "cel_depth_rooftops_decoration",
+        "cel_depth_rooftops_distance",
+        "cel_depth_rooftops_sky",
+        "cel_depth_rooftops_structure",
+        "cel_depth_royal_decoration",
+        "cel_depth_royal_distance",
+        "cel_depth_royal_sky",
+        "cel_depth_royal_structure",
+        "cel_ground_clouds",
+        "cel_ground_dungeons",
+        "cel_ground_rooftops",
+        "cel_ground_royal",
+        "cel_ledge_clouds",
+        "cel_ledge_dungeons",
+        "cel_ledge_rooftops",
+        "cel_ledge_royal"
+      ],
+      "review_status": "reviewed",
+      "review_record": "Evidence/Journey/README.md"
+    },
+    {
+      "name": "The five-world journey · rivals and guardians",
+      "purpose": "Four signature enemies and four guardians for rooms 7–30, including the guardian entrance and last-hit pose.",
+      "references": [
+        "ArtDirection/References/Characters/company-models.jpg",
+        "ArtDirection/References/Animation/README.md"
+      ],
+      "palette": "Warm plum contour, one costume colour or material and an upper-left light. Preserve the established coral hazard contrast.",
+      "creation": "Original pose masters conditioned on the existing cast. Register each model to its play-scale pivot and assign action drawings to the shared exposure order.",
+      "animation": "16 slots per strip including rest, anticipation, strike, recoil and collapse. Core owns aim and time to impact.",
+      "limitations": "Some exposures intentionally hold the same drawing. Judge timing and volume at the in-game scale across both stage and portrait uses.",
+      "sources": [
+        "ArtSource/InkCel/JourneyCast/pose-orders.json",
+        "ArtSource/InkCel/register_journey_cast.py"
+      ],
+      "ids": [
+        "cel_cast_clouds_guardian",
+        "cel_cast_clouds_keeper",
+        "cel_cast_dungeons_guardian",
+        "cel_cast_dungeons_keeper",
+        "cel_cast_rooftops_guardian",
+        "cel_cast_rooftops_keeper",
+        "cel_cast_royal_guardian",
+        "cel_cast_royal_keeper"
+      ],
+      "review_status": "reviewed",
+      "review_record": "Evidence/Journey/README.md"
+    },
+    {
+      "name": "Hanging chapter glass",
+      "purpose": "A small mounted twelve-light ring in each world and the matching chapter seal in the Entrance Hall window reading.",
+      "references": [
+        "ArtDirection/References/Environments/stages.jpg",
+        "Evidence/FireflyDepth/partial-window.jpg",
+        "ArtDirection/Palettes/swatches.png"
+      ],
+      "palette": "Burnished brass and plum lead. The Works moth uses willow green, the crown dusty rose, the vane weathered copper, the scallop mist blue and the sluice iron teal. Each lit pane takes its local honey colour.",
+      "creation": "Original registered ink paths and enamel fills on a 112 × 120 drawing field. The Classic reduction uses the same registration and hard-edged pigments.",
+      "animation": "Thirteen static exposure states on the same pivot: empty glass followed by twelve clockwise lights. A light stands still after it lands.",
+      "limitations": "Individual leaf reflections and the central etched details are miniature at combat scale. Use the window inscription for the larger glass and individual world counts.",
+      "sources": [
+        "ArtSource/InkCel/paint_chapter_glass.py"
+      ],
+      "ids": [
+        "cel_chapter_glass_works"
+      ],
+      "review_status": "reviewed",
+      "review_record": "Evidence/ChapterGlass/README.md"
+    },
+    {
+      "name": "Architectural chapter windows",
+      "purpose": "Four twelve-pane windows for the walkable chapter landings and their matching printed specimens.",
+      "references": [
+        "App/Art/RoomArt/cel_castle_nave.png",
+        "ArtDirection/References/Environments/stages.jpg",
+        "Evidence/ChapterGlass/world-glass.jpg",
+        "ArtDirection/Palettes/swatches.png"
+      ],
+      "palette": "Amethyst and gilt, copper and slate, pewter and opal, and iron and deep petrol glass. The light in each cut pane takes its own warm honey pigment.",
+      "creation": "Four reference-conditioned original paintings, with registered masks and a reglassed lower compass wheel.",
+      "animation": "One earned pane warms clockwise from noon on each exposure. All thirteen states keep their lead, mounting and roundel fixed.",
+      "limitations": "Counters and accessibility reading carry the numeric total at small printed sizes.",
+      "sources": [
+        "ArtSource/InkCel/ChapterWindows/README.md",
+        "ArtSource/InkCel/ChapterWindows/register.py"
+      ],
+      "ids": [
+        "cel_chapter_glass_clouds",
+        "cel_chapter_glass_dungeons",
+        "cel_chapter_glass_rooftops",
+        "cel_chapter_glass_royal",
+        "cel_landing_glass_clouds",
+        "cel_landing_glass_dungeons",
+        "cel_landing_glass_rooftops",
+        "cel_landing_glass_royal"
+      ],
+      "review_status": "reviewed",
+      "review_record": "Evidence/WorldWindows/README.md"
+    },
+    {
+      "name": "Entrance hall and shrine foundations",
+      "purpose": "The lobby glass, moonlit staircases and returning light carried through three stone-foundation bays in the hall and the lower chambers.",
+      "references": [
+        "ArtDirection/References/Environments/stages.jpg",
+        "Evidence/InkCel/ink-hall.jpg"
+      ],
+      "palette": "Bottled petrol, night blue and aged brass glazing. Cool masonry and local honey glass distinguish the altar.",
+      "creation": "Segment, grade and register the original studio nave. Sample its slate floor and reservoir masonry for a continuous stone landing. The royal and dungeon bridge washes retain their world-specific tint.",
+      "animation": "Static grounded architecture. Two banner cloths and the distant wooded panes move on registered depth planes. Light flights land at the same logical sockets as their receiving statues.",
+      "limitations": "The roof and cloud shrines stand on the distinct brackets and suspension cradles of their own sets. Sanctuary retains its original undercroft. Shrines can be overlapped by translucent thumb controls on short displays.",
+      "sources": [
+        "ArtSource/InkCel/Plates/nave.jpg",
+        "ArtSource/InkCel/Plates/crypt.jpg",
+        "ArtSource/InkCel/QuietPlates/crypt.jpg",
+        "ArtSource/InkCel/hall_gallery.py",
+        "ArtSource/InkCel/paint_journey.py",
+        "ArtSource/InkCel/paint_scenery.py",
+        "ArtSource/InkCel/paint_shrines.py"
+      ],
+      "ids": [
+        "cel_bridge_dungeons",
+        "cel_bridge_royal",
+        "cel_castle_nave",
+        "cel_depth_nave_decoration",
+        "cel_depth_nave_distance",
+        "cel_depth_nave_sky",
+        "cel_depth_nave_structure",
+        "cel_shrine_causeway"
+      ],
+      "review_status": "reviewed",
+      "review_record": "Evidence/TestingLab/shrine-gallery.md"
+    },
+    {
+      "name": "Painted edges below the Lamp Works bridges",
+      "purpose": "A close arcade below the collision sill and a deeper service wash for the Brass Works, Grove and Kiln.",
+      "references": [
+        "ArtDirection/References/Environments/stages.jpg",
+        "Evidence/TestingLab/shrine-gallery.jpg"
+      ],
+      "palette": "Existing cool brass and blue-grey in the Works, petrol leaves in the Grove, and a plum kiln shadow.",
+      "creation": "The six registered exports sample the existing undercroft study. The close plate carries an opaque support at each occupied bay. The broader service paint dissolves along all exposed edges.",
+      "animation": "Two stationary texture draws at the existing game projection in front of the moving depth planes.",
+      "limitations": "The 320-unit causeway and the walkable sill have square, drawn stone ends. The large source canvas around them must stay transparent at its exposed edges.",
+      "sources": [
+        "ArtSource/InkCel/QuietPlates/undercrofts.jpg",
+        "ArtSource/InkCel/paint_set_dressing.py"
+      ],
+      "ids": [
+        "cel_bridge_brass",
+        "cel_bridge_grove",
+        "cel_bridge_kiln",
+        "cel_service_works_brass",
+        "cel_service_works_grove",
+        "cel_service_works_kiln"
+      ],
+      "review_status": "reviewed",
+      "review_record": "Evidence/UndercroftEdges/README.md"
+    },
+    {
+      "name": "Water-level castle approach",
+      "purpose": "The near bank, gate and recessed gallery during the flight into the hall.",
+      "references": [
+        "ArtDirection/References/Environments/stages.jpg",
+        "ArtSource/InkCel/Plates/island.png",
+        "App/Art/RoomArt/cel_castle_threshold.png"
+      ],
+      "palette": "Petrol and blue-grey water and stone, celadon pads, ivory petals, honey around the two lanterns.",
+      "creation": "Original reference-conditioned paintings and a traced aperture registered by register_watergate.py.",
+      "animation": "Independent camera motion across the water and gate jambs, with a slower track inside the recessed gallery.",
+      "sources": [
+        "ArtSource/InkCel/Plates/watergate.png",
+        "ArtSource/InkCel/Plates/waterlily.png",
+        "ArtSource/InkCel/register_watergate.py",
+        "ArtSource/InkCel/Watergate.md"
+      ],
+      "ids": [
+        "cel_arrival_gallery",
+        "cel_arrival_watergate",
+        "cel_arrival_waterlily"
+      ],
+      "review_status": "reviewed",
+      "review_record": "Evidence/CastleRework/arrival-review.md",
+      "limitations": "The portrait crop brings the upper arch close to the display edge. The paired lanterns, warm inner window and flight path carry the read in this view."
+    },
+    {
+      "name": "Rosehip silk, verdigris wings and aster lace",
+      "purpose": "Shop bobbins, Rush stitch, registered clothing, and full-resolution counter poses for every lamplighter.",
+      "references": [
+        "ArtDirection/References/Characters/loom-model.jpg",
+        "ArtDirection/References/Interface/printed-interface.jpg",
+        "App/Art/RoomArt/cel_motion_foxglove_breath.png",
+        "App/Art/RoomArt/cel_motion_tarnSilk_breath.png"
+      ],
+      "palette": "Madder rose, green patina, old gold, lilac thread and warm plum ink.",
+      "creation": "Local palette separations on the original garment masks and a hand-drawn four-loop lace knot.",
+      "animation": "Every registered cel retains its garment silhouette on the keeper. The lace is shed along the moving Rush.",
+      "sources": [
+        "ArtSource/InkCel/WardrobeDyes.md",
+        "ArtSource/InkCel/paint_wardrobe_dyes.py"
+      ],
+      "ids": [
+        "cel_atelier_rosehipSilk",
+        "cel_atelier_starLace",
+        "cel_atelier_verdigris",
+        "cel_fitting_cinder",
+        "cel_fitting_fern",
+        "cel_fitting_foxglove",
+        "cel_fitting_rosehipSilk",
+        "cel_fitting_tarnSilk",
+        "cel_fitting_verdigris",
+        "cel_fitting_wick",
+        "cel_motion_rosehipSilk_acting",
+        "cel_motion_rosehipSilk_breath",
+        "cel_motion_rosehipSilk_evening",
+        "cel_motion_rosehipSilk_flight",
+        "cel_motion_rosehipSilk_parade",
+        "cel_motion_verdigris_acting",
+        "cel_motion_verdigris_breath",
+        "cel_motion_verdigris_evening",
+        "cel_motion_verdigris_flight",
+        "cel_motion_verdigris_parade",
+        "cel_wear_rosehipSilk",
+        "cel_wear_verdigris"
+      ],
+      "review_status": "reviewed",
+      "review_record": "Evidence/WorldGlass/wardrobe.md",
+      "limitations": "The fine interior of the smallest Aster lace reads as one lilac knot at Rush speed."
+    }
+  ]
+}

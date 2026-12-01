@@ -1,0 +1,10 @@
+RoomRush.xcarchive
+xcodebuild -project RoomRush.xcodeproj -scheme RoomRush -configuration Release -destination 'generic/platform=iOS' -archivePath Builds/RoomRush.xcarchive CODE_SIGNING_ALLOWED=NO archive
+** ARCHIVE SUCCEEDED **
+Bundle games.lumenworks.roomrush 1.0 (1)
+Architectures arm64
+Signing identity (unsigned)
+Compiled asset catalog, privacy manifest, 38 individual game textures and 16 audio files verified.
+Debug QA launch flags excluded from the binary.
+** ANALYZE SUCCEEDED **
+Release simulator build installed and launched on the unfolded iPhone Duo, iOS 27.2. The active inner display showed the title screen and Begin run control.

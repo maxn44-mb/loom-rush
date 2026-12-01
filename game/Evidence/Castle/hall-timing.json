@@ -1,0 +1,153 @@
+{
+  "appOS": "Version 27.2 (Build 24B91016s)",
+  "biome": "grove",
+  "build": "Debug",
+  "callbackIntervalsMs": {
+    "max": 16.666666670062114,
+    "p50": 16.666666666424135,
+    "p95": 16.666666670062114,
+    "p99": 16.666666670062114
+  },
+  "callbacks": 480,
+  "device": "iPhone Duo",
+  "durationSeconds": 8,
+  "footprintMiB": {
+    "end": 21.736778259277344,
+    "sampledPeak": 21.924278259277344,
+    "start": 21.893028259277344
+  },
+  "geometry": {
+    "allLandingsVisible": true,
+    "groundY": 440.5,
+    "landingEndpointsInView": [
+      [
+        100.60636138916016,
+        440.5000305175781,
+        850.5435180664062,
+        440.5000305175781
+      ],
+      [
+        337.2579345703125,
+        374.89361572265625,
+        452.2191162109375,
+        374.89361572265625
+      ]
+    ],
+    "lowestRushCharge": 1,
+    "player": [
+      48,
+      12
+    ],
+    "pointsPerWorldUnit": 2.3430851063829787,
+    "room": 0,
+    "sceneBoundsInWindow": [
+      0,
+      0,
+      951,
+      669
+    ],
+    "scenePoints": [
+      951,
+      669
+    ],
+    "simulationTime": 8.991666666666797,
+    "touchSafeBounds": [
+      0,
+      0,
+      951,
+      635
+    ],
+    "touchTargets": [
+      {
+        "action": "jump",
+        "bounds": [
+          828,
+          444.5,
+          123,
+          190.5
+        ],
+        "receivesTouch": true,
+        "visualBounds": [
+          845.5,
+          576,
+          51,
+          51
+        ]
+      },
+      {
+        "action": "left",
+        "bounds": [
+          0,
+          444.5,
+          123,
+          190.5
+        ],
+        "receivesTouch": true,
+        "visualBounds": [
+          54.5,
+          580,
+          51,
+          51
+        ]
+      },
+      {
+        "action": "right",
+        "bounds": [
+          123,
+          444.5,
+          352.5,
+          190.5
+        ],
+        "receivesTouch": true,
+        "visualBounds": [
+          140.5,
+          580,
+          51,
+          51
+        ]
+      },
+      {
+        "action": "rush",
+        "bounds": [
+          475.5,
+          444.5,
+          352.5,
+          190.5
+        ],
+        "receivesTouch": true,
+        "visualBounds": [
+          759.5,
+          580,
+          51,
+          51
+        ]
+      }
+    ],
+    "windowPoints": [
+      0,
+      0,
+      951,
+      669
+    ]
+  },
+  "intervalsOver33_4ms": 0,
+  "meanCallbacksPerSecond": 60,
+  "peakCounts": {
+    "effectNodes": 0,
+    "enemies": 0,
+    "shots": 0
+  },
+  "playfieldPoints": [
+    951,
+    669
+  ],
+  "requestedRefreshHz": 60,
+  "room": 0,
+  "updateWorkMs": {
+    "max": 0.5782083317171782,
+    "p50": 0.37237500146147795,
+    "p95": 0.5102916657051537,
+    "p99": 0.5618333343591075
+  },
+  "warmupSeconds": 1
+}

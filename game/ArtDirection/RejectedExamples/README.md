@@ -1,0 +1,18 @@
+# Retake notes from the founding review
+
+Use these particular observations when judging a candidate. The existing character art remains the model. Each note identifies the part a future drawing or composition should handle differently.
+
+![Source study showing a stray key, a registered resting grip and the ambiguous open grip in the brake drawing](equipment-review.jpg)
+
+**Model contamination.** The loose key in the upper-left margin of the retained study has no place on Loom's costume. The clean turnaround already crops it out. Condition new poses on the clean views. The middle and right examples use full registered cel fields at identical scale. Breath 0 shows how the fingers close around the bail. Flight 11 has an open hand and ambiguous lantern contact. A new carrying drawing needs a readable grip. If a future performance intentionally releases the lantern, stage its release, arc and catch. [Raw study](../../ArtSource/InkCel/Loom-model.png) · [Turnaround](../../ArtSource/InkCel/Loom-turnaround.jpg) · [Flight strip](../../App/Art/RoomArt/cel_motion_wick_flight.png)
+
+| Where to look | What to retain | What to address in a candidate |
+| --- | --- | --- |
+| **Grove** in the [actual scene reference](../References/Environments/README.md) | One immense nasturtium gives a moth's-eye scale to the greenhouse. | The orange flower and its veins, roof lines and bright ledge rims can all demand attention in the same area. Check a small enemy crossing that band. Keep the shape of the flower and group internal marks into a quieter value. |
+| **Bellkeeper** in the [encounter film](../../Evidence/InkCel/bellkeeper.mp4) | The huge hanging bell establishes the scale of the foundry and explains the keeper. | When both bells overlap, two flared shapes compete. Give the live skirt, clapper and tell a clean band. Carry the distant bell with softer edges and a closer range of values. |
+| **Grove flower and Kiln pour** in the [scenery production notes](../../ArtSource/InkCel/Scenery.md) | The finished mattes keep the flower intact and the molten thread attached to the ladle. | Earlier separations exposed a fringe at the petal and broke the thread. Inspect reversals and both extremes of the current movement-driven parallax. A successful neutral composite alone misses these defects. |
+| **Character reels** in the [motion notes](../References/Animation/README.md) | Face and silhouette, linked wing movement, settled contact and the uneven flight rhythm. | Small scarf edges, grain and fingers vary in the painted masters. Compare adjoining poses on dark and light fields. The original acting source needed a paper matte removed. Inspect exported edges in the real scene. |
+| **Existing controls** in [PlayDesk](../../App/Interface/PlayDesk.swift) and [style settings](../../App/Interface/ArtStyleSettings.swift) | Large reachable targets, clear selection semantics and accessible actions. | The boss entrance currently includes a capsule-shaped skip action. The art-style selector uses system radio symbols and native toggles. For new illustrated controls use the nearby ribbon, ink stamps and cut tag as visual models. Preserve the accessible interaction. |
+| **Summary capture** in the [gallery](../../Evidence/InkCel/iPad/summary-fade.jpg) | The dimming transition serves the last wick. | A mid-fade capture loses contrast and cannot establish final typography. Use the [fully settled summary](../../Evidence/InkCel/iPad/summary.jpg) for the resting screen and the film to review the transition. |
+
+When recording a new rejection, keep a crop or a short time range, its source, the expected visual fact and the correction. Store only material needed to distinguish the defect. Rejected crops never become generation model sheets.

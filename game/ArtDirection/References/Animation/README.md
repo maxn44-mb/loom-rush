@@ -1,0 +1,30 @@
+# Registered motion
+
+![Loom's repeating half-second tarn wing cycle, isolated on paper](wing-cycle.gif)
+
+This proof plays the shipped Wick flight cels on a fixed pivot at twice texture size. Open the animated file or the simulator movie in a viewer that plays loops. In each half-second, **high, high, passing, down, down, passing** uses indices 7, 7, 9, 8, 8, 9 at 12 exposures per second. The GIF’s four stored intervals are 170, 80, 170 and 80 ms, rounded to GIF’s hundredths of a second. Its paper ground and indexed colours are for checking motion. Use the original RGBA cels for paint decisions. [Flight reel](../../../App/Art/RoomArt/cel_motion_wick_flight.png) · [Runtime exposure selectors](../../../App/Play/CelPerformance.swift)
+
+## Check the action on stage
+
+| Sequence | Play and inspect |
+| --- | --- |
+| [Tarn flight](../../../Evidence/InkCel/tarn-flight.mp4) | Watch 4.0–5.0 s at 1×. Two complete wing cycles pass while Loom travels across the sky. A feathered cap, forked scarf and little hanging lamp read at that scale. In the held extremes the body keeps travelling and the scene keeps moving. |
+| [Run, reverse, jump and Rush](../../../Evidence/InkCel/duo-relay.mp4) | Watch the foot plant and turn on the sill, knee tuck, opening wings at apex, long Rush silhouette and boot contact on the higher shelf. Compare the control marks and platform edge across the move. |
+| [Bellkeeper](../../../Evidence/InkCel/bellkeeper.mp4) | Follow the smaller moving bell through intake, tilt and release against the large bell far behind it. Judge whether the aiming sign and moving silhouette can be read before the attack. |
+| [Farewell](../../../Evidence/InkCel/last-spark.mp4) | Compare the figure’s folding wings and last light with the quiet interval before the cloth summary appears. Check a full transition from active play to the final controls. |
+
+At adoption on 2026-11-30, the first three existing gameplay recordings were sampled by media time, including 13 consecutive 1/12-second samples crossing two full cycles in the tarn film. The separation between a held drawing and its changing screen position is visible throughout. The relay and Bellkeeper recordings contain gaps in the capture. Measure hardware refresh independently. [Recording notes and limitations](../../../Evidence/InkCel/motion-review.md)
+
+## Timing and registration
+
+- **Rest and thought.** Pin the soles. On the eight neutral breath drawings, the bottom occupied row at alpha above 127 is y142 throughout. A 3 px change in the antenna top carries the intake. The normal idle samples eight beats at 4 Hz in the order 0, 1, 2, 3, 3, 4, 7, 0 with longer acting holds and a blink overlaid by the runtime. Keep the face settled between thoughts. Castle rests can turn into sitting and sleep after 13 seconds. Reduced Motion uses the alert hold for ordinary rest.
+- **Anticipation and transitions.** Draw extremes first. Let the head or gaze commit, lower the pelvis and transfer weight, then let the extremities catch up. The feet alternate plant, compression, passing foot and toe-off. Ground travel drives the four walk or eight sprint poses by distance. Match the planted foot across the loop seam and start the turn through the hips. The runtime gives the grounded turn about 105 ms and brake about 150 ms.
+- **Flight and impact.** Preserve the wing root at the shoulder as the lobes pass through the silhouette. The cap, headlamp and eyes travel with the skull, the hand supports the cage, and the cloth and antenna tips drag the change of direction. Jump goes from coil and toe-off through rise, apex and descent according to vertical velocity. Hard and soft landings hold separate drawings for 130 and 75 ms. Hurt has two 140 ms beats. A longer recoil must still leave the next action readable.
+- **Squash, stretch and smear.** Change shape at the joints. Compress knees and coat on a hard landing, narrow and lengthen the travelling silhouette in Rush, then let the hem settle. Keep head volume, two eye positions and two wing roots traceable across the extreme. A short drawn directional stroke can extend the leading edge or trail the Rush. Stop it at the first settling pose. Open the silhouette around the feet and targets.
+- **Secondary action.** Use a short, intentional overlap in scarf, wing and antenna tips. Give a hand lantern weight and a pendulum arc dependent on wrist movement. Review both reversals and the seam. Avoid independent idle oscillators applied to every appendage or unstaged changes of grain, face, lighting or outline.
+- **Threat and farewell.** Keep enemies’ tells tied to the simulation’s warning window and target. Bellkeeper’s aimed, sweep and ring poses use gameplay indices 9, 10 and 11. The closing moth uses evening 8, 9, 10 and 11 with thresholds of 0.20, 0.46 and 0.88 seconds. Reduced Motion holds the readable farewell and flight drawings (evening 10 and flight 9 respectively).
+- **Clock ownership.** Choose 12 or 24 exposures per second when the action warrants it. A held drawing never holds collision, aim, input, parallax or camera. The stage requests the rate allowed by the active display and user preferences up to 120 Hz. Render at the available rate even when two draws use the same cel. [Refresh policy](../../../Sources/RushCore/RefreshPolicy.swift) · [Stage implementation](../../../App/Play/RushStage.swift)
+
+## Review exceptions
+
+The existing flight **11** brake drawing shows a small gap between the open hand and the lantern. Preserve the approved reel. A new release needs a readable intentional arc and catch. Keep a carrying grip connected on new poses. Fine brush grain and some scarf and limb contours vary between painted drawings. Check moving cels side by side with the fixed neutral head and costume before extending a reel. The static [air and impact sheet](../../../ArtSource/InkCel/Loom-flight.png) and [acting sheet](../../../ArtSource/InkCel/Loom-expressions.png) are enlarged studies from the underlying paintings. Their printed numbers are one-based. Use the shipped zero-based indices for runtime comparisons.

@@ -1,0 +1,29 @@
+:root {
+  color-scheme: light;
+  font-family: ui-serif, 'New York', Georgia, serif;
+  font-size: 110%;
+  color: #302835;
+  background: #f6eddb;
+}
+* { box-sizing: border-box; }
+body { margin: 0; line-height: 1.55; }
+header { color: #f6eddb; background: #1c3842; border-bottom: 3px solid #bc955b; }
+.binding, main { width: min(100% - 2.5rem, 43rem); margin-inline: auto; }
+.binding { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .2rem 1.6rem; padding-block: .7rem; }
+.game { font-weight: bold; font-size: 1.2rem; }
+nav { display: flex; gap: 1.1rem; flex-wrap: wrap; }
+nav a { display: inline-flex; align-items: center; min-height: 44px; color: inherit; }
+nav a[aria-current] { text-underline-offset: .3em; text-decoration-color: #e9ae57; }
+main { padding-block: clamp(1.5rem, 4vw, 3.75rem) 4rem; }
+h1, h2 { font-style: italic; line-height: 1.15; text-wrap: balance; }
+h1 { font-size: clamp(2.35rem, 6vw, 3.75rem); margin: 0 0 .65rem; }
+h2 { font-size: 1.4rem; margin: 0 0 .5rem; }
+p { margin: 0; }
+.intro { font-size: 1.13rem; }
+.date { color: #58483c; }
+section { border-top: 1px solid #c8b99e; margin-top: 1.45rem; padding-top: 1.3rem; }
+a { color: #244653; text-decoration-thickness: .08em; text-underline-offset: .15em; overflow-wrap: anywhere; }
+a:focus-visible { outline: 3px solid currentColor; outline-offset: 4px; }
+.contact, .sources { margin-top: 1rem; }
+.contact a { font-weight: bold; display: inline-flex; align-items: center; min-height: 44px; }
+@media (max-width: 28rem) { .binding { flex-direction: column; align-items: flex-start; } }

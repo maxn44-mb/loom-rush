@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-30",
+  "application": "Loom Rush",
+  "version": "1.0",
+  "previousBuild": 13,
+  "installedBuild": 14,
+  "primaryJournalUnchangedBeforeFirstLaunch": true,
+  "backupJournalUnchangedBeforeFirstLaunch": true,
+  "launchConfirmedByCoreDevice": true,
+  "signedReleaseArtworkImagesCompared": 221,
+  "signedReleaseArtworkPixelDifferences": 0
+}

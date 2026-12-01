@@ -1,0 +1,78 @@
+{
+  "target": "iPhone Duo simulator, iOS 27.2",
+  "input": "Host P key sent to focused Device Hub compact simulator window with Capture Keyboard enabled. Visually observed pause and resume.",
+  "pose": "Device Hub Closed, then Open. The relay was paused by the time it was captured immediately before folding. Resume was tapped on the cover. The live cover relay continued onto the reopened inner display.",
+  "framebuffers": {
+    "keyboard-pause.png": "inner display 3, 2853 × 2007",
+    "cover-playing.png": "cover display 1, 1398 × 2034",
+    "reopened-playing.png": "inner display 3, 2853 × 2007"
+  },
+  "samples": [
+    {
+      "condition": "paused",
+      "runID": "33884291-E5B9-46B6-A980-7F976BE40E8E",
+      "room": 2,
+      "name": "Spindle Crossing",
+      "health": 4,
+      "enemyCount": 1,
+      "phase": "playing",
+      "simulatedSeconds": 72.692,
+      "lampsLit": 0,
+      "pollen": 0,
+      "timeUTC": "2026-11-30T00:11:36.324467+00:00"
+    },
+    {
+      "condition": "resumed",
+      "runID": "33884291-E5B9-46B6-A980-7F976BE40E8E",
+      "room": 2,
+      "name": "Spindle Crossing",
+      "health": 4,
+      "enemyCount": 1,
+      "phase": "playing",
+      "simulatedSeconds": 79.042,
+      "lampsLit": 0,
+      "pollen": 0,
+      "timeUTC": "2026-11-30T00:11:58.894189+00:00"
+    },
+    {
+      "condition": "folded-cover",
+      "runID": "33884291-E5B9-46B6-A980-7F976BE40E8E",
+      "room": 2,
+      "name": "Spindle Crossing",
+      "health": 4,
+      "enemyCount": 1,
+      "phase": "playing",
+      "simulatedSeconds": 79.042,
+      "lampsLit": 0,
+      "pollen": 0,
+      "timeUTC": "2026-11-30T00:12:40.887288+00:00"
+    },
+    {
+      "condition": "folded-running",
+      "runID": "33884291-E5B9-46B6-A980-7F976BE40E8E",
+      "room": 2,
+      "name": "Spindle Crossing",
+      "health": 4,
+      "enemyCount": 1,
+      "phase": "playing",
+      "simulatedSeconds": 89.05,
+      "lampsLit": 0,
+      "pollen": 0,
+      "timeUTC": "2026-11-30T00:12:49.249887+00:00"
+    },
+    {
+      "condition": "reopened",
+      "runID": "33884291-E5B9-46B6-A980-7F976BE40E8E",
+      "room": 2,
+      "name": "Spindle Crossing",
+      "health": 4,
+      "enemyCount": 1,
+      "phase": "playing",
+      "simulatedSeconds": 119.058,
+      "lampsLit": 0,
+      "pollen": 0,
+      "timeUTC": "2026-11-30T00:13:17.383594+00:00"
+    }
+  ],
+  "sampleSource": "Decoded Debug QA journal checkpoints. The phase field is the simulation phase; interface pause is recorded visually."
+}

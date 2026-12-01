@@ -1,0 +1,46 @@
+{
+  "device": "Unfolded iPhone Duo simulator",
+  "points": [
+    951,
+    669
+  ],
+  "scale": 3,
+  "note": "Pixel bounding boxes of solid copper heart and brass pause ink. Coordinates are left, top, right-exclusive, bottom-exclusive.",
+  "build5": {
+    "pixels": [
+      2853,
+      2007
+    ],
+    "hearts": [
+      48,
+      47,
+      267,
+      90
+    ],
+    "pause": [
+      2720,
+      68,
+      2755,
+      94
+    ]
+  },
+  "build6": {
+    "pixels": [
+      2853,
+      2007
+    ],
+    "hearts": [
+      90,
+      47,
+      309,
+      90
+    ],
+    "pause": [
+      2720,
+      68,
+      2755,
+      94
+    ]
+  },
+  "additionalLeadingPoints": 14
+}

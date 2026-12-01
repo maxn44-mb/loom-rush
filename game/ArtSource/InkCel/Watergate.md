@@ -1,0 +1,16 @@
+# The approach from the tarn
+
+| Production field | Watergate and lily |
+| --- | --- |
+| Purpose | Give the fly-in a recognizable destination at Loom’s scale. The distant island establishes the castle, while a closer view shows the water steps, pointed portal and illuminated room beyond. |
+| Place | Night exterior at the entrance to the walkable hall. A small group of waterlilies occupies the near water during the wide shot. |
+| Visual evidence | The existing island establishes the lit entrance under the rose. The studio threshold supplies the paired lamps, pointed masonry and moth mark. The studio fronds establish the lake flora. The registered wing cycle and original tarn film establish Loom’s flight. |
+| Direction | Use the studio’s cool shadow planes, a single local warmth, supported architecture and held flight drawings. Leave clear air around Loom and the illustrated wordmark. |
+| Invariants | The moth keystone sits over the arch. The two lanterns have brackets. The steps reach the water. The soft interior light falls through a second arch onto the sill. The lily’s paired stem and bud end at pads on the waterline. |
+| Scale | The waterside study is 1536 × 1024. The full-width wall and the 372 × 538 rear gallery retain that registration. The separately painted lily group exports at 820 × 203. The living layout sizes the group from the actual viewport. |
+| Behaviour | The forward track carries the foliage past the slower island and mountain. A dissolve along Loom’s flight picks up the gate at water level. The jamb and recessed gallery move independently. A short match on the direction of flight carries him across the threshold to the playable sill. |
+| Readability | The pale cap and wings are the first moving shape. The letterforms occupy open sky above their path. They dissolve as the lit arch becomes the destination. Water reflections and the lily have low contrast beside Loom. |
+| Technical contract | The three registered images are `cel_arrival_watergate`, `cel_arrival_gallery` and `cel_arrival_waterlily`. The gallery lies behind the pierced wall. The lily uses straight alpha with clear margins. |
+| Acceptance | Compare the earlier and revised flights at matching story beats on the unfolded Duo. Review the approach at 1×, stop on the doorway and landing, inspect a compact crop and observe the reduced-motion hold. A floating plant bed, exposed cut edge, separated lamp or obscured destination requires a retake. |
+
+**Master production.** OpenAI image generation made the two local master paintings. The initial gate brief asked for a low oblique view along the island’s wall, a thick open arch on the right, three water steps, and a small warm room beyond. The refinement used the first pass, the studio’s island and the registered threshold as image inputs. It specified a moth keystone, two mounted amber lanterns, touched gilt along the bevel and small yellow-green leaves. The lily brief supplied the earlier foreground strip and the island. It requested one low cluster of split pads with a side-view ivory flower and a bud, transparent ground, subdued celadon and a short reflection. The production images contain no baked lettering or actors. [Gate](Plates/watergate.png) · [Waterlily](Plates/waterlily.png) · [Registration recipe](register_watergate.py)

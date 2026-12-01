@@ -1,0 +1,131 @@
+{
+  "hall": {
+    "size": [
+      2853,
+      2007
+    ],
+    "meanAbsoluteRGBDifferenceOf255": [
+      0.00012,
+      0.00013,
+      0.00017
+    ],
+    "changedBoundingBox": [
+      2847,
+      0,
+      2853,
+      17
+    ],
+    "wholeFramebuffer": {
+      "pixelsCompared": 5725971,
+      "changedPixels": 75,
+      "maxAbsoluteChannelDifferenceOf255": 78
+    },
+    "gamePixels": {
+      "systemMaskApplied": true,
+      "maskCoordinates": "Decoded screen pixels, top-left origin, right and bottom exclusive",
+      "excludedSystemBounds": {
+        "gestureBar": [
+          1040,
+          1952,
+          1824,
+          2000
+        ],
+        "upperRightCorner": [
+          2816,
+          0,
+          2853,
+          32
+        ]
+      },
+      "pixelsCompared": 5687155,
+      "changedPixels": 0,
+      "maxAbsoluteChannelDifferenceOf255": 0
+    }
+  },
+  "grove": {
+    "size": [
+      2853,
+      2007
+    ],
+    "meanAbsoluteRGBDifferenceOf255": [
+      0.0375,
+      0.00446,
+      0.00968
+    ],
+    "changedBoundingBox": [
+      1056,
+      1967,
+      1808,
+      1985
+    ],
+    "wholeFramebuffer": {
+      "pixelsCompared": 5725971,
+      "changedPixels": 13375,
+      "maxAbsoluteChannelDifferenceOf255": 29
+    },
+    "gamePixels": {
+      "systemMaskApplied": true,
+      "maskCoordinates": "Decoded screen pixels, top-left origin, right and bottom exclusive",
+      "excludedSystemBounds": {
+        "gestureBar": [
+          1040,
+          1952,
+          1824,
+          2000
+        ],
+        "upperRightCorner": [
+          2816,
+          0,
+          2853,
+          32
+        ]
+      },
+      "pixelsCompared": 5687155,
+      "changedPixels": 0,
+      "maxAbsoluteChannelDifferenceOf255": 0
+    }
+  },
+  "boss": {
+    "size": [
+      2853,
+      2007
+    ],
+    "meanAbsoluteRGBDifferenceOf255": [
+      0.02429,
+      0.02992,
+      0.01326
+    ],
+    "changedBoundingBox": [
+      1056,
+      0,
+      2853,
+      1985
+    ],
+    "wholeFramebuffer": {
+      "pixelsCompared": 5725971,
+      "changedPixels": 13186,
+      "maxAbsoluteChannelDifferenceOf255": 64
+    },
+    "gamePixels": {
+      "systemMaskApplied": true,
+      "maskCoordinates": "Decoded screen pixels, top-left origin, right and bottom exclusive",
+      "excludedSystemBounds": {
+        "gestureBar": [
+          1040,
+          1952,
+          1824,
+          2000
+        ],
+        "upperRightCorner": [
+          2816,
+          0,
+          2853,
+          32
+        ]
+      },
+      "pixelsCompared": 5687155,
+      "changedPixels": 0,
+      "maxAbsoluteChannelDifferenceOf255": 0
+    }
+  }
+}

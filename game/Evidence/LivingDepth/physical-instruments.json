@@ -1,0 +1,146 @@
+{
+  "hardware": "Paired iPhone Duo, unfolded built-in display",
+  "os": "iOS 27.3 (24C5049f)",
+  "app": "Optimized -O development build with DEBUG sampling, separate sandbox, real Core Motion, Standard; room 23 stress fixture",
+  "instrumentsVersion": "27.2 (27B52)",
+  "gamePerformance": {
+    "recordingSeconds": 10,
+    "mode": "Windowed (5 seconds)",
+    "attachedProcess": "Loom Rush",
+    "displayTrack": "Built-In Display 2",
+    "activePixelDimensions": [
+      2007,
+      2853
+    ],
+    "appDisplayedSurfaceIntervals": {
+      "count": 203,
+      "firstTraceSecond": 8.274969208,
+      "lastTraceSecond": 9.983439166,
+      "meanPerSecond": 118.23444659013431,
+      "intervalMs": {
+        "p50": 8.334,
+        "p95": 8.335958,
+        "p99": 12.500959,
+        "max": 20.835166
+      }
+    },
+    "appCAMetalDrawablePresentedHandlers": {
+      "count": 206,
+      "firstTraceSecond": 8.258665333,
+      "lastTraceSecond": 9.992192375,
+      "meanPerSecond": 118.25601506826682,
+      "intervalMs": {
+        "p50": 8.338333,
+        "p95": 8.518792,
+        "p99": 12.392917,
+        "max": 20.905417
+      }
+    },
+    "fullFinalOneSecondSurfaceSwaps": 117,
+    "metalCommandBufferCompletionRows": 464,
+    "scope": "The full recording was ten seconds. The detailed exported display and presentation rows cover their listed retained interval; the last complete one-second display bucket is reported separately.",
+    "gameGPUActiveIntervalMs": {
+      "attributedInteriorFrameNumbers": 191,
+      "method": "Union of top-level active vertex, fragment and compute intervals attributed to Loom Rush per frame number. Boundary frame numbers and compositor-process work are excluded.",
+      "p50": 1.688334,
+      "p95": 2.079083,
+      "p99": 2.568459,
+      "max": 2.624209
+    }
+  },
+  "pairedTimeProfilerAndDisplay": {
+    "configuredRecordingSeconds": 14,
+    "template": "Time Profiler with Display",
+    "fixture": "Cold launch of identical seeded room 23 stress encounter. The retained display spans are reported per run.",
+    "runs": {
+      "standard": {
+        "display": {
+          "attributedPresentations": 569,
+          "firstTraceSecond": 10.878893416,
+          "lastTraceSecond": 15.612605541,
+          "displayedSurfacesPerSecond": 119.99039759943155,
+          "p50IntervalMs": 8.334,
+          "p95IntervalMs": 8.334166,
+          "p99IntervalMs": 8.334208,
+          "maximumIntervalMs": 8.33425,
+          "completeOneSecondSwapCountsInAppInterval": [
+            120,
+            120,
+            120,
+            120
+          ]
+        },
+        "cpu": {
+          "sampleRows": 1252,
+          "sampleScope": "Statistical samples in the retained time-profile table. Counts are samples, not exclusive CPU durations.",
+          "leafImageSampleCounts": {
+            "libsystem_kernel.dylib": 179,
+            "libsystem_pthread.dylib": 164,
+            "SpriteKit": 147,
+            "IOKit": 99,
+            "libswiftCore.dylib": 76,
+            "libobjc.A.dylib": 64,
+            "CoreFoundation": 48,
+            "unattributed": 40
+          },
+          "firstAppFrameSampleCounts": {
+            "main": 608,
+            "RushStage.render(input:delta:)": 52,
+            "RushStage.update(_:)": 32,
+            "sprite #1 (_:_:_:_:_:_:) in RushStage.render(input:delta:)": 21,
+            "partial apply for closure #1 in RushAudio.play(_:)": 8,
+            "Cabinet.tick(_:)": 7,
+            "<deduplicated_symbol>": 5,
+            "Cabinet.syncWorld()": 5
+          }
+        }
+      },
+      "off": {
+        "display": {
+          "attributedPresentations": 434,
+          "firstTraceSecond": 11.738808083,
+          "lastTraceSecond": 15.422436166,
+          "displayedSurfacesPerSecond": 117.54715466479954,
+          "p50IntervalMs": 8.334,
+          "p95IntervalMs": 8.338166,
+          "p99IntervalMs": 16.667875,
+          "maximumIntervalMs": 20.835166,
+          "completeOneSecondSwapCountsInAppInterval": [
+            120,
+            115,
+            119
+          ]
+        },
+        "cpu": {
+          "sampleRows": 864,
+          "sampleScope": "Statistical samples in the retained time-profile table. Counts are samples, not exclusive CPU durations.",
+          "leafImageSampleCounts": {
+            "libsystem_kernel.dylib": 122,
+            "SpriteKit": 116,
+            "libsystem_pthread.dylib": 90,
+            "IOKit": 70,
+            "libswiftCore.dylib": 55,
+            "libobjc.A.dylib": 51,
+            "CoreFoundation": 36,
+            "RoomRush": 32
+          },
+          "firstAppFrameSampleCounts": {
+            "main": 433,
+            "RushStage.render(input:delta:)": 31,
+            "sprite #1 (_:_:_:_:_:_:) in RushStage.render(input:delta:)": 16,
+            "Cabinet.tick(_:)": 10,
+            "<deduplicated_symbol>": 9,
+            "RushStage.update(_:)": 9,
+            "CabinetVault.write(_:)": 7,
+            "partial apply for closure #1 in RushAudio.play(_:)": 6
+          }
+        }
+      }
+    }
+  },
+  "cleanup": {
+    "qaBundle": "games.lumenworks.roomrush.depthqa",
+    "qaBundleRemoved": true,
+    "originalBundleStillInstalled": "games.lumenworks.roomrush (1.0 build 5)"
+  }
+}

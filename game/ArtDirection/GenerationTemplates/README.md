@@ -1,0 +1,44 @@
+# Studio briefs
+
+Start from [ARTWORK.md](../../ARTWORK.md). Use these for hand drawing, procedural art, image-conditioned generation or a mixed process. A successful brief can end in reusing a registered cel. Keep source references and any prompt alongside the master. Never feed an unreviewed return back as the sole model for the next generation.
+
+## Before making art
+
+Fill in all ten fields for the specific asset. Use filenames and cell indices, and measure the target view. A static prop can say “stationary, no interaction” in field 7.
+
+| Field | Record |
+| --- | --- |
+| 1. Purpose | The single action, feeling or piece of information this contributes. Can an existing asset serve it? |
+| 2. Place | World, room or screen, layer, neighbouring actors and game state. |
+| 3. Visual evidence | Approved model and nearest pose or object, plus a screenshot at the intended location. List the actual image inputs. |
+| 4. Applicable rules | Relevant constitution sections and relevant exception or rejection example. |
+| 5. Invariants | Measured landmarks, perspective, source of light, sampled pigments, recognisable negative spaces and equipment. |
+| 6. Scale | Live dimensions in world units or points, export texels, viewport and close-up needs. |
+| 7. Behaviour | States, cue, transitions, contact or pivot, exposure order/holds and interaction target. |
+| 8. Readability | What must be perceived first, by shape as well as value or colour, and behind what action. |
+| 9. Technical contract | Catalogue ID, exact canvas/cell count, alpha or opaque ground, registration, layer order and destination. |
+| 10. Acceptance | Named side-by-side, gameplay fixture, motion or reduced-settings checks, and what would cause a retake. |
+
+**Example, a new listening hold in the castle.** Loom pauses to hear the returning light on the nave sill. Attach the Loom turnaround, Wick breath[0], the listening pose in the acting sheet and the hall capture. Apply Character models and Animation. Lock boot soles, ivory cheek mass, far eye, double lamp, wing roots and forked scarf. Use the 144 × 148 transparent cell, displayed in the same 26.4 × 27.2 world-unit rectangle. Keep the original view and cap. Lift the gaze and delay the scarf slightly on the return. Inspect the transition to walk at full input speed. Pass only if the glance reads on a compact phone and the feet, held lantern and both equipped dye overlays register before, during and after the hold.
+
+## Reusable prompt body
+
+> Create [deliverable] for [place and purpose] in Loom Rush. Follow the attached Loom Rush visual references and the populated brief. Match [specific model landmarks, value groups and paint handling]. In the supplied in-game view the subject occupies [size and position] beside [neighbour]. Keep [gameplay area] clear for [action]. Use [light direction, local colour samples, ink and material]. Deliver [canvas, layers, alpha, registration and state order]. The acceptance view is [reference/candidate comparison and live test]. Include only the items named in the brief.
+
+Read the constitution locally. Most image tools cannot read a repository path. **Attach the actual images** and express the relevant dimensions and visual rules in the prompt. Extend the common body with one of these production briefs.
+
+| Brief | Attach from this project | Add to the prompt |
+| --- | --- | --- |
+| **Character artwork** | [Registered character references](../References/Characters/README.md), [four-view Loom](../../ArtSource/InkCel/Loom-turnaround.jpg), nearest transparent body cel | Draw [one view and acting intention]. For Loom’s pilot family, match cap, eyes, cheek, boot and grip landmarks to [cell] and keep both lights distinct. For every subject show the expected limbs and occlusions. Use a transparent field with edge clearance. For a new character, state its job and the silhouette that identifies it beside Loom. |
+| **Character animation frames** | [Exposure references](../References/Animation/README.md), nearest runtime strip, preceding and following clear pose | Draw the [key / passing / settle] for [action] sharing the supplied camera and pivot. Lock [contact]. Show the force in [joint] and delayed response in [wing, antenna or cloth]. Keep overlays registerable. Specify cell order and intentional holds separately from unique drawings. Return equal canvases with clear gutters. |
+| **Enemy** | [Company sheet](../References/Characters/README.md), nearest creature and a screenshot of its platform | Give [creature] a working relationship to [machine/plant]. Use [distinct mass and joint]. Stage a readable rest, threatened direction, tell, strike and recovery at [live size]. Identify the visible gap between [moving parts]. Preserve the gameplay target, danger colour and timings. |
+| **Boss** | [Bellkeeper model](../References/Characters/README.md), [arena view](../References/Environments/README.md), nearest timed tell | Convey [personality] with [body mass] and one opposing moving weight. Draw the intake, aimed warning, release and recoil to the existing attack windows. Give the silhouette clear air against the arena landmark. A portrait must match the encounter drawing, including the attack-facing side. |
+| **Environmental background** | [Rendered set](../References/Environments/README.md), corresponding [production plate](../../ArtSource/InkCel/Plates/), the journey brief and gameplay footprint | Stage [one setting and landmark] in side elevation. Mark the sill, horizon, support and quiet band at Loom height. Use [one cool dominant and a motivated warm pool]. Plan complete sky, distance, structure, decoration and atmosphere. Paint through moving cutouts and reserve bleed. Inspect a value thumbnail before detailing. |
+| **Environmental decoration** | Nearest prop from [garden, hardware or joinery](../../ArtSource/InkCel/Plates/), receiving set and restoration state | Draw [specific article or plant] used by [inhabitant]. Attach it at [bracket, root or base] on [named plane]. Keep the outline subordinate to a character and distinct from a hazard. If earned or animated, show the same unlit/lit mount or attachment through its entire swing. |
+| **Interface asset** | [Rendered spread](../References/Interface/README.md), [print proof](../../ArtSource/InkCel/Interface-proof.jpg), nearest cut tag/slip and current layout | Compose [action or information] as [specific book, tag, journal leaf or illustrated object]. Place the subject, reserve a measured text area and leave corners usable for stretching. Specify normal, pressed, selected and unavailable treatments as needed. Typeset accessible copy in the app. Keep meaningful marks separable at target size. |
+| **Upgrade icon** | [Existing fittings strip](../../App/Art/RoomArt/cel_works_fittings.png) and [workbench](../../Evidence/InkCel/iPad/workbench.jpg) | Draw one physical [tool/charm] whose shape implies [effect]. It must read at 40 pt among the other choices. Match the upper-left catch, muted metal, clear interior shape and surrounding gutter. Use the 116 × 116 cell for this strip. Keep the catalogue position tied to the fitting ID. |
+| **Cosmetic item** | Base pose and exact reel, [registration masks](../../ArtSource/InkCel/wing-registration.json), other equipped item and wardrobe view | Fit [item] only to [scarf/wing or named furnishing]. Use [pigment and approved material]. Leave face, equipment and contact visible. Match every body cell, including air and farewell, and the small wardrobe sample. Supply transparent overlays or state art aligned to the existing anchor. |
+| **Visual effect** | [Event effects](../References/Effects/README.md), [drawn spark and Rush strokes](../../ArtSource/InkCel/paint_sparks.py), actual room capture | Express [event] with [one readable shape]. Start at [contact/source], travel along [bearing], end by [event/time]. Specify duration, exposure count, peak extent, allegiance and reduced settings. Leave the enemy tell and next landing readable while effects overlap. |
+| **Cinematic artwork** | [Tarn opening](../../Evidence/InkCel/tarn-flight.mp4) or [last spark](../../Evidence/InkCel/last-spark.mp4), matching set and registered close-up | Stage [story beat] around [single physical light] and [subject]. Specify the entry pose, eye line, travel and exit match into the playable view. Preserve the model at both scales, separate moving mattes and mark the doorway or landing pivot. Supply a skippable transition and reduced-motion hold appropriate to the existing sequence. |
+
+Return the candidate, its recipe and comparisons to the [review gate](../QualityChecks/Review.md). The [original actor prompts](../../ArtSource/InkCel/Actor-prompts.json), [set paint orders](../../ArtSource/InkCel/Scenery.md) and [print prompts](../../ArtSource/InkCel/Interface.md) are production history. Adapt them to the current constitution, especially the quieter action band.

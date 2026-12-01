@@ -1,0 +1,126 @@
+{
+  "reference": "ArtDirection/References/Characters/company-models.jpg",
+  "brief": "Use case: illustration-story, production asset for the original game Loom Rush. The attached image is the game's approved CAST FINISH and pose reference. Draw a NEW single creature in exactly that small-scale warm ink-and-cel production: weighted hand-tapered plum-brown contour, compact shadow planes, warm upper-left opaque gouache accents, soft warm painted edges, storybook expressive staging. Avoid photorealism, 3D, glossy surfaces, neon, bloom and tiny busy detail. Deliver ONE transparent animation master with precisely EIGHT separately drawn complete exposures of the SAME single creature. Landscape master with a rigid 4-column by 2-row invisible grid of EQUAL cells, centered one isolated full figure per cell. Eight figures total. Face right or front-right consistently. Keep the camera scale, body volume and camera angle constant across the sheet. Keep all anatomy/props inside that cell with generous transparent margins; no overlap or contact between drawings. Transparent empty background, no text, no titles, no labels, no lines, no texture board, no ground shadows, no particles. Read row-major, left to right top then bottom. The image must be original game artwork.",
+  "cast": [
+    {
+      "id": "royal_guardian",
+      "name": "Herald Beetle",
+      "model": "A small royal hussar beetle with low dark-umber body, russet segmented shell interrupted by a single large folded plum wing cover edged in aged gilt, an upturned tapered ivory ceremonial trumpet horn firmly attached to its brow, two brass-toed pairs of short visible boots and two rear legs tucked behind the body. Its face is a serious little brown mask with one dot eye and heavy eyebrow. The big trumpet/horn and bold plum mantle are its two identifying shapes. It rushes across a ledge and brings itself up short. Maintain identical plate count, leg count, mantle, single horn and face each time.",
+      "poses": [
+        "neutral stands upright, weight evenly on soles",
+        "first walking heel and shifted mantle",
+        "other walking heel and mantle follow through",
+        "lowered head and compressed front knees, committed charge tell",
+        "charges right with extended legs and horizontal horn",
+        "brakes with weight low and front toe planted",
+        "winces and folds horn toward shoulder",
+        "tired crouch, closed eye and head bowed"
+      ]
+    },
+    {
+      "id": "rooftops_guardian",
+      "name": "Gutter Hopper",
+      "model": "A little spring-loaded rain cricket built to clear gutters, weathered celadon copper folded rain-gutter body, a single warm brass dew-catching cup on the upper back with a dark open mouth, amber eye and two fine curved antennae. A long clearly jointed hind-leg pair like folded gutter shears, plus two short forelegs and a quiet visible middle leg. Side profile aimed RIGHT, readable slant from knee to foot. Distinct silhouette from a beetle. It vaults then sends two ricocheting drops when its feet strike the roof. No projectile effects, no free-floating extras.",
+      "poses": [
+        "rest with bent rear knee and cup upright",
+        "low forward walk",
+        "high passing step",
+        "deep coil, heel down and cup tips back",
+        "fully extended vault, feet stretched left and feelers forward",
+        "land solidly, rear spring compressed against belly",
+        "braced recoil with closed eye",
+        "rest low, folded exhausted knee"
+      ]
+    },
+    {
+      "id": "clouds_guardian",
+      "name": "Lantern Moth",
+      "model": "A small airborne cloud-tending lantern hawkmoth in right-looking profile: rounded deep indigo-petrol head with exactly two bead antennae, tapered abdomen with an integrated honey lamp at the tail, two triangular forewings and two smaller hindwing lobes, no garments. Broad desaturated midnight-teal wing fields enclosing one cream crescent per forewing; direct warm cream accents and a single slender dark-plum contour. The profile is a droplet with a sharp paired wing sweep, distinct from Loom and from the purple company moth. It glides then folds for a nose-first dive at a locked target. No added motion marks.",
+      "poses": [
+        "neutral hover with high wings",
+        "wings lifted, head leads",
+        "wings cup low, tail lamp behind",
+        "intent gaze, wings drawn back above abdomen",
+        "needle-shaped forward diving sweep",
+        "wings brake wide, head lifts",
+        "wing tips rise and shut eyes in a small recoil",
+        "settled wings cupped around tail, eyes closed"
+      ]
+    },
+    {
+      "id": "dungeons_guardian",
+      "name": "Lock Sentry",
+      "model": "A small foundry lock automaton in side profile aimed RIGHT: old brass keyhole escutcheon shaped head/body, long dark keyhole shaped face opening framing one amber eye high in its round top, two-part shorter double bore bronze sluice spout on the front and three clearly splayed blackened teal/brass tripod feet below the tapering plate. Its keyhole silhouette and spout stay clear at stamp scale. Peek of jade patina on dull brass, small amber beneath eye for a local source. No extra keys or objects. Aims the single spout then opens its split muzzle for two bolts.",
+      "poses": [
+        "neutral settled with spout short",
+        "subtle weight shift through near hinge",
+        "passing foot plants and case sits upright",
+        "three feet brace, eye narrows, barrel extends",
+        "muzzle opens for a split bolt, recoil begins",
+        "face and barrel draw back, legs grounded",
+        "startled tilt onto the other foot and lids squeeze",
+        "escutcheon down and eye closed"
+      ]
+    },
+    {
+      "id": "royal_keeper",
+      "name": "The Gilt Regent",
+      "model": "An entirely new ORIGINAL theatrical royal beetle marionette boss, large compact oval body in deep damson ceremonial mantle, swept triangular scalloped gilded elytra opening like two folding fans. The old brass mask is expressive, with a low bifid crest clearly joined to its head like one crown, two fierce dark eyebrows and small warm eyes. Two short visible arms ending in leaf-like gloves hold the articulated fan edges. Two diminutive pointed feet below robe. A floating, heavy yet courtly figure. Crown and broad wing fans are its silhouette, NO bell body. Same trim and two hands every time. Attacks by opening the attached fans to cast a crown of three rays and by leaning into a direct lunge. No rays in the drawing.",
+      "poses": [
+        "rest, robe gathered, head upright",
+        "alert, one shoulder raised and fans slightly loosen",
+        "breathing low, fan tips droop in overlap",
+        "anticipation with fans wound tight and proud chin lowered",
+        "both attached wing fans open wide in a precise royal salute",
+        "side-facing compact lunge right with one shoulder forward",
+        "recoil with shoulders raised and closed lids",
+        "defeated courtly bow with crown attached and wings folded"
+      ]
+    },
+    {
+      "id": "rooftops_keeper",
+      "name": "The Vane Warden",
+      "model": "An entirely new ORIGINAL mechanical weathercock guardian of the castle roof, a rounded hollow body of aged teal copper, bold graphic curved long brass beak, fierce amber eye, short reddish copper comb, two copper feather wings with a single lighter fold, a dark triangular vane tail shaped as three joining barbs behind and a short pointed finial under the belly where it once perched. Right-looking stage profile, slightly three-quarter. Hovers like a loosened weather vane. Carefully keep comb, hooked beak, pair of wings, tail and finial attached. Squat and powerful, no stand or ground pole, absolutely no letters. The vane twists and throws crosswind lanes; wind up its wings like sails, swing, brake.",
+      "poses": [
+        "quiet buoyant neutral, beak level",
+        "chin lifts and tail dips",
+        "lower proud head as wings settle",
+        "twists back, wing rises like a small sail",
+        "sweeps one wing open across its body, beak lunges forward",
+        "brakes with other wing up and tail flared",
+        "winces with closed lid and wings folded forward",
+        "slumps with finial still attached and tail drooping"
+      ]
+    },
+    {
+      "id": "clouds_keeper",
+      "name": "The Nimbus Weaver",
+      "model": "An entirely new ORIGINAL cloud silk weaver spider puppet boss suspended without visible wire. Compact large pearly oval silk-bobbin abdomen with two deep indigo rims and sparse broad diagonal thread bands; smaller teal face with two dark almond eyes and expressive lids; precisely eight legs attached to the middle thorax, arched in four paired long tapered pewter-plum limbs with tiny spindle tips at the two front feet. Three-quarter near-frontal view with face looking slightly right. Broad spider silhouette, open air windows between legs, single brass spool-shaped abdomen organ, no wings, no scenery cloud. Gentle until threatened; weaves an open ring with the front leg pair then tucks into a fast falling dive. Keep body proportions and eight accounted-for legs constant; use real overlap cleanly.",
+      "poses": [
+        "suspended rest with front legs gently curved",
+        "drawn-in quiet hold, bobbin tilted",
+        "passing silk sweep, front legs extend toward one side",
+        "intent stare, forelegs curl around central negative space",
+        "forelegs part to frame an unfinished ring and show the face",
+        "all legs tuck tight, pointed face leads the descending dive",
+        "winces with inner legs crossed loosely and lid squeezed",
+        "soft exhausted fold beneath the bobbin"
+      ]
+    },
+    {
+      "id": "dungeons_keeper",
+      "name": "The Sluice Keeper",
+      "model": "An entirely new ORIGINAL suspended castle-cistern keeper, a squat iron gate automaton with a rounded shoulder arch and heavy rectangular mouth like a portcullis valve, two brass triangular brows over expressive amber recessed eyes. Its upper back carries one large four-spoke wheel with a strong open center, mounted to its stem, forming a very distinctive halo-like industrial silhouette. Two heavy linked arms run out from the sides, ending in broad sluice-paddle hands. Two small dangling boot-shaped counterweights under the grille. Treat it as an old plumbing fitter made into a living gate, in oxidized green, soot plum iron shadows and a few buff polished edges. Front three-quarter facing slightly RIGHT. One wheel, two arms, two feet, single grille every time. Floods the floor by hauling on its gate arms, opens its jaws for a narrow burst. No water or shots in these isolated drawings.",
+      "poses": [
+        "hovering square neutral with arms down, grill closed",
+        "turning the back wheel a little, one elbow higher",
+        "settling with weight tipped away and wheel steady",
+        "braces both elbows high, gate clamped and brow lowered",
+        "hauls both gate arms apart with grate open",
+        "leans forward with narrow open grille and arm forward",
+        "winces with one raised shoulder, wheel and feet attached",
+        "drawbridge-like chin drops and paddles droop"
+      ]
+    }
+  ]
+}

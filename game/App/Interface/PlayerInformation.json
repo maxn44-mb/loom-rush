@@ -1,0 +1,45 @@
+{
+  "updated": "30 November 2026",
+  "supportEmail": "max.nichols44@gmail.com",
+  "siteURL": "https://maxn44-mb.github.io/loom-rush/",
+  "privacy": [
+    {
+      "heading": "Playing Loom Rush",
+      "body": "Max Nichols develops Loom Rush. The game runs offline. It does not collect personal data, track players, show ads or send gameplay to the developer or other companies. You can play without an account."
+    },
+    {
+      "heading": "Your saved game",
+      "body": "Loom Rush keeps your round checkpoint, journal, unlocks and settings in its private storage on your device. It keeps a second local copy to help recover an interrupted save. The developer cannot read or recover either copy."
+    },
+    {
+      "heading": "Deleting your progress",
+      "body": "Choosing Delete App removes the game and its local saves. Offloading the app keeps those saves. If you back up your device, your backup may also include Loom Rush data. You can manage or delete those backups through Apple’s backup settings or on the computer that holds them."
+    },
+    {
+      "heading": "When you ask for help",
+      "body": "If you email support, the developer receives your email address, message and any attachments you choose to send. The developer and the email service used to handle the message process it to answer your request. Correspondence is kept for as long as needed to resolve and follow up on the request, or as required by law. You can ask for a copy or deletion by replying to the conversation."
+    },
+    {
+      "heading": "Visiting the website",
+      "body": "The online privacy and support pages are hosted on GitHub Pages. GitHub logs visitors’ IP addresses for security. These pages use no analytics, advertising scripts or tracking cookies. Reading the policy inside the game uses the copy included with the app."
+    }
+  ],
+  "support": [
+    {
+      "heading": "How do I start or resume a round?",
+      "body": "Walk to the lit doorway in the castle and choose Begin round. If you already have a saved round, choose Resume round. To stop midway, open Pause and choose Save & return. End round closes the round and banks its result."
+    },
+    {
+      "heading": "How do I fight?",
+      "body": "Loom fires needles at nearby foes. Jump onto a foe to stomp and bounce, or use Rush to burst through foes and incoming shots. A blue flash at Loom’s boots and a chime tell you when Rush is ready again."
+    },
+    {
+      "heading": "Where can I adjust the controls or sound?",
+      "body": "Open Settings in the castle or from the pause menu. Sound & feel has separate controls for music, effects and haptics. Touch controls changes button size, position and opacity. Under Display you can reduce motion and flashes or turn off screen shake."
+    },
+    {
+      "heading": "Can I recover a missing save?",
+      "body": "Keep the game installed while investigating. If the game reports a newer journal, install the latest version available to you and reopen it. If you deleted the app, an earlier device backup may contain your save. The developer has no remote copy."
+    }
+  ]
+}

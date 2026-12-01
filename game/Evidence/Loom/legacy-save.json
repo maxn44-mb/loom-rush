@@ -1,0 +1,27 @@
+{
+  "source": "Build 3 executable to build 4 on the same unfolded Duo simulator, using the QA journal",
+  "unchangedJournalFields": [
+    "activeID",
+    "bells",
+    "bestRoom",
+    "dailyBest",
+    "discovered",
+    "recent",
+    "selectedPilot",
+    "settings",
+    "totalKills",
+    "totalPollen",
+    "totalRuns",
+    "tutorialStep"
+  ],
+  "previousBestRoom": 6,
+  "resumedRoom": 1,
+  "rawPilot": "wick",
+  "displayPilot": "Loom",
+  "music": false,
+  "elapsedBefore": 0.9083333333333325,
+  "elapsedAfter": 1.5166666666666637,
+  "identicalRoom": true,
+  "identicalRunID": true,
+  "identicalSeed": true
+}

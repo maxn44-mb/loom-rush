@@ -1,0 +1,34 @@
+{
+  "date": "2026-11-30",
+  "version": "1.0",
+  "build": 11,
+  "uniquePassingCases": 48,
+  "bySuite": {
+    "AdaptiveLabelTests": 3,
+    "BellEntranceTests": 2,
+    "CastleTests": 8,
+    "FarewellTests": 3,
+    "FieldGuideTests": 1,
+    "FireflyWindowTests": 3,
+    "InkCelMovementTests": 1,
+    "InkCelTests": 4,
+    "InterfaceGalleryTests": 1,
+    "JourneyFlowTests": 3,
+    "LivingDepthTests": 3,
+    "MotionLifecycleTests": 1,
+    "PhysicalControlTests": 3,
+    "PlayableHomeTests": 1,
+    "ReleaseLabSmokeTests": 1,
+    "RoomRushUITests": 3,
+    "TestingLabTests": 1,
+    "TouchZoneTests": 2,
+    "ViewportTests": 1,
+    "WorkbenchInteractionTests": 3
+  },
+  "packageTests": {
+    "debug": 91,
+    "release": 87
+  },
+  "artCatalogueCount": 218,
+  "frozenReferenceCount": 21
+}

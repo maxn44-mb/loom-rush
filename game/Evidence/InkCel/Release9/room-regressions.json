@@ -1,0 +1,52 @@
+{
+  "devicesAndConfigurations" : [
+    {
+      "device" : {
+        "architecture" : "arm64",
+        "deviceId" : "C39F3601-6A93-48C6-A862-ED4B3ED920AD",
+        "deviceName" : "Loom Ink Cel Studio Duo",
+        "modelName" : "iPhone",
+        "osBuildNumber" : "24B91016s",
+        "osVersion" : "27.2",
+        "platform" : "iOS Simulator"
+      },
+      "expectedFailures" : 0,
+      "failedTests" : 1,
+      "passedTests" : 5,
+      "skippedTests" : 0,
+      "testPlanConfiguration" : {
+        "configurationId" : "1",
+        "configurationName" : "Test Scheme Action"
+      }
+    }
+  ],
+  "environmentDescription" : "RoomRush · Built with macOS 27.3",
+  "expectedFailures" : 0,
+  "failedTests" : 1,
+  "finishTime" : 1796049881.382,
+  "passedTests" : 5,
+  "result" : "Failed",
+  "runtimeWarnings" : [
+
+  ],
+  "skippedTests" : 0,
+  "startTime" : 1796049432.205,
+  "statistics" : [
+
+  ],
+  "testFailures" : [
+    {
+      "failureText" : "Failed to no element found at point {539.74999999999989, 5} while computing gesture coordinates, internal error possibly due to orientation or remote view hosting.",
+      "targetName" : "RoomRushUITests",
+      "testIdentifier" : 4,
+      "testIdentifierString" : "TouchZoneTests/testIndependentThumbsReachOppositeSidesTogether()",
+      "testIdentifierURL" : "test://com.apple.xcode/RoomRush/RoomRushUITests/TouchZoneTests/testIndependentThumbsReachOppositeSidesTogether",
+      "testName" : "testIndependentThumbsReachOppositeSidesTogether()"
+    }
+  ],
+  "title" : "Test - RoomRush",
+  "topInsights" : [
+
+  ],
+  "totalTestCount" : 6
+}

@@ -1,0 +1,80 @@
+{
+  "device": "iPad Pro 11-inch (M5) simulator, portrait, 1668 \u00d7 2420 pixels at 2\u00d7",
+  "input": "Standard intensity; six-degree pitch or yaw mapped through each build\u2019s radial response. Input injected on the render side of Core Motion. Held-pose and native matrix rotation tests are separate.",
+  "comparison": "Previous build and a build with only the revised motion response and camera reserve on the same source checkpoint. Gameplay and artwork clocks frozen before the captures. Each offset is measured against the same build\u2019s neutral frame. Pixel +y is down.",
+  "method": "Hall patches use minimum mean absolute RGB difference across one axis. Grove target paint colors use minimum mismatched silhouette pixels. Player alignment uses the hall\u2019s rendered Loom patch.",
+  "renders": {
+    "before": {
+      "hall": {
+        "up": {
+          "moon": -6,
+          "mural": -2,
+          "Loom": 0
+        },
+        "down": {
+          "moon": 6,
+          "mural": 2,
+          "Loom": 0
+        },
+        "right": {
+          "moon": 8,
+          "mural": 3,
+          "Loom": 0
+        }
+      },
+      "grove": {
+        "up": {
+          "crescent": -6,
+          "pinkBlossom": -2,
+          "hangingLeaf": 3
+        },
+        "down": {
+          "crescent": 6,
+          "pinkBlossom": 2,
+          "hangingLeaf": -3
+        },
+        "right": {
+          "crescent": 10,
+          "pinkBlossom": 3,
+          "hangingLeaf": -4
+        }
+      }
+    },
+    "after": {
+      "hall": {
+        "up": {
+          "moon": -15,
+          "mural": -6,
+          "Loom": 0
+        },
+        "down": {
+          "moon": 15,
+          "mural": 6,
+          "Loom": 0
+        },
+        "right": {
+          "moon": 11,
+          "mural": 4,
+          "Loom": 0
+        }
+      },
+      "grove": {
+        "up": {
+          "crescent": -18,
+          "pinkBlossom": -6,
+          "hangingLeaf": 8
+        },
+        "down": {
+          "crescent": 17,
+          "pinkBlossom": 6,
+          "hangingLeaf": -8
+        },
+        "right": {
+          "crescent": 13,
+          "pinkBlossom": 4,
+          "hangingLeaf": -6
+        }
+      }
+    }
+  }
+}

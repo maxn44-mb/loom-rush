@@ -1,0 +1,51 @@
+{
+  "device": "iPhone 17e",
+  "runtime": "iOS 27.0 (24A5380i)",
+  "deviceIdentifier": "B7DFAF1B-5FBB-4B35-95AE-7818ACDAFC4F",
+  "testTarget": "RoomRushUITests",
+  "suite": "CastleTests",
+  "source": "Native xcodebuild per-case output, Builds/LanternCompactCastle.log",
+  "scope": "Six completed compact cases. The remaining two Castle cases and one FireflyWindow case were reassigned to the unfolded Duo. This session closed between cases.",
+  "passed": 4,
+  "failed": 2,
+  "tests": {
+    "testFirstArrivalLandsInPlayableHallAndCompletionSurvivesRelaunch": {
+      "result": "failed",
+      "durationSeconds": 83.532,
+      "nativeFailure": {
+        "file": "UITests/CastleTests.swift",
+        "line": 31,
+        "message": "XCTAssertEqual failed: (\"XCTWaiterResult(rawValue: 2)\") is not equal to (\"XCTWaiterResult(rawValue: 1)\")"
+      }
+    },
+    "testFirstReturnOpensSanctuaryAndTheArchStaysOpen": {
+      "result": "failed",
+      "durationSeconds": 164.162,
+      "nativeFailure": {
+        "file": "UITests/CastleTests.swift",
+        "line": 187,
+        "message": "Failed to get matching snapshots: Error getting main window kAXErrorServerNotFound"
+      }
+    },
+    "testInterruptedFirstArrivalResumesThenSkipPersists": {
+      "result": "passed",
+      "durationSeconds": 216.67
+    },
+    "testLowerCastlePromptsWindowJournalAndAnsweringBell": {
+      "result": "passed",
+      "durationSeconds": 355.101
+    },
+    "testReducedMotionAndFlashSettingsSurviveReplay": {
+      "result": "passed",
+      "durationSeconds": 160.343
+    },
+    "testReplayKeepsTheResumableShiftAndDoesNotRearmFirstLaunch": {
+      "result": "passed",
+      "durationSeconds": 215.582
+    }
+  },
+  "failureRecordingObservations": {
+    "firstArrival": "The moonlit opening is visible at recording second 26. The screenshot named opening-dusk has already reached the castle hall at second 56. By second 58 the Follow the light welcome is present and the opening Skip has disappeared. The first timed bookmark query began after the hall screenshot.",
+    "firstReturn": "The iOS launch screen still occupies the compact display at recording second 150. XCTest subsequently reported kAXErrorServerNotFound while looking for the arch. There are no gameplay interactions in this failure recording."
+  }
+}

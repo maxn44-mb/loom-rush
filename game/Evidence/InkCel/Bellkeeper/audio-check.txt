@@ -1,0 +1,3 @@
+Original suite 2.60 / 31.20 / 1.95 s. Overture rise 2.73 dB. Quietest warning margin 3.81 dB above loudest comparable music window.
+Chamber suite 2.60 / 31.20 / 1.95 s. Overture rise 3.35 dB. Quietest warning margin 1.84 dB above loudest comparable music window.
+Decoded 48 audio files. Rendered 51200 stereo frames. Measured peak 0.449, absolute six-cue ceiling 0.908.

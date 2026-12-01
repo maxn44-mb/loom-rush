@@ -1,0 +1,27 @@
+{
+  "environment": "Duo simulator, old and redesigned Debug builds, isolated QA save directory. Cold launch with the redesigned executable, verify Music and Resume, enter the existing room, pause and save.",
+  "profileVersion": [
+    2,
+    2
+  ],
+  "unchanged": {
+    "activeID": true,
+    "settings": true,
+    "selectedPilot": true,
+    "tutorialStep": true,
+    "totalRuns": true,
+    "totalKills": true,
+    "totalPollen": true,
+    "bestRoom": true,
+    "recent": true,
+    "bells": true,
+    "dailyBest": true,
+    "discovered": true
+  },
+  "runSeedUnchanged": true,
+  "roomGeometryUnchanged": true,
+  "beforeElapsedSeconds": 1.4749999999999972,
+  "afterElapsedSeconds": 2.833333333333326,
+  "room": 1,
+  "roomName": "Switch Loft"
+}

@@ -1,0 +1,52 @@
+{
+  "devicesAndConfigurations" : [
+    {
+      "device" : {
+        "architecture" : "arm64",
+        "deviceId" : "0D4EDE6E-D68B-4D6C-9632-45989F2404A9",
+        "deviceName" : "iPhone 17e",
+        "modelName" : "iPhone 17e",
+        "osBuildNumber" : "23E244",
+        "osVersion" : "26.4",
+        "platform" : "iOS Simulator"
+      },
+      "expectedFailures" : 0,
+      "failedTests" : 1,
+      "passedTests" : 25,
+      "skippedTests" : 0,
+      "testPlanConfiguration" : {
+        "configurationId" : "1",
+        "configurationName" : "Test Scheme Action"
+      }
+    }
+  ],
+  "environmentDescription" : "RoomRush · Built with macOS 27.3",
+  "expectedFailures" : 0,
+  "failedTests" : 1,
+  "finishTime" : 1796005641.114,
+  "passedTests" : 25,
+  "result" : "Failed",
+  "runtimeWarnings" : [
+
+  ],
+  "skippedTests" : 0,
+  "startTime" : 1796005048.926,
+  "statistics" : [
+
+  ],
+  "testFailures" : [
+    {
+      "failureText" : "Failed to tap \"60 FPS\" Button: No matches found for Elements matching predicate '\"60 FPS\" IN identifiers' from input {(\n    Button, identifier: 'page.back', label: 'Back',\n    Button, identifier: 'castle.replay', label: 'Replay arrival',\n    Button, identifier: 'settings.depth', label: 'Living Depth, Living Depth, Off',\n    Button, identifier: 'settings.frameRate', label: 'Frame rate, Frame rate, Automatic'\n)}",
+      "targetName" : "RoomRushUITests",
+      "testIdentifier" : 13,
+      "testIdentifierString" : "LivingDepthTests/testDisplaySelectionsSurviveRelaunch()",
+      "testIdentifierURL" : "test://com.apple.xcode/RoomRush/RoomRushUITests/LivingDepthTests/testDisplaySelectionsSurviveRelaunch",
+      "testName" : "testDisplaySelectionsSurviveRelaunch()"
+    }
+  ],
+  "title" : "Test - RoomRush",
+  "topInsights" : [
+
+  ],
+  "totalTestCount" : 26
+}

@@ -1,0 +1,93 @@
+{
+  "device": "iPhone 17e simulator",
+  "OS": "iOS 26.4",
+  "orientation": "portrait",
+  "intensity": "Enhanced",
+  "simulatedTilt": {
+    "x": 1.0,
+    "y": 0.0
+  },
+  "capture": "Simulator framebuffer, aspect preserved, 1600 pixel long edge.",
+  "scenes": [
+    {
+      "image": "compact-brass.jpg",
+      "scene": "brass",
+      "room": 1,
+      "launchArguments": [
+        "-qa",
+        "-fresh",
+        "-depth-still",
+        "-depth-mode",
+        "enhanced",
+        "-depth-x",
+        "1",
+        "-room",
+        "1"
+      ]
+    },
+    {
+      "image": "compact-grove.jpg",
+      "scene": "grove",
+      "room": 3,
+      "launchArguments": [
+        "-qa",
+        "-fresh",
+        "-depth-still",
+        "-depth-mode",
+        "enhanced",
+        "-depth-x",
+        "1",
+        "-room",
+        "3"
+      ]
+    },
+    {
+      "image": "compact-kiln.jpg",
+      "scene": "kiln",
+      "room": 5,
+      "launchArguments": [
+        "-qa",
+        "-fresh",
+        "-depth-still",
+        "-depth-mode",
+        "enhanced",
+        "-depth-x",
+        "1",
+        "-room",
+        "5"
+      ]
+    },
+    {
+      "image": "compact-bellkeeper.jpg",
+      "scene": "bellkeeper",
+      "room": 6,
+      "launchArguments": [
+        "-qa",
+        "-fresh",
+        "-depth-still",
+        "-depth-mode",
+        "enhanced",
+        "-depth-x",
+        "1",
+        "-room",
+        "6"
+      ]
+    },
+    {
+      "image": "compact-arrival.jpg",
+      "scene": "arrival",
+      "room": null,
+      "launchArguments": [
+        "-qa",
+        "-fresh",
+        "-depth-still",
+        "-depth-mode",
+        "enhanced",
+        "-depth-x",
+        "1",
+        "-opening-at",
+        "12"
+      ]
+    }
+  ]
+}

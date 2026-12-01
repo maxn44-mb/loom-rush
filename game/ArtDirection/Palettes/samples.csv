@@ -1,0 +1,37 @@
+group,role,sRGB,source,x,y
+Loom  /  breath 0,Eye ink,#2F1618,cel_motion_wick_breath.png,80,57
+Loom  /  breath 0,Ivory cheek,#F9D49E,cel_motion_wick_breath.png,63,65
+Loom  /  breath 0,Work coat,#53544C,cel_motion_wick_breath.png,71,96
+Loom  /  breath 0,Forked scarf,#E66B3D,cel_motion_wick_breath.png,40,75
+Loom  /  breath 0,Wing field,#EDBD82,cel_motion_wick_breath.png,35,114
+Loom  /  breath 0,Lantern light,#FAD781,cel_motion_wick_breath.png,110,104
+Pilot pigments and silks,Fern coat,#416041,cel_motion_fern_breath.png,71,96
+Pilot pigments and silks,Fern scarf,#BC813E,cel_motion_fern_breath.png,40,75
+Pilot pigments and silks,Cinder coat,#74404D,cel_motion_cinder_breath.png,71,96
+Pilot pigments and silks,Cinder scarf,#619A94,cel_motion_cinder_breath.png,40,75
+Pilot pigments and silks,Foxglove silk,#D1B3D7,cel_motion_foxglove_breath.png,35,114
+Pilot pigments and silks,Tarn Silk,#4FA0A3,cel_motion_tarnSilk_breath.png,40,75
+The company  /  rest,Crawler shell,#BE6750,cel_beast_crawler.png,32,41
+The company  /  rest,Charger plate,#EAA159,cel_beast_charger.png,48,30
+The company  /  rest,Hopper hull,#918843,cel_beast_hopper.png,63,51
+The company  /  rest,Sentry patina,#58776B,cel_beast_sentry.png,44,40
+The company  /  rest,Moth wing,#A47789,cel_beast_moth.png,49,12
+The company  /  rest,Bellkeeper brass,#F39441,cel_beast_bellkeeper.png,88,81
+Painted sets and light,Nave slate,#3C425A,cel_depth_nave_structure.png,230,26
+Painted sets and light,Window glass,#6B8885,cel_depth_nave_structure.png,666,282
+Painted sets and light,Window light,#CFC8A5,cel_depth_nave_structure.png,691,237
+Painted sets and light,Grove distance,#7792A3,cel_atrium-grove.png,281,180
+Painted sets and light,Kiln terracotta,#915442,cel_atrium-kiln.png,31,274
+Painted sets and light,Tarn blue,#174360,cel_castle_tarn.png,799,143
+Field journal,Bookcloth,#182430,cel_works_housing.png,240,166
+Field journal,Vellum,#F3E3C4,cel_guide_vellum.png,107,100
+Field journal,Iron,#202E35,App/Interface/WorksHardware.swift · WorksMetal.iron,,
+Field journal,Brass,#F2BF7D,App/Interface/WorksHardware.swift · WorksMetal.brass,,
+Field journal,Cream type,#FFEFC3,App/Interface/WorksHardware.swift · WorksMetal.cream,,
+Field journal,Mint,#9BDBBD,App/Interface/WorksHardware.swift · WorksMetal.mint,,
+Gameplay ink and paint,Stroke,#302837,ArtSource/InkCel/cel_drawing.py · INK,,
+Gameplay ink and paint,Threat coral,#DB7962,ArtSource/InkCel/cel_drawing.py · CORAL,,
+Gameplay ink and paint,Pollen gold,#F1BC70,ArtSource/InkCel/cel_drawing.py · GOLD,,
+Gameplay ink and paint,Lamp honey,#FFDB83,ArtSource/InkCel/cel_drawing.py · HONEY,,
+Gameplay ink and paint,Shard jade,#528587,ArtSource/InkCel/cel_drawing.py · JADE,,
+Gameplay ink and paint,Highlight,#FFF0CA,ArtSource/InkCel/cel_drawing.py · IVORY,,

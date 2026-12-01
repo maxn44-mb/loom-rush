@@ -1,0 +1,373 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 71;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		1091EC80094F49630E245FC2 /* App/Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 8BF729FFE074CAEE622C0292 /* App/Assets.xcassets */; };
+		48788F4E8454A1CAF52C4B3A /* RushSave in Frameworks */ = {isa = PBXBuildFile; productRef = 269CE94F9A985CC1A60937FA /* RushSave */; };
+		A7FE0BF4B0802FDBF38FFEA9 /* App/PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = A4CC6BC01A927E2A78FD3BEC /* App/PrivacyInfo.xcprivacy */; };
+		DF7E3635BCDB81B6923BD6E1 /* RushCore in Frameworks */ = {isa = PBXBuildFile; productRef = 734DD8970FD0CEF3D009BC7C /* RushCore */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		1241936D4DD3AAD68FE7BFBD /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 244210E48437B6556980A702 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A172CEDCAE47474B615C54D5;
+			remoteInfo = RoomRush;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		310A9FF411FD304EBFA3FE41 /* RoomRushUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = RoomRushUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		3AA95C2A9D280E00D139B238 /* RoomRush.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = RoomRush.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8BF729FFE074CAEE622C0292 /* App/Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = App/Assets.xcassets; sourceTree = "<group>"; };
+		A4CC6BC01A927E2A78FD3BEC /* App/PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; path = App/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		1F6532335406C141D5F7B6E2 /* App/Media */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = App/Media; sourceTree = "<group>"; };
+		791C91B03E2E5042A74623CE /* UITests */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = UITests; sourceTree = "<group>"; };
+		890B7A1AC6986F88C6E6A6DA /* App/Play */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = App/Play; sourceTree = "<group>"; };
+		EDE3FDECEA86BDE62BDCDA27 /* App/Interface */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = App/Interface; sourceTree = "<group>"; };
+		F4D6D582485D8B70D520DC20 /* App/Art/RoomArt */ = {isa = PBXFileSystemSynchronizedRootGroup; explicitFileTypes = {}; explicitFolders = (); path = App/Art/RoomArt; sourceTree = "<group>"; };
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		B73F88418115441CAA0C8FD8 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DF7E3635BCDB81B6923BD6E1 /* RushCore in Frameworks */,
+				48788F4E8454A1CAF52C4B3A /* RushSave in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C144E1DE5A7370198899C448 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0A3E27B8CA818264D75C8D81 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3AA95C2A9D280E00D139B238 /* RoomRush.app */,
+				310A9FF411FD304EBFA3FE41 /* RoomRushUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		0D6E4079E36703EBD37C0072 = {
+			isa = PBXGroup;
+			children = (
+				EDE3FDECEA86BDE62BDCDA27 /* App/Interface */,
+				890B7A1AC6986F88C6E6A6DA /* App/Play */,
+				F4D6D582485D8B70D520DC20 /* App/Art/RoomArt */,
+				1F6532335406C141D5F7B6E2 /* App/Media */,
+				791C91B03E2E5042A74623CE /* UITests */,
+				8BF729FFE074CAEE622C0292 /* App/Assets.xcassets */,
+				A4CC6BC01A927E2A78FD3BEC /* App/PrivacyInfo.xcprivacy */,
+				0A3E27B8CA818264D75C8D81 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A172CEDCAE47474B615C54D5 /* RoomRush */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E77987164CFD13437F2B3030 /* Build configuration list for PBXNativeTarget "RoomRush" */;
+			buildPhases = (
+				439A6DB817DA772CC2562F52 /* Sources */,
+				B73F88418115441CAA0C8FD8 /* Frameworks */,
+				0B9FE73CEE9FD1140E9E25ED /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				1F6532335406C141D5F7B6E2 /* App/Media */,
+				890B7A1AC6986F88C6E6A6DA /* App/Play */,
+				EDE3FDECEA86BDE62BDCDA27 /* App/Interface */,
+				F4D6D582485D8B70D520DC20 /* App/Art/RoomArt */,
+			);
+			name = RoomRush;
+			packageProductDependencies = (
+				734DD8970FD0CEF3D009BC7C /* RushCore */,
+				269CE94F9A985CC1A60937FA /* RushSave */,
+			);
+			productName = RoomRush;
+			productReference = 3AA95C2A9D280E00D139B238 /* RoomRush.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D3EF7DE562F9A4A34A9A0B05 /* RoomRushUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 0C8DC1B93DB051BCC94FF4A4 /* Build configuration list for PBXNativeTarget "RoomRushUITests" */;
+			buildPhases = (
+				B8DA836572759ACF367214FE /* Sources */,
+				C144E1DE5A7370198899C448 /* Frameworks */,
+				8C4D85C610FB9C3A07B11BC5 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8CE3E71EF8635D2BF27913BB /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				791C91B03E2E5042A74623CE /* UITests */,
+			);
+			name = RoomRushUITests;
+			packageProductDependencies = (
+			);
+			productName = RoomRushUITests;
+			productReference = 310A9FF411FD304EBFA3FE41 /* RoomRushUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		244210E48437B6556980A702 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					D3EF7DE562F9A4A34A9A0B05 = {
+						TestTargetID = A172CEDCAE47474B615C54D5;
+					};
+				};
+			};
+			buildConfigurationList = 04CCAB9C2FA442C9D2DBD015 /* Build configuration list for PBXProject "RoomRush" */;
+			compatibilityVersion = "Xcode 16.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 0D6E4079E36703EBD37C0072;
+			packageReferences = (
+				CBC8A597A67C465497550C4A /* XCLocalSwiftPackageReference "." */,
+			);
+			productRefGroup = 0A3E27B8CA818264D75C8D81 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A172CEDCAE47474B615C54D5 /* RoomRush */,
+				D3EF7DE562F9A4A34A9A0B05 /* RoomRushUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		0B9FE73CEE9FD1140E9E25ED /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1091EC80094F49630E245FC2 /* App/Assets.xcassets in Resources */,
+				A7FE0BF4B0802FDBF38FFEA9 /* App/PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8C4D85C610FB9C3A07B11BC5 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		439A6DB817DA772CC2562F52 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B8DA836572759ACF367214FE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		8CE3E71EF8635D2BF27913BB /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = A172CEDCAE47474B615C54D5 /* RoomRush */;
+			targetProxy = 1241936D4DD3AAD68FE7BFBD /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0B0C687DF8B6B8DC790B519C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_TESTABILITY = NO;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = NO;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		156F725150A84FCB69393542 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = games.lumenworks.roomrush.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = RoomRush;
+			};
+			name = Debug;
+		};
+		1B104479E55E37CF8A63CBDF /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 16;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = games.lumenworks.roomrush;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		73EBF6644258C120893E685D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		B00CCDD09424E369308D67FA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 16;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = games.lumenworks.roomrush;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C23B5A69B2E27C3E5F160FC6 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = games.lumenworks.roomrush.uitests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = RoomRush;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		04CCAB9C2FA442C9D2DBD015 /* Build configuration list for PBXProject "RoomRush" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				73EBF6644258C120893E685D /* Debug */,
+				0B0C687DF8B6B8DC790B519C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		0C8DC1B93DB051BCC94FF4A4 /* Build configuration list for PBXNativeTarget "RoomRushUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				156F725150A84FCB69393542 /* Debug */,
+				C23B5A69B2E27C3E5F160FC6 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E77987164CFD13437F2B3030 /* Build configuration list for PBXNativeTarget "RoomRush" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				B00CCDD09424E369308D67FA /* Debug */,
+				1B104479E55E37CF8A63CBDF /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		CBC8A597A67C465497550C4A /* XCLocalSwiftPackageReference "." */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = .;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		269CE94F9A985CC1A60937FA /* RushSave */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = CBC8A597A67C465497550C4A /* XCLocalSwiftPackageReference "." */;
+			productName = RushSave;
+		};
+		734DD8970FD0CEF3D009BC7C /* RushCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = CBC8A597A67C465497550C4A /* XCLocalSwiftPackageReference "." */;
+			productName = RushCore;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 244210E48437B6556980A702 /* Project object */;
+}

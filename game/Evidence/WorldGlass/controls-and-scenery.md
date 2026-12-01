@@ -1,0 +1,9 @@
+# Hall controls and scenery movement
+
+The paired Duo cover frames show the sanctuary door, the same keeper, and three shrine footings. The four button faces now occupy the regular round positions. The sanctuary action fits on two lines over the water between the inner buttons. The walkthrough activated the sanctuary, rang its bell and returned to the hall. A second native check measured all four touch zones and all four button faces in the hall, entered a regular round and found the same coordinates. [Hall comparison](hall-controls.jpg) · [Input geometry check](../../UITests/ViewportTests.swift)
+
+The two Cloud Sea frames use the same viewport, seed, room and stopped room clock. The separate progress medallion and its cable have been removed. The suspended scenery lantern, relay lamps, platforms and enemies retain their positions. [Cloud Sea comparison](gameplay-window.jpg)
+
+Active follows Loom's travel on both axes. Sky, distant paint, architecture, foreground and atmosphere move at their own rates. Each plate has enough additional paint around the viewport for its full excursion. The stance, interactive targets and fixed platforms remain registered to the chamber. The compact test walked from the entry toward the centre of each world. Its sky layer travelled about 9 points in the Royal Castle, 13 on the Rooftops and 14 in the Cloud Sea. The rooftop clip shows the response during the outward walk, a reversal and a hit. Reduce Motion holds the paint still even when Active is selected. Subtle retains the previous travel of up to 2 horizontal points and 0.8 vertical points. [Active on the rooftops](active-rooftops.mp4) · [Movement checks](../../UITests/LivingDepthTests.swift)
+
+Codex accepted the hall layout, combat fixture removal and stronger movement on 30 November 2026 after inspecting the matched game views and the final rooftop clip at normal speed. All movement measurements here describe simulator view points.

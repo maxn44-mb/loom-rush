@@ -1,0 +1,400 @@
+{
+  "build": 9,
+  "scope": "Ink & Cel, shrine and Bellkeeper release snapshot. Default RoomRush scheme tests.",
+  "defaultUITestCount": 40,
+  "distinctTestsWithAPass": 40,
+  "cases": {
+    "AdaptiveLabelTests/testEntranceTitleCentersOnArtworkWhenItFits": [
+      {
+        "simulator": "folded Duo",
+        "xcodeInvocation": "InkFoldLandscapeFinal",
+        "result": "passed",
+        "durationSeconds": 151.451
+      },
+      {
+        "simulator": "folded Duo",
+        "xcodeInvocation": "InkFoldPortraitFinal",
+        "result": "passed",
+        "durationSeconds": 60.447
+      },
+      {
+        "simulator": "folded Duo",
+        "xcodeInvocation": "InkFoldPortraitCaption",
+        "result": "passed",
+        "durationSeconds": 107.361
+      }
+    ],
+    "AdaptiveLabelTests/testLargeTypeStationsAndSummaryActions": [
+      {
+        "simulator": "folded Duo",
+        "xcodeInvocation": "InkFoldLandscapeFinal",
+        "result": "passed",
+        "durationSeconds": 53.457
+      },
+      {
+        "simulator": "folded Duo",
+        "xcodeInvocation": "InkFoldPortraitFinal",
+        "result": "passed",
+        "durationSeconds": 82.007
+      }
+    ],
+    "AdaptiveLabelTests/testReadAndTapLabelsAcrossRotations": [
+      {
+        "simulator": "folded Duo",
+        "xcodeInvocation": "InkFoldLandscapeFinal",
+        "result": "passed",
+        "durationSeconds": 51.796
+      }
+    ],
+    "BellEntranceTests/testBossEntrancePausesSkipsAndResumesInCombat": [
+      {
+        "simulator": "unfolded Duo",
+        "xcodeInvocation": "LanternBellIsolatedUI",
+        "result": "passed",
+        "durationSeconds": 230.588
+      }
+    ],
+    "BellEntranceTests/testLethalBellStrikeReachesTheWorkbench": [
+      {
+        "simulator": "unfolded Duo",
+        "xcodeInvocation": "LanternBellIsolatedUI",
+        "result": "passed",
+        "durationSeconds": 94.048
+      },
+      {
+        "simulator": "compact iPhone 17e",
+        "xcodeInvocation": "LanternCleanCompact",
+        "result": "passed",
+        "durationSeconds": 33.93
+      }
+    ],
+    "CastleTests/testFirstArrivalLandsInPlayableHallAndCompletionSurvivesRelaunch": [
+      {
+        "simulator": "folded Duo",
+        "xcodeInvocation": "InkFoldCastleRepeat",
+        "result": "passed",
+        "durationSeconds": 74.757
+      },
+      {
+        "simulator": "compact iPhone 17e",
+        "xcodeInvocation": "LanternCompactCastle",
+        "result": "failed",
+        "durationSeconds": 83.532
+      }
+    ],
+    "CastleTests/testFirstReturnOpensSanctuaryAndTheArchStaysOpen": [
+      {
+        "simulator": "folded Duo",
+        "xcodeInvocation": "InkFoldCastleRepeat",
+        "result": "passed",
+        "durationSeconds": 41.094
+      },
+      {
+        "simulator": "compact iPhone 17e",
+        "xcodeInvocation": "LanternCompactCastle",
+        "result": "failed",
+        "durationSeconds": 164.162
+      }
+    ],
+    "CastleTests/testInterruptedFirstArrivalResumesThenSkipPersists": [
+      {
+        "simulator": "compact iPhone 17e",
+        "xcodeInvocation": "LanternCompactCastle",
+        "result": "passed",
+        "durationSeconds": 216.67
+      }
+    ],
+    "CastleTests/testLowerCastlePromptsWindowJournalAndAnsweringBell": [
+      {
+        "simulator": "compact iPhone 17e",
+        "xcodeInvocation": "LanternCompactCastle",
+        "result": "passed",
+        "durationSeconds": 355.101
+      }
+    ],
+    "CastleTests/testReducedMotionAndFlashSettingsSurviveReplay": [
+      {
+        "simulator": "compact iPhone 17e",
+        "xcodeInvocation": "LanternCompactCastle",
+        "result": "passed",
+        "durationSeconds": 160.343
+      }
+    ],
+    "CastleTests/testReplayKeepsTheResumableShiftAndDoesNotRearmFirstLaunch": [
+      {
+        "simulator": "compact iPhone 17e",
+        "xcodeInvocation": "LanternCompactCastle",
+        "result": "passed",
+        "durationSeconds": 215.582
+      }
+    ],
+    "CastleTests/testRestoredCastleFitsThePresentingWindowAfterRotation": [
+      {
+        "simulator": "unfolded Duo",
+        "xcodeInvocation": "LanternCastleReceipts",
+        "result": "passed",
+        "durationSeconds": 38.621
+      }
+    ],
+    "CastleTests/testWardrobePurchaseAndEquipmentSurviveRelaunch": [
+      {
+        "simulator": "unfolded Duo",
+        "xcodeInvocation": "LanternCastleReceipts",
+        "result": "passed",
+        "durationSeconds": 38.421
+      }
+    ],
+    "FarewellTests/testFinalHitRevealsReceiptAndPlayAgainRestoresRun": [
+      {
+        "simulator": "folded Duo",
+        "xcodeInvocation": "InkFoldRegressions",
+        "result": "passed",
+        "durationSeconds": 26.435
+      }
+    ],
+    "FarewellTests/testRecoverableWriteFailureCanRetryFromTheReceipt": [
+      {
+        "simulator": "folded Duo",
+        "xcodeInvocation": "InkFoldRegressions",
+        "result": "passed",
+        "durationSeconds": 47.25
+      }
+    ],
+    "FarewellTests/testSkipAndTerminationDuringLaterFarewellBankEachRunOnce": [
+      {
+        "simulator": "folded Duo",
+        "xcodeInvocation": "InkFoldRegressions",
+        "result": "passed",
+        "durationSeconds": 61.306
+      }
+    ],
+    "FieldGuideTests/testNewKeeperLessonAndLedgerReplayPreserveShift": [
+      {
+        "simulator": "folded Duo",
+        "xcodeInvocation": "InkFoldRegressions",
+        "result": "passed",
+        "durationSeconds": 127.051
+      }
+    ],
+    "FireflyWindowTests/testFinalSentrySendsOneFireflyHomeThroughColdResumeAndDock": [
+      {
+        "simulator": "unfolded Duo",
+        "xcodeInvocation": "LanternCastleReceipts",
+        "result": "failed",
+        "durationSeconds": 34.363
+      },
+      {
+        "simulator": "unfolded Duo",
+        "xcodeInvocation": "LanternFinalFirefly",
+        "result": "passed",
+        "durationSeconds": 39.536
+      }
+    ],
+    "FireflyWindowTests/testFireflyLandsInPaintedLeafAndNextRingBeginsAboveTheLitReservoir": [
+      {
+        "simulator": "unfolded Duo",
+        "xcodeInvocation": "LanternShrineUI",
+        "result": "passed",
+        "durationSeconds": 209.07
+      }
+    ],
+    "InkCelMovementTests/testTurnJumpAndRushInPaintedRelay": [
+      {
+        "simulator": "compact iPhone 17e",
+        "xcodeInvocation": "LanternCleanCompact",
+        "result": "passed",
+        "durationSeconds": 104.169
+      }
+    ],
+    "InkCelTests/testCastleSwitchPersistsAndDockedShiftResumesInBothStyles": [
+      {
+        "simulator": "unfolded Duo",
+        "xcodeInvocation": "LanternShrineUI",
+        "result": "passed",
+        "durationSeconds": 145.057
+      }
+    ],
+    "InkCelTests/testEditionsRegisterTheSameActorsLandingsControlsAndDepthPlanes": [
+      {
+        "simulator": "unfolded Duo",
+        "xcodeInvocation": "LanternRooms",
+        "result": "passed",
+        "durationSeconds": 111.287
+      }
+    ],
+    "InkCelTests/testMissingPaintedCatalogueFallsBackToPlayableClassic": [
+      {
+        "simulator": "compact iPhone 17e",
+        "xcodeInvocation": "LanternCleanCompact",
+        "result": "passed",
+        "durationSeconds": 40.021
+      }
+    ],
+    "InkCelTests/testPaintedCastleStationsReplayDraftAndRetry": [
+      {
+        "simulator": "folded Duo",
+        "xcodeInvocation": "InkFoldRegressions",
+        "result": "passed",
+        "durationSeconds": 110.105
+      }
+    ],
+    "InterfaceGalleryTests/testInterfaceGallery": [
+      {
+        "simulator": "folded Duo",
+        "xcodeInvocation": "InkFoldRegressions",
+        "result": "passed",
+        "durationSeconds": 162.479
+      }
+    ],
+    "LivingDepthTests/testDisplaySelectionsSurviveRelaunch": [
+      {
+        "simulator": "unfolded Duo",
+        "xcodeInvocation": "LanternRooms",
+        "result": "passed",
+        "durationSeconds": 50.495
+      }
+    ],
+    "LivingDepthTests/testMovementShiftsOnlySceneryWithinTwoPoints": [
+      {
+        "simulator": "folded Duo",
+        "xcodeInvocation": "InkFoldPortraitFinal",
+        "result": "passed",
+        "durationSeconds": 28.912
+      },
+      {
+        "simulator": "compact iPhone 17e",
+        "xcodeInvocation": "LanternCleanCompact",
+        "result": "passed",
+        "durationSeconds": 45.18
+      }
+    ],
+    "LivingDepthTests/testReduceMotionAndOffHoldThePaintingsStill": [
+      {
+        "simulator": "folded Duo",
+        "xcodeInvocation": "InkFoldPortraitFinal",
+        "result": "passed",
+        "durationSeconds": 65.526
+      }
+    ],
+    "MotionLifecycleTests/testStationaryPlayerStaysRegisteredAfterBackgrounding": [
+      {
+        "simulator": "unfolded Duo",
+        "xcodeInvocation": "LanternShrineUI",
+        "result": "passed",
+        "durationSeconds": 42.671
+      }
+    ],
+    "PhysicalControlTests/testCoordinatePressesMoveAndJumpOnLiveRoom": [
+      {
+        "simulator": "unfolded Duo",
+        "xcodeInvocation": "LanternControls",
+        "result": "passed",
+        "durationSeconds": 20.841
+      }
+    ],
+    "PhysicalControlTests/testKeyboardPausesAndResumesAnActiveRoom": [
+      {
+        "simulator": "unfolded Duo",
+        "xcodeInvocation": "LanternControls",
+        "result": "failed",
+        "durationSeconds": 22.288
+      },
+      {
+        "simulator": "unfolded Duo",
+        "xcodeInvocation": "LanternNativeKey",
+        "result": "failed",
+        "durationSeconds": 30.626
+      },
+      {
+        "simulator": "folded Duo",
+        "xcodeInvocation": "InkFoldKeyboard",
+        "result": "failed",
+        "durationSeconds": 32.748
+      },
+      {
+        "simulator": "compact iPhone 17e",
+        "xcodeInvocation": "LanternCompactControls",
+        "result": "passed",
+        "durationSeconds": 61.83
+      }
+    ],
+    "PhysicalControlTests/testRushRechargesAndOpeningHuntFlowsIntoRelay": [
+      {
+        "simulator": "unfolded Duo",
+        "xcodeInvocation": "LanternControls",
+        "result": "passed",
+        "durationSeconds": 24.447
+      }
+    ],
+    "PlayableHomeTests/testWalkThroughEntranceWithHeldThumbThenReturnToHome": [
+      {
+        "simulator": "unfolded Duo",
+        "xcodeInvocation": "LanternRooms",
+        "result": "passed",
+        "durationSeconds": 28.653
+      }
+    ],
+    "RoomRushUITests/testFirstShiftTouchPauseAndColdResume": [
+      {
+        "simulator": "unfolded Duo",
+        "xcodeInvocation": "LanternShifts",
+        "result": "passed",
+        "durationSeconds": 94.318
+      }
+    ],
+    "RoomRushUITests/testSettingsJournalDailyAndDebrief": [
+      {
+        "simulator": "unfolded Duo",
+        "xcodeInvocation": "LanternShifts",
+        "result": "passed",
+        "durationSeconds": 26.739
+      }
+    ],
+    "RoomRushUITests/testUpgradeSelectionBellkeeperAndRotation": [
+      {
+        "simulator": "unfolded Duo",
+        "xcodeInvocation": "LanternShifts",
+        "result": "passed",
+        "durationSeconds": 36.808
+      }
+    ],
+    "TouchZoneTests/testIndependentThumbsReachOppositeSidesTogether": [
+      {
+        "simulator": "unfolded Duo",
+        "xcodeInvocation": "LanternRooms",
+        "result": "failed",
+        "durationSeconds": 30.648
+      },
+      {
+        "simulator": "compact iPhone 17e",
+        "xcodeInvocation": "LanternCompactControls",
+        "result": "passed",
+        "durationSeconds": 15.79
+      }
+    ],
+    "TouchZoneTests/testOffSymbolHoldsThumbRollAndPause": [
+      {
+        "simulator": "unfolded Duo",
+        "xcodeInvocation": "LanternRooms",
+        "result": "passed",
+        "durationSeconds": 44.741
+      }
+    ],
+    "ViewportTests/testRoomUsesEntireWindowAndKeepsLandingsAndControlsOnScreenAfterRotation": [
+      {
+        "simulator": "compact iPhone 17e",
+        "xcodeInvocation": "LanternCleanCompact",
+        "result": "passed",
+        "durationSeconds": 38.021
+      }
+    ],
+    "WorkbenchInteractionTests/testRackFreezesRoomAndRejectsOutsidePress": [
+      {
+        "simulator": "unfolded Duo",
+        "xcodeInvocation": "LanternRooms",
+        "result": "passed",
+        "durationSeconds": 97.149
+      }
+    ]
+  }
+}

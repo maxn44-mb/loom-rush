@@ -1,0 +1,409 @@
+{
+  "app": "Loom Rush",
+  "retailVersion": "1.0",
+  "retailBuild": 16,
+  "date": "2026-11-30",
+  "posterSeconds": 0.8,
+  "sound": {
+    "score": [
+      "cel_bell-overture.m4a",
+      "cel_last-bell.m4a",
+      "cel_bell-release.m4a"
+    ],
+    "integratedLUFS": -16.6,
+    "truePeakDBTP": -4.2
+  },
+  "formats": {
+    "iPhone": {
+      "delivery": {
+        "bytes": 41454937,
+        "sha256": "3351dfab0de31d7f182584c1a61ef08ff6f5e2b3d2ce23ab97aa8dcb622c2ae0",
+        "fastStart": true,
+        "video": {
+          "codec": "avc1",
+          "enabled": true,
+          "duration": 29.9,
+          "bitrate": 10832133,
+          "samples": 897,
+          "w": 1920,
+          "h": 886,
+          "profile": 100,
+          "level": 40,
+          "fps": [
+            30.0
+          ]
+        },
+        "audio": {
+          "codec": "mp4a",
+          "enabled": true,
+          "duration": 29.921,
+          "bitrate": 250189,
+          "samples": 1403,
+          "channels": 2,
+          "samplerate": 48000
+        }
+      },
+      "openingHunt": {
+        "room": 2,
+        "title": "The Winding Hall",
+        "elapsedSeconds": 10.1417,
+        "defeated": 3,
+        "coins": 6,
+        "roomsCleared": 1,
+        "bossesDefeated": 0,
+        "earnedFireflies": 1
+      },
+      "sources": [
+        {
+          "file": "r16-title.mp4",
+          "device": "iPhone 17 simulator",
+          "sha256": "df9841138580fd23a3142a57628e9f0b12a9f4b0f40c9ae69f0ea1109c23ef2e",
+          "capture": "Upright constant-frame-rate excerpt from the release screen capture."
+        },
+        {
+          "file": "pro-works.mp4",
+          "device": "iPhone 18 Pro simulator",
+          "sha256": "cb0d6a98d64ee1b74a3b7c1b5e49f28240137ab032be190c3d23909b993d2105",
+          "capture": "Native simulator screen recording."
+        },
+        {
+          "file": "r16-clouds.mp4",
+          "device": "iPhone 17 simulator",
+          "sha256": "c132f2621f5852f7ccfb0d292509171ad95249c0d7fc691d19b14d7b4ae82bcb",
+          "capture": "Upright constant-frame-rate excerpt from the release screen capture."
+        },
+        {
+          "file": "fitting-normal-cfr.mp4",
+          "device": "iPhone 18 Pro simulator",
+          "sha256": "b03bbcec0a5e658c8b6641b4c19f3523705b8eff3c235684dfd90ba4c5d43096",
+          "capture": "Native simulator screen recording.",
+          "sourceCapture": "pro-fitting.mp4",
+          "sourceCaptureSHA256": "c8535e6ce1d5d9ff34c72f699e25aef817126dc3173ad9dc4dace403c35f4b31",
+          "conversion": "Full-length constant-30-fps intermediate preserving the original clock and aspect ratio."
+        },
+        {
+          "file": "pro-clouds.mp4",
+          "device": "iPhone 18 Pro simulator",
+          "sha256": "6bf0ef68bfc0eb3bcf70dcea360cd79b7e44893b9cc9d9935757b43146894efa",
+          "capture": "Native simulator screen recording."
+        },
+        {
+          "file": "pro-roofs.mp4",
+          "device": "iPhone 18 Pro simulator",
+          "sha256": "47d77edf258e73ae763f3e2a616a83518c3cb360d5988646d7c72f6bb026858f",
+          "capture": "Native simulator screen recording."
+        },
+        {
+          "file": "r16-boss.mp4",
+          "device": "iPhone 17 simulator",
+          "sha256": "7a9e81dbe5c0c22e89349e489395b35a3f513826da4403ef1958497f0ee62192",
+          "capture": "Upright constant-frame-rate excerpt from the release screen capture."
+        },
+        {
+          "file": "39DEF0EA-2A20-4E5F-98BA-53F8FF74B2CF.mp4",
+          "device": "iPhone 18 Pro Max simulator",
+          "sha256": "21af8b896e9c9c6fc3b8e94cf80ec7635d2589f2f08b4ae218bc50e6b139a300",
+          "capture": "Native simulator or XCTest screen recording."
+        },
+        {
+          "file": "promax-homecoming.mp4",
+          "device": "iPhone 18 Pro Max simulator",
+          "sha256": "39baa98833881eacf64e3357c28cb2abb5e0159fdb291227faa126d1fe6ad3c3",
+          "capture": "Native simulator or XCTest screen recording."
+        }
+      ],
+      "edits": [
+        {
+          "fromFrame": 0,
+          "toFrameExclusive": 60,
+          "source": "r16-title.mp4",
+          "sourceInSeconds": 0,
+          "sourceOutSeconds": 2.0,
+          "content": "Loom flies across the lake",
+          "caption": "Follow the firefly."
+        },
+        {
+          "fromFrame": 60,
+          "toFrameExclusive": 117,
+          "source": "pro-works.mp4",
+          "sourceInSeconds": 59.0,
+          "sourceOutSeconds": 60.9,
+          "content": "Loom crosses Fern Ladder from left to right"
+        },
+        {
+          "fromFrame": 117,
+          "toFrameExclusive": 195,
+          "source": "pro-works.mp4",
+          "sourceInSeconds": 60.9,
+          "sourceOutSeconds": 63.5,
+          "content": "A jump-and-Rush at the stair",
+          "caption": "Jump into a Rush."
+        },
+        {
+          "fromFrame": 195,
+          "toFrameExclusive": 234,
+          "source": "r16-clouds.mp4",
+          "sourceInSeconds": 2.88,
+          "sourceOutSeconds": 4.18,
+          "content": "An airborne jump over the Cloud Sea"
+        },
+        {
+          "fromFrame": 234,
+          "toFrameExclusive": 312,
+          "source": "fitting-normal-cfr.mp4",
+          "sourceInSeconds": 18.7,
+          "sourceOutSeconds": 21.3,
+          "content": "Blast Sole is highlighted on the three-fitting workbench"
+        },
+        {
+          "fromFrame": 312,
+          "toFrameExclusive": 351,
+          "source": "pro-clouds.mp4",
+          "sourceInSeconds": 32.35,
+          "sourceOutSeconds": 33.65,
+          "content": "Loom runs beneath the Cloud Sea enemies"
+        },
+        {
+          "fromFrame": 351,
+          "toFrameExclusive": 429,
+          "source": "pro-clouds.mp4",
+          "sourceInSeconds": 34.86,
+          "sourceOutSeconds": 37.46,
+          "content": "Loom crosses and jumps beneath the sky platforms",
+          "caption": "Across five worlds."
+        },
+        {
+          "fromFrame": 429,
+          "toFrameExclusive": 488,
+          "source": "pro-roofs.mp4",
+          "sourceInSeconds": 63.1,
+          "sourceOutSeconds": 65.0667,
+          "content": "Loom evades the Vane Warden on the Royal Rooftops"
+        },
+        {
+          "fromFrame": 488,
+          "toFrameExclusive": 527,
+          "source": "r16-boss.mp4",
+          "sourceInSeconds": 3.12,
+          "sourceOutSeconds": 4.42,
+          "content": "The Bellkeeper opens and casts a volley"
+        },
+        {
+          "fromFrame": 527,
+          "toFrameExclusive": 722,
+          "source": "39DEF0EA-2A20-4E5F-98BA-53F8FF74B2CF.mp4",
+          "sourceInSeconds": 19.62,
+          "sourceOutSeconds": 26.12,
+          "content": "Unbroken opening hunt play through the final enemy, room change and firefly reward"
+        },
+        {
+          "fromFrame": 722,
+          "toFrameExclusive": 837,
+          "source": "promax-homecoming.mp4",
+          "sourceInSeconds": 24.15,
+          "sourceOutSeconds": 27.9833,
+          "content": "The earned fireflies fill the moth window and a shrine receives its light",
+          "caption": "Send another firefly home."
+        },
+        {
+          "fromFrame": 837,
+          "toFrameExclusive": 897,
+          "source": "r16-title.mp4",
+          "sourceInSeconds": 0.03,
+          "sourceOutSeconds": 2.03,
+          "content": "The real title appears over Loom’s flight"
+        }
+      ]
+    },
+    "Duo": {
+      "delivery": {
+        "bytes": 41610514,
+        "sha256": "77617f9a806afc50aca272ebfa1ea2d51fdd978bad3740748acdaaa60a9ca957",
+        "fastStart": true,
+        "video": {
+          "codec": "avc1",
+          "enabled": true,
+          "duration": 29.9,
+          "bitrate": 10873769,
+          "samples": 897,
+          "w": 1920,
+          "h": 886,
+          "profile": 100,
+          "level": 40,
+          "fps": [
+            30.0
+          ]
+        },
+        "audio": {
+          "codec": "mp4a",
+          "enabled": true,
+          "duration": 29.921,
+          "bitrate": 250189,
+          "samples": 1403,
+          "channels": 2,
+          "samplerate": 48000
+        }
+      },
+      "openingHunt": {
+        "room": 2,
+        "title": "The Winding Hall",
+        "elapsedSeconds": 10.2917,
+        "defeated": 3,
+        "coins": 6,
+        "roomsCleared": 1,
+        "bossesDefeated": 0,
+        "earnedFireflies": 1
+      },
+      "sources": [
+        {
+          "file": "duo-clouds.mp4",
+          "device": "Physical iPhone Duo, inner display",
+          "sha256": "bdaca6dfe937345b33baaa84632008c8bac716ec875147607e4bb972c93b3f41",
+          "capture": "XCTest on-device screen recording."
+        },
+        {
+          "file": "inner-works.mp4",
+          "device": "iPhone Duo simulator, inner display",
+          "sha256": "494a71c6b6bf629e2098277ebccdb63e78900a7465298847c10b144d3e9784cc",
+          "capture": "Native inner-display capture."
+        },
+        {
+          "file": "fitting-duo-cfr.mp4",
+          "device": "iPhone Duo simulator, inner display",
+          "sha256": "08252d9ea2e9cbfb52298f40be60fe096106dec7f138038cca1620652ccca43f",
+          "capture": "Native inner-display capture.",
+          "sourceCapture": "inner-fitting.mp4",
+          "sourceCaptureSHA256": "69cd64df4094ccf665d662a5ec4a0088636d6dbb2a59b88c53f2c4277d2cf378",
+          "conversion": "Full-length constant-30-fps intermediate preserving the original clock and aspect ratio."
+        },
+        {
+          "file": "device-roofs.mp4",
+          "device": "Physical iPhone Duo, inner display",
+          "sha256": "94ba46f2c553c024b34a62ea33e51af797380393129c5e783fb87d0630ce3c86",
+          "capture": "XCTest on-device screen recording."
+        },
+        {
+          "file": "duo-boss.mp4",
+          "device": "Physical iPhone Duo, inner display",
+          "sha256": "f51b898d210d39d88319731109a653fc34fd5b59b7e6258849af7bb072705f08",
+          "capture": "XCTest on-device screen recording."
+        },
+        {
+          "file": "49B10F9F-7F35-4BD0-AB94-5524EFE5EDEE.mp4",
+          "device": "Physical iPhone Duo, inner display",
+          "sha256": "4c1a7f0a294debb258efdf1269513866b448eca1f579e5d8b511b1ddc60f0910",
+          "capture": "XCTest on-device screen recording."
+        },
+        {
+          "file": "inner-homecoming.mp4",
+          "device": "iPhone Duo simulator, inner display",
+          "sha256": "509a269187602692142ec6b5400af1f6807ff67e15349df9e422290792fc52a1",
+          "capture": "Native inner-display capture."
+        }
+      ],
+      "edits": [
+        {
+          "fromFrame": 0,
+          "toFrameExclusive": 60,
+          "source": "duo-clouds.mp4",
+          "sourceInSeconds": 4.57,
+          "sourceOutSeconds": 6.57,
+          "content": "Loom flies across the lake",
+          "caption": "Follow the firefly."
+        },
+        {
+          "fromFrame": 60,
+          "toFrameExclusive": 117,
+          "source": "inner-works.mp4",
+          "sourceInSeconds": 28.35,
+          "sourceOutSeconds": 30.25,
+          "content": "Loom crosses Fern Ladder"
+        },
+        {
+          "fromFrame": 117,
+          "toFrameExclusive": 195,
+          "source": "inner-works.mp4",
+          "sourceInSeconds": 30.25,
+          "sourceOutSeconds": 32.85,
+          "content": "A jump-and-Rush on the steps",
+          "caption": "Jump into a Rush."
+        },
+        {
+          "fromFrame": 195,
+          "toFrameExclusive": 234,
+          "source": "duo-clouds.mp4",
+          "sourceInSeconds": 12.3,
+          "sourceOutSeconds": 13.6,
+          "content": "An airborne jump over the Cloud Sea"
+        },
+        {
+          "fromFrame": 234,
+          "toFrameExclusive": 312,
+          "source": "fitting-duo-cfr.mp4",
+          "sourceInSeconds": 34.73,
+          "sourceOutSeconds": 37.33,
+          "content": "Choose from three lamp fittings; Blast Sole is highlighted"
+        },
+        {
+          "fromFrame": 312,
+          "toFrameExclusive": 351,
+          "source": "duo-clouds.mp4",
+          "sourceInSeconds": 14.35,
+          "sourceOutSeconds": 15.65,
+          "content": "An airborne move in the Cloud Sea"
+        },
+        {
+          "fromFrame": 351,
+          "toFrameExclusive": 429,
+          "source": "device-roofs.mp4",
+          "sourceInSeconds": 15.23,
+          "sourceOutSeconds": 17.83,
+          "content": "Crossing the Royal Rooftops under the Vane Warden",
+          "caption": "Across five worlds."
+        },
+        {
+          "fromFrame": 429,
+          "toFrameExclusive": 488,
+          "source": "device-roofs.mp4",
+          "sourceInSeconds": 31.3,
+          "sourceOutSeconds": 33.2667,
+          "content": "Loom evades the Vane Warden on the Royal Rooftops"
+        },
+        {
+          "fromFrame": 488,
+          "toFrameExclusive": 527,
+          "source": "duo-boss.mp4",
+          "sourceInSeconds": 14.38,
+          "sourceOutSeconds": 15.68,
+          "content": "The Bellkeeper opens and casts a volley"
+        },
+        {
+          "fromFrame": 527,
+          "toFrameExclusive": 722,
+          "source": "49B10F9F-7F35-4BD0-AB94-5524EFE5EDEE.mp4",
+          "sourceInSeconds": 14.1,
+          "sourceOutSeconds": 20.6,
+          "content": "Unbroken opening hunt play through the final enemy, room change and firefly reward",
+          "caption": "Clear the opening hunt."
+        },
+        {
+          "fromFrame": 722,
+          "toFrameExclusive": 837,
+          "source": "inner-homecoming.mp4",
+          "sourceInSeconds": 26.4,
+          "sourceOutSeconds": 30.2333,
+          "content": "The earned fireflies fill the moth window and a shrine receives its light",
+          "caption": "Send another firefly home."
+        },
+        {
+          "fromFrame": 837,
+          "toFrameExclusive": 897,
+          "source": "duo-clouds.mp4",
+          "sourceInSeconds": 4.63,
+          "sourceOutSeconds": 6.63,
+          "content": "The real title appears over Loom’s flight"
+        }
+      ]
+    }
+  }
+}

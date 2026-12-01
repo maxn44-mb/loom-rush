@@ -1,0 +1,15 @@
+{
+  "status": "blockedBeforeRecording",
+  "device": "Physical iPhone Duo",
+  "tool": "Xcode 27.2 xctrace Display instrument",
+  "bundle": "games.lumenworks.roomrush.inkstudio",
+  "intendedWorkload": "Room 23 stress encounter, Ink & Cel, standard Living Depth, live Core Motion",
+  "launchErrorDomain": "com.apple.dt.CoreDeviceError",
+  "launchErrorCode": 10002,
+  "requestStatus": "RequestDenied",
+  "failureReason": "The request was denied by service delegate (SBMainWorkspace) for reason: Locked (\"Unable to launch games.lumenworks.roomrush.inkstudio because the device was not, or could not be, unlocked\").",
+  "testProcessLaunched": false,
+  "traceRecorded": false,
+  "attributedGamePresentations": null,
+  "separateCallbackSample": "physical-stress-inkAndCel.json"
+}

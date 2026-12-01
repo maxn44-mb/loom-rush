@@ -1,0 +1,216 @@
+{
+  "date": "2026-11-30",
+  "totalDistinctPassed": 46,
+  "cases": {
+    "AdaptiveLabelTests": {
+      "testEntranceTitleCentersOnArtworkWhenItFits": [
+        "compact"
+      ],
+      "testLargeTypeStationsAndSummaryActions": [
+        "compact"
+      ],
+      "testReadAndTapLabelsAcrossRotations": [
+        "compact"
+      ]
+    },
+    "BellEntranceTests": {
+      "testBossEntrancePausesSkipsAndResumesInCombat": [
+        "compact"
+      ],
+      "testLethalBellStrikeReachesTheWorkbench": [
+        "compact"
+      ]
+    },
+    "CastleTests": {
+      "testFirstArrivalLandsInPlayableHallAndCompletionSurvivesRelaunch": [
+        "compact"
+      ],
+      "testFirstReturnOpensSanctuaryAndTheArchStaysOpen": [
+        "compact"
+      ],
+      "testInterruptedFirstArrivalResumesThenSkipPersists": [
+        "compact"
+      ],
+      "testLowerCastlePromptsWindowJournalAndAnsweringBell": [
+        "compact"
+      ],
+      "testReducedMotionAndFlashSettingsSurviveReplay": [
+        "compact"
+      ],
+      "testReplayKeepsTheResumableShiftAndDoesNotRearmFirstLaunch": [
+        "compact"
+      ],
+      "testRestoredCastleFitsThePresentingWindowAfterRotation": [
+        "compact"
+      ],
+      "testWardrobePurchaseAndEquipmentSurviveRelaunch": [
+        "compact"
+      ]
+    },
+    "FarewellTests": {
+      "testFinalHitRevealsReceiptAndPlayAgainRestoresRun": [
+        "compact"
+      ],
+      "testRecoverableWriteFailureCanRetryFromTheReceipt": [
+        "compact"
+      ],
+      "testSkipAndTerminationDuringLaterFarewellBankEachRunOnce": [
+        "compact"
+      ]
+    },
+    "FieldGuideTests": {
+      "testNewKeeperLessonAndLedgerReplayPreserveShift": [
+        "compact"
+      ]
+    },
+    "FireflyWindowTests": {
+      "testFinalSentrySendsOneFireflyHomeThroughColdResumeAndDock": [
+        "compact"
+      ],
+      "testFireflyLandsInPaintedLeafAndNextRingBeginsAboveTheLitReservoir": [
+        "compact"
+      ],
+      "testIndividualGlassArrivalsAndAllFiveListeningGlasses": [
+        "compact"
+      ]
+    },
+    "InkCelMovementTests": {
+      "testTurnJumpAndRushInPaintedRelay": [
+        "compact",
+        "iPhone 18 Pro"
+      ]
+    },
+    "InkCelTests": {
+      "testCastleSwitchPersistsAndDockedShiftResumesInBothStyles": [
+        "compact",
+        "iPhone 18 Pro"
+      ],
+      "testEditionsRegisterTheSameActorsLandingsControlsAndDepthPlanes": [
+        "compact",
+        "iPhone 18 Pro"
+      ],
+      "testMissingPaintedCatalogueFallsBackToPlayableClassic": [
+        "compact",
+        "iPhone 18 Pro"
+      ],
+      "testPaintedCastleStationsReplayDraftAndRetry": [
+        "compact",
+        "iPhone 18 Pro"
+      ]
+    },
+    "InterfaceGalleryTests": {
+      "testInterfaceGallery": [
+        "compact"
+      ]
+    },
+    "JourneyFlowTests": {
+      "testEachLaterGuardianCanEnterCombatInItsOwnArena": [
+        "compact",
+        "unfolded Duo"
+      ],
+      "testFirstGuardianOpensTheRoyalCastleAndItsRoomSurvivesDocking": [
+        "compact",
+        "unfolded Duo"
+      ],
+      "testLastDungeonHitRecordsVictoryAndCanStartANewJourney": [
+        "compact",
+        "unfolded Duo"
+      ]
+    },
+    "LivingDepthTests": {
+      "testDisplaySelectionsSurviveRelaunch": [
+        "compact",
+        "iPhone 18 Pro"
+      ],
+      "testMovementShiftsOnlySceneryWithinTwoPoints": [
+        "compact",
+        "iPhone 18 Pro"
+      ],
+      "testReduceMotionAndOffHoldThePaintingsStill": [
+        "compact",
+        "iPhone 18 Pro"
+      ]
+    },
+    "MotionLifecycleTests": {
+      "testStationaryPlayerStaysRegisteredAfterBackgrounding": [
+        "compact",
+        "iPhone 18 Pro"
+      ]
+    },
+    "PhysicalControlTests": {
+      "testCoordinatePressesMoveAndJumpOnLiveRoom": [
+        "compact",
+        "unfolded Duo"
+      ],
+      "testKeyboardPausesAndResumesAnActiveRoom": [
+        "compact",
+        "iPhone 18 Pro input repeat"
+      ],
+      "testRushRechargesAndOpeningHuntFlowsIntoRelay": [
+        "compact",
+        "unfolded Duo"
+      ]
+    },
+    "PlayableHomeTests": {
+      "testWalkThroughEntranceWithHeldThumbThenReturnToHome": [
+        "compact",
+        "unfolded Duo"
+      ]
+    },
+    "ReleaseLabSmokeTests": {
+      "testCastleRegisterOpensRooftopsAndReturnsHome": [
+        "iPhone Release smoke"
+      ]
+    },
+    "RoomRushUITests": {
+      "testFirstShiftTouchPauseAndColdResume": [
+        "compact",
+        "iPhone 18 Pro"
+      ],
+      "testSettingsJournalDailyAndDebrief": [
+        "compact",
+        "iPhone 18 Pro"
+      ],
+      "testUpgradeSelectionBellkeeperAndRotation": [
+        "compact",
+        "iPhone 18 Pro"
+      ]
+    },
+    "TestingLabTests": {
+      "testWorldAndBossVisitsPreserveParkedShiftAcrossRelaunch": [
+        "compact",
+        "unfolded Duo",
+        "lab on unfolded Duo",
+        "lab on compact"
+      ]
+    },
+    "TouchZoneTests": {
+      "testIndependentThumbsReachOppositeSidesTogether": [
+        "compact",
+        "iPhone 18 Pro input repeat"
+      ],
+      "testOffSymbolHoldsThumbRollAndPause": [
+        "compact",
+        "unfolded Duo"
+      ]
+    },
+    "ViewportTests": {
+      "testRoomUsesEntireWindowAndKeepsLandingsAndControlsOnScreenAfterRotation": [
+        "compact",
+        "iPhone 18 Pro"
+      ]
+    },
+    "WorkbenchInteractionTests": {
+      "testRackFreezesRoomAndRejectsOutsidePress": [
+        "compact",
+        "unfolded Duo"
+      ]
+    }
+  },
+  "unfoldedDuoAutomation": {
+    "failedBeforePassingOnAnotherSimulator": [
+      "PhysicalControlTests.testKeyboardPausesAndResumesAnActiveRoom",
+      "TouchZoneTests.testIndependentThumbsReachOppositeSidesTogether"
+    ]
+  }
+}

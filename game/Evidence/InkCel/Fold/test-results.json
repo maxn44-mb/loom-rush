@@ -1,0 +1,101 @@
+{
+  "platform": "iOS 27.2 Duo simulator, closed outer display",
+  "results": {
+    "landscape": [
+      {
+        "test": "AdaptiveLabelTests testEntranceTitleCentersOnArtworkWhenItFits",
+        "durationSeconds": 151.451,
+        "status": "passed"
+      },
+      {
+        "test": "AdaptiveLabelTests testLargeTypeStationsAndSummaryActions",
+        "durationSeconds": 53.457,
+        "status": "passed"
+      },
+      {
+        "test": "AdaptiveLabelTests testReadAndTapLabelsAcrossRotations",
+        "durationSeconds": 51.796,
+        "status": "passed"
+      }
+    ],
+    "portrait": [
+      {
+        "test": "AdaptiveLabelTests testEntranceTitleCentersOnArtworkWhenItFits",
+        "durationSeconds": 60.447,
+        "status": "passed"
+      },
+      {
+        "test": "AdaptiveLabelTests testLargeTypeStationsAndSummaryActions",
+        "durationSeconds": 82.007,
+        "status": "passed"
+      },
+      {
+        "test": "LivingDepthTests testMovementShiftsOnlySceneryWithinTwoPoints",
+        "durationSeconds": 28.912,
+        "status": "passed"
+      },
+      {
+        "test": "LivingDepthTests testReduceMotionAndOffHoldThePaintingsStill",
+        "durationSeconds": 65.526,
+        "status": "passed"
+      }
+    ]
+  },
+  "movementChecks": [
+    "A real right-pad press moved the player more than three world units.",
+    "Touch rectangles and landing endpoints matched before and after the press.",
+    "Five decorative planes had a maximum travel of two horizontal points and 0.8 vertical points.",
+    "Under Reduce Motion and Off, the offsets of all five planes stayed at zero."
+  ],
+  "portraitCompactBossRecheck": [
+    {
+      "test": "AdaptiveLabelTests testEntranceTitleCentersOnArtworkWhenItFits",
+      "durationSeconds": 107.361,
+      "status": "passed"
+    }
+  ],
+  "foldedSchemeRegressions": [
+    {
+      "test": "FarewellTests testFinalHitRevealsReceiptAndPlayAgainRestoresRun",
+      "durationSeconds": 26.435,
+      "status": "passed"
+    },
+    {
+      "test": "FarewellTests testRecoverableWriteFailureCanRetryFromTheReceipt",
+      "durationSeconds": 47.25,
+      "status": "passed"
+    },
+    {
+      "test": "FarewellTests testSkipAndTerminationDuringLaterFarewellBankEachRunOnce",
+      "durationSeconds": 61.306,
+      "status": "passed"
+    },
+    {
+      "test": "FieldGuideTests testNewKeeperLessonAndLedgerReplayPreserveShift",
+      "durationSeconds": 127.051,
+      "status": "passed"
+    },
+    {
+      "test": "InkCelTests testPaintedCastleStationsReplayDraftAndRetry",
+      "durationSeconds": 110.105,
+      "status": "passed"
+    },
+    {
+      "test": "InterfaceGalleryTests testInterfaceGallery",
+      "durationSeconds": 162.479,
+      "status": "passed"
+    }
+  ],
+  "foldedCastleRepeats": [
+    {
+      "test": "CastleTests testFirstArrivalLandsInPlayableHallAndCompletionSurvivesRelaunch",
+      "durationSeconds": 74.757,
+      "status": "passed"
+    },
+    {
+      "test": "CastleTests testFirstReturnOpensSanctuaryAndTheArchStaysOpen",
+      "durationSeconds": 41.094,
+      "status": "passed"
+    }
+  ]
+}

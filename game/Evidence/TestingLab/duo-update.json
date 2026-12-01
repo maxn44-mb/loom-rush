@@ -1,0 +1,14 @@
+{
+  "device": "physical Duo",
+  "date": "2026-11-30",
+  "bundleIdentifier": "games.lumenworks.roomrush",
+  "version": "1.0",
+  "beforeBuild": "9",
+  "installedBuild": "10",
+  "cloudWindowPlacementRefinementInstalled": false,
+  "journalsUnchangedBeforeLaunch": {
+    "primary": true,
+    "backup": true
+  },
+  "launch": "CoreDevice reported the device was locked when asked to launch the app"
+}

@@ -1,0 +1,273 @@
+{
+  "appOS": "Version 27.2 (Build 24B91016s)",
+  "artStyle": "inkAndCel",
+  "biome": "kiln",
+  "build": "Debug",
+  "callbackIntervalsMs": {
+    "max": 1475.5757916645962,
+    "p50": 16.666541661834344,
+    "p95": 17.09645833034301,
+    "p99": 1030.1425416691927
+  },
+  "callbacks": 226,
+  "device": "Loom Ink Cel Studio Duo",
+  "displayMaximumHz": 60,
+  "durationSeconds": 8.014291416664491,
+  "estimatedMissedCallbacksVsRequestedRate": 182,
+  "footprintMiB": {
+    "end": 39.268096923828125,
+    "sampledPeak": 39.268096923828125,
+    "start": 33.736732482910156
+  },
+  "frameRatePreference": "automatic",
+  "geometry": {
+    "allLandingsVisible": true,
+    "depthInput": [
+      0.4702435060713589,
+      -0.46912600558131456
+    ],
+    "depthPlanes": {
+      "atmosphere": {
+        "maximumPoints": [
+          7.2252,
+          10.8378
+        ],
+        "offsetPoints": [
+          -3.3976032733917236,
+          5.084293842315674
+        ]
+      },
+      "decoration": {
+        "maximumPoints": [
+          4.2147,
+          6.32205
+        ],
+        "offsetPoints": [
+          -1.9819352626800537,
+          2.9658379554748535
+        ]
+      },
+      "distance": {
+        "maximumPoints": [
+          11.4399,
+          17.15985
+        ],
+        "offsetPoints": [
+          5.379538536071777,
+          -8.050131797790527
+        ]
+      },
+      "sky": {
+        "maximumPoints": [
+          15.6546,
+          23.4819
+        ],
+        "offsetPoints": [
+          7.36147403717041,
+          -11.015970230102539
+        ]
+      },
+      "structure": {
+        "maximumPoints": [
+          5.418900000000001,
+          8.128350000000001
+        ],
+        "offsetPoints": [
+          2.5482025146484375,
+          -3.813220262527466
+        ]
+      }
+    },
+    "fireflyWindow": {},
+    "groundY": 546.1,
+    "landingEndpointsInView": [
+      [
+        148.24905395507812,
+        546.1000366210938,
+        802.90087890625,
+        546.1000366210938
+      ],
+      [
+        252.56028747558594,
+        458.15130615234375,
+        391.7919006347656,
+        458.15130615234375
+      ],
+      [
+        526.6328735351562,
+        458.15130615234375,
+        727.2240600585938,
+        458.15130615234375
+      ],
+      [
+        187.11009216308594,
+        396.791748046875,
+        312.0245056152344,
+        396.791748046875
+      ],
+      [
+        405.9591369628906,
+        396.791748046875,
+        573.8252563476562,
+        396.791748046875
+      ],
+      [
+        268.9228515625,
+        294.5258483886719,
+        459.2874755859375,
+        294.5258483886719
+      ],
+      [
+        575.7205810546875,
+        294.5258483886719,
+        725.1788330078125,
+        294.5258483886719
+      ],
+      [
+        414.14044189453125,
+        229.07565307617188,
+        622.912841796875,
+        229.07565307617188
+      ],
+      [
+        232.1071014404297,
+        124.764404296875,
+        395.8825378417969,
+        124.764404296875
+      ]
+    ],
+    "lowestRushCharge": 1,
+    "player": [
+      28,
+      13
+    ],
+    "pointsPerWorldUnit": 2.045318352059925,
+    "renderedPlayer": [
+      205.51797485351562,
+      122.9000015258789
+    ],
+    "room": 23,
+    "sceneBoundsInWindow": [
+      0,
+      0,
+      951,
+      669
+    ],
+    "scenePoints": [
+      951,
+      669
+    ],
+    "simulationTime": 3.5833333333333233,
+    "touchSafeBounds": [
+      0,
+      0,
+      951,
+      635
+    ],
+    "touchTargets": [
+      {
+        "action": "right",
+        "bounds": [
+          123,
+          444.5,
+          352.5,
+          190.5
+        ],
+        "receivesTouch": true,
+        "visualBounds": [
+          140.5,
+          580,
+          51,
+          51
+        ]
+      },
+      {
+        "action": "jump",
+        "bounds": [
+          828,
+          444.5,
+          123,
+          190.5
+        ],
+        "receivesTouch": true,
+        "visualBounds": [
+          845.5,
+          576,
+          51,
+          51
+        ]
+      },
+      {
+        "action": "left",
+        "bounds": [
+          0,
+          444.5,
+          123,
+          190.5
+        ],
+        "receivesTouch": true,
+        "visualBounds": [
+          54.5,
+          580,
+          51,
+          51
+        ]
+      },
+      {
+        "action": "rush",
+        "bounds": [
+          475.5,
+          444.5,
+          352.5,
+          190.5
+        ],
+        "receivesTouch": true,
+        "visualBounds": [
+          759.5,
+          580,
+          51,
+          51
+        ]
+      }
+    ],
+    "windowPoints": [
+      0,
+      0,
+      951,
+      669
+    ]
+  },
+  "intervalsOver1_5RequestedPeriods": 9,
+  "intervalsOver33_4ms": 7,
+  "livingDepthPreference": "standard",
+  "lowPowerMode": false,
+  "meanCallbacksPerSecond": 28.19962342897435,
+  "observedSensorHz": 0,
+  "peakCounts": {
+    "coins": 64,
+    "enemies": 14,
+    "sampledEffectNodes": 79,
+    "shots": 96
+  },
+  "playfieldPoints": [
+    951,
+    669
+  ],
+  "reducedMotion": false,
+  "requestedHzRange": [
+    10,
+    60
+  ],
+  "requestedRefreshHz": 60,
+  "room": 23,
+  "simulatedTiltSweep": true,
+  "stressEncounter": true,
+  "thermalState": 0,
+  "updateWorkMs": {
+    "max": 157.30237499519717,
+    "p50": 0.7737499981885776,
+    "p95": 1.5794999999343418,
+    "p99": 8.859124995069578
+  },
+  "warmupSeconds": 1
+}

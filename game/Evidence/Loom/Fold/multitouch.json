@@ -1,0 +1,82 @@
+{
+  "test": "DirectGesture/testTwoNativeContactsOnTheInnerScreen",
+  "passed": true,
+  "durationSeconds": 13.616,
+  "utc": "2026-11-30T00:56:23.692000+00:00",
+  "target": {
+    "device": "Bookr Duo Cover QA",
+    "destinationUDID": "A96872EF-04AE-4979-9EB7-EC2EFBDFBB76",
+    "os": "iOS 27.2 simulator",
+    "xcode": "27.2 (27B52)",
+    "appBuild": 4,
+    "displayID": 3,
+    "windowPoints": [
+      951,
+      669
+    ]
+  },
+  "launchArguments": [
+    "-qa",
+    "-fresh",
+    "-room",
+    "2",
+    "-inspect-viewport"
+  ],
+  "settings": {
+    "controlSize": 1,
+    "controlLift": 0,
+    "controlInset": 0,
+    "opacity": 0.72,
+    "music": true,
+    "effects": true,
+    "haptics": true,
+    "screenShake": true,
+    "reducedMotion": false,
+    "reducedFlashes": false
+  },
+  "procedure": [
+    "A temporary XCTest UI runner launched the game with its default settings, a fresh QA save, the Room 2 relay, and live viewport measurement. The ordinary four gameplay controls received the events.",
+    "The runner read the live right and jump hit regions and picked a point at 51% of each region\u2019s width and 35% of its height. It used the display ID and portrait event orientation from the simulator\u2019s native successful single-touch XCTest recording.",
+    "The runner created one XCSynthesizedEventRecord on display 3 with UIInterfaceOrientationPortrait. It added an XCPointerEventPath per thumb using initForTouchAtPoint:offset: and liftUpAtOffset:, then dispatched both paths together using synthesizeWithError:. Each event point equals (window y, window width minus window x).",
+    "After release, the runner read the game\u2019s live UIKit contact telemetry from the Jump accessibility value. Assertions required at least two concurrent contacts, an overlapping movement and action, a successful jump, rightward samples, and zero contacts after release."
+  ],
+  "paths": [
+    {
+      "action": "right",
+      "windowPoint": [
+        302.775,
+        511.175
+      ],
+      "eventPoint": [
+        511.175,
+        648.225
+      ],
+      "downSeconds": 0,
+      "upSeconds": 0.42
+    },
+    {
+      "action": "jump",
+      "windowPoint": [
+        890.73,
+        511.175
+      ],
+      "eventPoint": [
+        511.175,
+        60.27
+      ],
+      "downSeconds": 0,
+      "upSeconds": 0.42
+    }
+  ],
+  "observed": {
+    "rushes": 0,
+    "peakFingers": 2,
+    "left": 0,
+    "right": 16,
+    "fingers": 0,
+    "twoHands": true,
+    "jumps": 1
+  },
+  "originalAttachment": "multitouch-attachment.json",
+  "originalAttachmentSHA256": "d3a6270db49be751b1e7b9e66be18ed4264e7749d201e456513bdcd7318b2c81"
+}

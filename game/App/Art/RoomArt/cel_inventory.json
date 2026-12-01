@@ -1,0 +1,990 @@
+{
+ "cel_arrival_gallery": [
+  372,
+  538
+ ],
+ "cel_arrival_moon": [
+  192,
+  192
+ ],
+ "cel_arrival_reeds": [
+  960,
+  227
+ ],
+ "cel_arrival_watergate": [
+  1536,
+  1024
+ ],
+ "cel_arrival_waterlily": [
+  820,
+  203
+ ],
+ "cel_arrival_willow": [
+  720,
+  472
+ ],
+ "cel_atelier_countercloth": [
+  384,
+  384
+ ],
+ "cel_atelier_dewJar": [
+  96,
+  117
+ ],
+ "cel_atelier_foxglove": [
+  90,
+  90
+ ],
+ "cel_atelier_glassThread": [
+  51,
+  39
+ ],
+ "cel_atelier_honeyStitch": [
+  51,
+  39
+ ],
+ "cel_atelier_moonStandard": [
+  105,
+  183
+ ],
+ "cel_atelier_rosehipSilk": [
+  90,
+  90
+ ],
+ "cel_atelier_starLace": [
+  51,
+  39
+ ],
+ "cel_atelier_tarnSilk": [
+  90,
+  90
+ ],
+ "cel_atelier_verdigris": [
+  90,
+  90
+ ],
+ "cel_atrium-brass": [
+  624,
+  450
+ ],
+ "cel_atrium-clouds": [
+  624,
+  450
+ ],
+ "cel_atrium-dungeons": [
+  624,
+  450
+ ],
+ "cel_atrium-grove": [
+  624,
+  450
+ ],
+ "cel_atrium-kiln": [
+  624,
+  450
+ ],
+ "cel_atrium-rooftops": [
+  624,
+  450
+ ],
+ "cel_atrium-royal": [
+  624,
+  450
+ ],
+ "cel_beast_bellkeeper": [
+  3072,
+  181
+ ],
+ "cel_beast_charger": [
+  1920,
+  97
+ ],
+ "cel_beast_crawler": [
+  1920,
+  97
+ ],
+ "cel_beast_hopper": [
+  1920,
+  97
+ ],
+ "cel_beast_moth": [
+  1920,
+  97
+ ],
+ "cel_beast_sentry": [
+  1920,
+  97
+ ],
+ "cel_bell_portrait": [
+  320,
+  318
+ ],
+ "cel_bridge_brass": [
+  640,
+  512
+ ],
+ "cel_bridge_clouds": [
+  640,
+  512
+ ],
+ "cel_bridge_dungeons": [
+  640,
+  512
+ ],
+ "cel_bridge_grove": [
+  640,
+  512
+ ],
+ "cel_bridge_kiln": [
+  640,
+  512
+ ],
+ "cel_bridge_rooftops": [
+  640,
+  512
+ ],
+ "cel_bridge_royal": [
+  640,
+  512
+ ],
+ "cel_cast_clouds_guardian": [
+  1920,
+  97
+ ],
+ "cel_cast_clouds_keeper": [
+  3072,
+  181
+ ],
+ "cel_cast_dungeons_guardian": [
+  1920,
+  97
+ ],
+ "cel_cast_dungeons_keeper": [
+  3072,
+  181
+ ],
+ "cel_cast_rooftops_guardian": [
+  1920,
+  97
+ ],
+ "cel_cast_rooftops_keeper": [
+  3072,
+  181
+ ],
+ "cel_cast_royal_guardian": [
+  1920,
+  97
+ ],
+ "cel_cast_royal_keeper": [
+  3072,
+  181
+ ],
+ "cel_castle_armillary": [
+  105,
+  156
+ ],
+ "cel_castle_bellflowers": [
+  117,
+  108
+ ],
+ "cel_castle_conservatory": [
+  960,
+  480
+ ],
+ "cel_castle_crypt": [
+  1024,
+  341
+ ],
+ "cel_castle_dyer": [
+  960,
+  480
+ ],
+ "cel_castle_island": [
+  902,
+  677
+ ],
+ "cel_castle_lamp_cold": [
+  54,
+  84
+ ],
+ "cel_castle_lamp_warm": [
+  54,
+  84
+ ],
+ "cel_castle_lantern_crown": [
+  255,
+  216
+ ],
+ "cel_castle_ledger": [
+  105,
+  81
+ ],
+ "cel_castle_memorial": [
+  114,
+  150
+ ],
+ "cel_castle_nave": [
+  960,
+  480
+ ],
+ "cel_castle_nest": [
+  192,
+  105
+ ],
+ "cel_castle_swatches": [
+  120,
+  60
+ ],
+ "cel_castle_tarn": [
+  1536,
+  512
+ ],
+ "cel_castle_threshold": [
+  213,
+  333
+ ],
+ "cel_castle_velvet_moth": [
+  156,
+  30
+ ],
+ "cel_castle_vine_wall": [
+  222,
+  204
+ ],
+ "cel_castle_wardrobe": [
+  117,
+  156
+ ],
+ "cel_castle_wicket": [
+  153,
+  207
+ ],
+ "cel_castle_wicket_closed": [
+  162,
+  207
+ ],
+ "cel_castle_woven_bower": [
+  234,
+  195
+ ],
+ "cel_chapter_glass_clouds": [
+  2184,
+  180
+ ],
+ "cel_chapter_glass_dungeons": [
+  2184,
+  180
+ ],
+ "cel_chapter_glass_rooftops": [
+  2184,
+  180
+ ],
+ "cel_chapter_glass_royal": [
+  2184,
+  180
+ ],
+ "cel_chapter_glass_works": [
+  2184,
+  180
+ ],
+ "cel_control_glyphs": [
+  512,
+  128
+ ],
+ "cel_depth_bellkeeper_decoration": [
+  100,
+  16
+ ],
+ "cel_depth_bellkeeper_distance": [
+  832,
+  238
+ ],
+ "cel_depth_bellkeeper_sky": [
+  832,
+  600
+ ],
+ "cel_depth_bellkeeper_structure": [
+  832,
+  600
+ ],
+ "cel_depth_brass_decoration": [
+  100,
+  16
+ ],
+ "cel_depth_brass_distance": [
+  832,
+  310
+ ],
+ "cel_depth_brass_sky": [
+  832,
+  600
+ ],
+ "cel_depth_brass_structure": [
+  832,
+  600
+ ],
+ "cel_depth_clouds_decoration": [
+  106,
+  380
+ ],
+ "cel_depth_clouds_distance": [
+  832,
+  394
+ ],
+ "cel_depth_clouds_sky": [
+  832,
+  600
+ ],
+ "cel_depth_clouds_structure": [
+  832,
+  272
+ ],
+ "cel_depth_conservatory_decoration": [
+  36,
+  62
+ ],
+ "cel_depth_conservatory_distance": [
+  1280,
+  306
+ ],
+ "cel_depth_conservatory_sky": [
+  1280,
+  640
+ ],
+ "cel_depth_conservatory_structure": [
+  1280,
+  640
+ ],
+ "cel_depth_dungeons_decoration": [
+  108,
+  364
+ ],
+ "cel_depth_dungeons_distance": [
+  296,
+  166
+ ],
+ "cel_depth_dungeons_sky": [
+  832,
+  600
+ ],
+ "cel_depth_dungeons_structure": [
+  832,
+  600
+ ],
+ "cel_depth_grove_decoration": [
+  198,
+  216
+ ],
+ "cel_depth_grove_distance": [
+  832,
+  394
+ ],
+ "cel_depth_grove_sky": [
+  832,
+  600
+ ],
+ "cel_depth_grove_structure": [
+  832,
+  600
+ ],
+ "cel_depth_kiln_decoration": [
+  100,
+  16
+ ],
+ "cel_depth_kiln_distance": [
+  832,
+  286
+ ],
+ "cel_depth_kiln_sky": [
+  832,
+  600
+ ],
+ "cel_depth_kiln_structure": [
+  832,
+  600
+ ],
+ "cel_depth_nave_decoration": [
+  454,
+  168
+ ],
+ "cel_depth_nave_distance": [
+  1280,
+  274
+ ],
+ "cel_depth_nave_sky": [
+  1280,
+  640
+ ],
+ "cel_depth_nave_structure": [
+  1280,
+  640
+ ],
+ "cel_depth_rooftops_decoration": [
+  520,
+  488
+ ],
+ "cel_depth_rooftops_distance": [
+  832,
+  464
+ ],
+ "cel_depth_rooftops_sky": [
+  832,
+  600
+ ],
+ "cel_depth_rooftops_structure": [
+  622,
+  434
+ ],
+ "cel_depth_royal_decoration": [
+  108,
+  278
+ ],
+ "cel_depth_royal_distance": [
+  464,
+  222
+ ],
+ "cel_depth_royal_sky": [
+  832,
+  600
+ ],
+ "cel_depth_royal_structure": [
+  832,
+  600
+ ],
+ "cel_farewell_blazon": [
+  345,
+  85
+ ],
+ "cel_farewell_cloth": [
+  420,
+  280
+ ],
+ "cel_farewell_seed": [
+  96,
+  96
+ ],
+ "cel_farewell_wick": [
+  96,
+  96
+ ],
+ "cel_firefly_courier": [
+  108,
+  48
+ ],
+ "cel_firefly_leaves": [
+  2880,
+  120
+ ],
+ "cel_fitting_cinder": [
+  3168,
+  296
+ ],
+ "cel_fitting_fern": [
+  3168,
+  296
+ ],
+ "cel_fitting_foxglove": [
+  3168,
+  296
+ ],
+ "cel_fitting_rosehipSilk": [
+  3168,
+  296
+ ],
+ "cel_fitting_tarnSilk": [
+  3168,
+  296
+ ],
+ "cel_fitting_verdigris": [
+  3168,
+  296
+ ],
+ "cel_fitting_wick": [
+  3168,
+  296
+ ],
+ "cel_fixture_flywheel": [
+  225,
+  225
+ ],
+ "cel_fixture_lamp": [
+  72,
+  72
+ ],
+ "cel_fixture_leaf": [
+  72,
+  72
+ ],
+ "cel_fixture_valve": [
+  72,
+  72
+ ],
+ "cel_fixture_vent_cold": [
+  72,
+  72
+ ],
+ "cel_fixture_vent_hot": [
+  72,
+  72
+ ],
+ "cel_fixture_vent_warn": [
+  72,
+  72
+ ],
+ "cel_foe_bellkeeper": [
+  1152,
+  181
+ ],
+ "cel_foe_charger": [
+  720,
+  97
+ ],
+ "cel_foe_crawler": [
+  720,
+  97
+ ],
+ "cel_foe_hopper": [
+  720,
+  97
+ ],
+ "cel_foe_moth": [
+  720,
+  97
+ ],
+ "cel_foe_sentry": [
+  720,
+  97
+ ],
+ "cel_foot_dust": [
+  384,
+  64
+ ],
+ "cel_ground_brass": [
+  144,
+  78
+ ],
+ "cel_ground_clouds": [
+  144,
+  78
+ ],
+ "cel_ground_dungeons": [
+  144,
+  78
+ ],
+ "cel_ground_grove": [
+  144,
+  78
+ ],
+ "cel_ground_kiln": [
+  144,
+  78
+ ],
+ "cel_ground_rooftops": [
+  144,
+  78
+ ],
+ "cel_ground_royal": [
+  144,
+  78
+ ],
+ "cel_guide_home_lights": [
+  780,
+  260
+ ],
+ "cel_guide_ribbon": [
+  282,
+  78
+ ],
+ "cel_guide_target": [
+  128,
+  128
+ ],
+ "cel_guide_vellum": [
+  288,
+  204
+ ],
+ "cel_guide_wisp": [
+  96,
+  96
+ ],
+ "cel_home_beacon": [
+  69,
+  138
+ ],
+ "cel_home_gateway": [
+  312,
+  321
+ ],
+ "cel_home_handloom": [
+  198,
+  132
+ ],
+ "cel_home_nav_crew": [
+  66,
+  66
+ ],
+ "cel_home_nav_daily": [
+  66,
+  66
+ ],
+ "cel_home_nav_journal": [
+  66,
+  66
+ ],
+ "cel_home_nav_settings": [
+  66,
+  66
+ ],
+ "cel_home_waypost": [
+  90,
+  78
+ ],
+ "cel_home_winder": [
+  156,
+  90
+ ],
+ "cel_landing_glass_clouds": [
+  4368,
+  360
+ ],
+ "cel_landing_glass_dungeons": [
+  4368,
+  360
+ ],
+ "cel_landing_glass_rooftops": [
+  4368,
+  360
+ ],
+ "cel_landing_glass_royal": [
+  4368,
+  360
+ ],
+ "cel_ledge_brass": [
+  264,
+  45
+ ],
+ "cel_ledge_clouds": [
+  264,
+  45
+ ],
+ "cel_ledge_dungeons": [
+  264,
+  45
+ ],
+ "cel_ledge_grove": [
+  264,
+  45
+ ],
+ "cel_ledge_kiln": [
+  264,
+  45
+ ],
+ "cel_ledge_rooftops": [
+  264,
+  45
+ ],
+ "cel_ledge_royal": [
+  264,
+  45
+ ],
+ "cel_loom_wordmark": [
+  680,
+  340
+ ],
+ "cel_mooring_brass": [
+  42,
+  132
+ ],
+ "cel_mooring_grove": [
+  42,
+  132
+ ],
+ "cel_mooring_kiln": [
+  42,
+  132
+ ],
+ "cel_motion_cinder_acting": [
+  1728,
+  148
+ ],
+ "cel_motion_cinder_breath": [
+  1152,
+  148
+ ],
+ "cel_motion_cinder_evening": [
+  1728,
+  148
+ ],
+ "cel_motion_cinder_flight": [
+  1728,
+  148
+ ],
+ "cel_motion_cinder_parade": [
+  1728,
+  148
+ ],
+ "cel_motion_fern_acting": [
+  1728,
+  148
+ ],
+ "cel_motion_fern_breath": [
+  1152,
+  148
+ ],
+ "cel_motion_fern_evening": [
+  1728,
+  148
+ ],
+ "cel_motion_fern_flight": [
+  1728,
+  148
+ ],
+ "cel_motion_fern_parade": [
+  1728,
+  148
+ ],
+ "cel_motion_foxglove_acting": [
+  1728,
+  148
+ ],
+ "cel_motion_foxglove_breath": [
+  1152,
+  148
+ ],
+ "cel_motion_foxglove_evening": [
+  1728,
+  148
+ ],
+ "cel_motion_foxglove_flight": [
+  1728,
+  148
+ ],
+ "cel_motion_foxglove_parade": [
+  1728,
+  148
+ ],
+ "cel_motion_rosehipSilk_acting": [
+  1728,
+  148
+ ],
+ "cel_motion_rosehipSilk_breath": [
+  1152,
+  148
+ ],
+ "cel_motion_rosehipSilk_evening": [
+  1728,
+  148
+ ],
+ "cel_motion_rosehipSilk_flight": [
+  1728,
+  148
+ ],
+ "cel_motion_rosehipSilk_parade": [
+  1728,
+  148
+ ],
+ "cel_motion_tarnSilk_acting": [
+  1728,
+  148
+ ],
+ "cel_motion_tarnSilk_breath": [
+  1152,
+  148
+ ],
+ "cel_motion_tarnSilk_evening": [
+  1728,
+  148
+ ],
+ "cel_motion_tarnSilk_flight": [
+  1728,
+  148
+ ],
+ "cel_motion_tarnSilk_parade": [
+  1728,
+  148
+ ],
+ "cel_motion_verdigris_acting": [
+  1728,
+  148
+ ],
+ "cel_motion_verdigris_breath": [
+  1152,
+  148
+ ],
+ "cel_motion_verdigris_evening": [
+  1728,
+  148
+ ],
+ "cel_motion_verdigris_flight": [
+  1728,
+  148
+ ],
+ "cel_motion_verdigris_parade": [
+  1728,
+  148
+ ],
+ "cel_motion_wick_acting": [
+  1728,
+  148
+ ],
+ "cel_motion_wick_breath": [
+  1152,
+  148
+ ],
+ "cel_motion_wick_evening": [
+  1728,
+  148
+ ],
+ "cel_motion_wick_flight": [
+  1728,
+  148
+ ],
+ "cel_motion_wick_parade": [
+  1728,
+  148
+ ],
+ "cel_paper_finish": [
+  384,
+  384
+ ],
+ "cel_pilot_cinder": [
+  1152,
+  148
+ ],
+ "cel_pilot_fern": [
+  1152,
+  148
+ ],
+ "cel_pilot_wick": [
+  1152,
+  148
+ ],
+ "cel_prop_coin": [
+  240,
+  60
+ ],
+ "cel_prop_crest": [
+  240,
+  60
+ ],
+ "cel_prop_dust": [
+  96,
+  96
+ ],
+ "cel_prop_ember": [
+  240,
+  60
+ ],
+ "cel_prop_halo": [
+  96,
+  96
+ ],
+ "cel_prop_hostile": [
+  240,
+  60
+ ],
+ "cel_prop_needle": [
+  240,
+  60
+ ],
+ "cel_prop_orbit": [
+  240,
+  60
+ ],
+ "cel_prop_return": [
+  96,
+  96
+ ],
+ "cel_prop_shadow": [
+  88,
+  24
+ ],
+ "cel_prop_shard": [
+  240,
+  60
+ ],
+ "cel_prop_spark": [
+  240,
+  60
+ ],
+ "cel_prop_warden": [
+  240,
+  60
+ ],
+ "cel_prop_warning": [
+  240,
+  60
+ ],
+ "cel_prop_wave": [
+  240,
+  60
+ ],
+ "cel_relay_lit": [
+  63,
+  81
+ ],
+ "cel_relay_open": [
+  63,
+  81
+ ],
+ "cel_rush_lines": [
+  672,
+  64
+ ],
+ "cel_service_works_brass": [
+  810,
+  240
+ ],
+ "cel_service_works_grove": [
+  810,
+  240
+ ],
+ "cel_service_works_kiln": [
+  810,
+  240
+ ],
+ "cel_shrine_causeway": [
+  640,
+  64
+ ],
+ "cel_shrine_lit": [
+  120,
+  150
+ ],
+ "cel_shrine_unlit": [
+  120,
+  150
+ ],
+ "cel_ui_marks": [
+  1728,
+  64
+ ],
+ "cel_wear_foxglove": [
+  1152,
+  148
+ ],
+ "cel_wear_rosehipSilk": [
+  1152,
+  148
+ ],
+ "cel_wear_tarnSilk": [
+  1152,
+  148
+ ],
+ "cel_wear_verdigris": [
+  1152,
+  148
+ ],
+ "cel_works_fittings": [
+  1740,
+  116
+ ],
+ "cel_works_housing": [
+  480,
+  320
+ ],
+ "cel_works_window": [
+  832,
+  600
+ ]
+}

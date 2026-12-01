@@ -1,0 +1,39 @@
+# Character models
+
+Start a pose with the clean turnaround and the closest registered drawing visible beside the canvas. Attach them to a generation tool that accepts images. Match the playable drawing for the camera angle, equipment placement and finishing detail. The full-size exposure masters are available when a crease, eye or joint is ambiguous. Follow the [constitution](../../../ARTWORK.md).
+
+![Loom turnaround and four registered costumes](loom-model.jpg)
+
+The upper views are a crop of the original clean turnaround. Each lower figure is the first breath drawing from the shipped Ink & Cel strips at the same scale. The right-hand costume overlays Foxglove and Tarn Silk on Wick in the same order as the stage. The raw model master contains a stray ornamental key outside the turnaround. The clean views define Loom’s equipment. [Original turnaround](../../../ArtSource/InkCel/Loom-turnaround.jpg) · [Painted expressions](../../../ArtSource/InkCel/Loom-expressions.png) · [Registered neutral strip](../../../App/Art/RoomArt/cel_motion_wick_breath.png)
+
+## Loom
+
+| Landmark | Drawing instruction |
+| --- | --- |
+| Overall silhouette | Group the feathered cap and ivory head above the close-fitting short coat and two low russet boots. From the near side, split the scarf to the rear and hang the brass cage ahead of the coat. Preserve air between lantern and belt. |
+| Proportions | Measure on the right-facing **breath 0**, a 144 × 148 px cell with its origin at the top left. At alpha above 127 the figure runs from x18 through x119 and y13 through y142. The cap crown begins around y27 and the scarf cuts across the chin at y76–78. Cap and face together fill about 43% of the cap-to-sole height. A bare face inflated to half the standing figure would change the model. |
+| Face | In that view the ivory cheek projects ahead of the brim into a small muzzle, then curves back to the scarf. The near eye is an upright ink oval at about (78,56), the far eye a much narrower oval near (92,55). Both sit under the same brow plane. The quiet face has scarcely a mouth mark. Lids close across these ovals in a blink. Expressions may open the mouth, tip the head or squeeze the lids. Preserve the eye design and cheek mass. |
+| Equipment | Russet soft work cap with a single round brass lamp on the brim. Separate, hand-carried lamp with handle, domed lid, enclosed amber flame and base. Short double-breasted coat, small brass buttons, brown belt, loose short trousers, low boots and one forked scarf tied behind the neck. Keep the grip and carry arc legible through a turn. |
+| Appendages | Two ivory feather antennae grow from the cap region and cant outward from different roots. The rear view shows both sides of the wings. Each side has an elongated, leaf-shaped cream forewing with a warm oval ring, a tapered base at the shoulder and a smaller underlying lobe. Allow the far side to hide in profile. Keep both arms and legs accounted for. Let overlaps and foreshortening explain a hidden part. |
+| Limbs | On breath 0 the coat hem reaches about y117, knees sit in the short dark breeches below, and the boots occupy the last ~12 px. The resting sleeve is short enough to expose the ivory hand beside the hem. The raised hand grasps the lantern near y85–90. Hinge at the shoulder, elbow, hip and knee when the figure compresses. |
+| Ink and paint | Taper the feather barbs and join their roots with stronger ink. Give the wing a thin interior ring, the cheek a softer edge than the hat brim, and the boots a dark contact. Use a few connected planes of warm light and cool shadow. A small directed highlight picks out brass and glass. See the [pixel samples](../../Palettes/README.md). |
+| Performance | An attentive little worker in an enormous mill. He leans in to inspect pollen, takes a startled double take, blinks, checks his lamp and lifts a knee in celebration. Keep his ready stance gentle. At speed let the scarf drag behind intent in the head and torso. When hurt, compress and regain composure. At the farewell, let the expression and folded wings carry the loss. |
+
+Fern the windkeeper and Cinder the glassblower share the registered body, equipment and acting vocabulary. Fern’s olive coat and ochre scarf and Cinder’s plum coat and blue-green scarf are their approved pilot colours. The sleeve, face, brass and boots keep their material identity through a dye change. An equipped Foxglove changes wing pigments and eyespot, an equipped Tarn Silk changes the scarf, and players can wear both. Test them together through a turn and wing sweep. [Dye and registration source](../../../ArtSource/InkCel/register_exposures.py) · [Pilot roles](../../../Sources/RushCore/Models.swift)
+
+## The lamp-works company
+
+![Neutral, wind-up, release and recoil appearances of all six enemy models](company-models.jpg)
+
+The four columns reproduce zero-based indices 0, 4, 5 and 7 of each shipped creature strip. Creature size is constant within a row. The Bellkeeper row is reduced to fit. In play its 51 × 48 scene-unit canvas (scaled by 1.02) stands above the 31 × 25 regular canvas (scaled by 0.85, or 0.90 for Charger). Keep the greater mass perceptible from the first tell. [Stage sizing](../../../App/Play/RushStage.swift) · [Creature registration](../../../ArtSource/InkCel/register_company.py)
+
+| Actor | Fixed shape, face and paint | How the part acts |
+| --- | --- | --- |
+| Crawler | A single coral coiled shell dwarfs a low, dark head. A round, sideways-looking eye sits immediately behind two opposing rivet jaws. Six articulated feet belong under the shell, with overlaps in side view. | A determined riveter. Keep the shell low and weight on the feet as the jaws open, lunge and close. |
+| Charger | A ridged russet-copper beetle shell covers four blunt feet. Its front carries one small dark eye, one glowing rivet and a **single** upswept ivory horn. | A headstrong bulldozer. Plant and paw, lower the horn along the charge line, then tuck or recoil with the horn and head attached. |
+| Hopper | Leaf-veined olive hull, amber eye, two bent feelers, short forelimbs and long, back-folding hind legs. Preserve the angular knee silhouette against the round body. | A tightly wound spring. Read the squat through shortening the leg span, then open the hinges during launch and collect them for landing. |
+| Sentry | Round patinated teal casing, bent aerial, three splayed brass feet. One round optical eye sits at the hinge of a projecting brass barrel. The body carries no separate head or wings. | A watchful rangefinder. The feet brace as the barrel telescopes. Recoil travels back through that same joint. |
+| Moth | Small teal hull below large lobed violet wings with gold eyespots, two gold-tipped feelers and hot coral eyes. Loom’s coat, feather antennae and cream wing markings belong to the pilot family. | Mischievous and airborne. Cup and sweep the wings from their bases, with feet trailing and eyes leading the turn. Keep the air gap beneath the body. |
+| Bellkeeper | The cracked bronze bell **is** the body. Incised eyes sit above an ornamental basal band. A faceted hot clapper hangs inside the flared skirt. Two crank arms end in round knuckle weights; the lower opening stays free of feet. | Suspicious lids become aimed, sweeping or ringing tells. Rotate the heavy skirt about its suspension, let clapper and knuckles oppose the swing, then settle. Preserve visible room for the warning and its moving edge. |
+
+The original studio prompts explain intended anatomy, while the registered exposures establish what a player sees in profile. For unclear overlaps, compare the adjacent pose and the original painted master before adding a stroke. [Exposure masters](../../../ArtSource/InkCel/Exposures/) · [Production methods](../../../ArtSource/InkCel/Actors.md) · [Motion references and known exceptions](../Animation/README.md)

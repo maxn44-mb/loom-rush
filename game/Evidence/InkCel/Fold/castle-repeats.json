@@ -1,0 +1,62 @@
+{
+  "devices" : [
+    {
+      "architecture" : "arm64",
+      "deviceId" : "CB40131E-51D9-4E7E-9D1F-B85143631EDC",
+      "deviceName" : "Loom Folded Interface QA",
+      "modelName" : "iPhone",
+      "osBuildNumber" : "24B91016s",
+      "osVersion" : "27.2",
+      "platform" : "iOS Simulator"
+    }
+  ],
+  "testNodes" : [
+    {
+      "children" : [
+        {
+          "children" : [
+            {
+              "children" : [
+                {
+                  "duration" : "1m 14s",
+                  "durationInSeconds" : 74.75705802440643,
+                  "name" : "testFirstArrivalLandsInPlayableHallAndCompletionSurvivesRelaunch()",
+                  "nodeIdentifier" : "CastleTests/testFirstArrivalLandsInPlayableHallAndCompletionSurvivesRelaunch()",
+                  "nodeIdentifierURL" : "test://com.apple.xcode/RoomRush/RoomRushUITests/CastleTests/testFirstArrivalLandsInPlayableHallAndCompletionSurvivesRelaunch",
+                  "nodeType" : "Test Case",
+                  "result" : "Passed"
+                },
+                {
+                  "duration" : "41s",
+                  "durationInSeconds" : 41.093878984451294,
+                  "name" : "testFirstReturnOpensSanctuaryAndTheArchStaysOpen()",
+                  "nodeIdentifier" : "CastleTests/testFirstReturnOpensSanctuaryAndTheArchStaysOpen()",
+                  "nodeIdentifierURL" : "test://com.apple.xcode/RoomRush/RoomRushUITests/CastleTests/testFirstReturnOpensSanctuaryAndTheArchStaysOpen",
+                  "nodeType" : "Test Case",
+                  "result" : "Passed"
+                }
+              ],
+              "name" : "CastleTests",
+              "nodeIdentifierURL" : "test://com.apple.xcode/RoomRush/RoomRushUITests/CastleTests",
+              "nodeType" : "Test Suite",
+              "result" : "Passed"
+            }
+          ],
+          "name" : "RoomRushUITests",
+          "nodeIdentifierURL" : "test://com.apple.xcode/RoomRush/RoomRushUITests",
+          "nodeType" : "UI test bundle",
+          "result" : "Passed"
+        }
+      ],
+      "name" : "RoomRush",
+      "nodeType" : "Test Plan",
+      "result" : "Passed"
+    }
+  ],
+  "testPlanConfigurations" : [
+    {
+      "configurationId" : "1",
+      "configurationName" : "Test Scheme Action"
+    }
+  ]
+}

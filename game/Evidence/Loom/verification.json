@@ -1,0 +1,32 @@
+{
+  "unfolded Duo simulator": {
+    "InterfaceGalleryTests.testInterfaceGallery": "passed",
+    "PhysicalControlTests.testCoordinatePressesMoveAndJumpOnLiveRoom": "passed",
+    "PhysicalControlTests.testKeyboardPausesAndResumesAnActiveRoom": "XCTest synthetic P missed the active display; focused host P passed (Fold/geometry.json)",
+    "PhysicalControlTests.testRushRechargesAndOpeningHuntFlowsIntoRelay": "passed",
+    "PlayableHomeTests.testWalkThroughEntranceWithHeldThumbThenReturnToHome": "passed",
+    "RoomRushUITests.testFirstShiftTouchPauseAndColdResume": "passed",
+    "RoomRushUITests.testSettingsJournalDailyAndDebrief": "passed",
+    "RoomRushUITests.testUpgradeSelectionBellkeeperAndRotation": "passed",
+    "ViewportTests.testRoomUsesEntireWindowAndKeepsLandingsAndControlsOnScreenAfterRotation": "passed",
+    "WorkbenchInteractionTests.testRackFreezesRoomAndRejectsOutsidePress": "passed",
+    "TouchZoneTests.testOffSymbolHoldsThumbRollAndPause": "passed",
+    "TouchZoneTests.testIndependentThumbsReachOppositeSidesTogether": "XCTest two-finger convenience API addressed inactive display; overlapping native events on active display passed (Fold/multitouch.json)"
+  },
+  "iPhone 18 Pro simulator": {
+    "InterfaceGalleryTests.testInterfaceGallery": "passed",
+    "PhysicalControlTests.testCoordinatePressesMoveAndJumpOnLiveRoom": "passed",
+    "PhysicalControlTests.testKeyboardPausesAndResumesAnActiveRoom": "passed",
+    "PhysicalControlTests.testRushRechargesAndOpeningHuntFlowsIntoRelay": "passed",
+    "PlayableHomeTests.testWalkThroughEntranceWithHeldThumbThenReturnToHome": "passed",
+    "RoomRushUITests.testFirstShiftTouchPauseAndColdResume": "passed",
+    "RoomRushUITests.testSettingsJournalDailyAndDebrief": "passed",
+    "RoomRushUITests.testUpgradeSelectionBellkeeperAndRotation": "passed",
+    "TouchZoneTests.testIndependentThumbsReachOppositeSidesTogether": "passed",
+    "TouchZoneTests.testOffSymbolHoldsThumbRollAndPause": "passed",
+    "ViewportTests.testRoomUsesEntireWindowAndKeepsLandingsAndControlsOnScreenAfterRotation": "passed",
+    "WorkbenchInteractionTests.testRackFreezesRoomAndRejectsOutsidePress": "passed"
+  },
+  "iPad simulator": "See iPad/ui-results.json and the iPad gallery.",
+  "physical Duo": "Signed 1.0 build 4 installed in place and launched. See physical-duo.jpg and physical-frame-sample.json. Hardware XCTest authentication was cancelled before test execution."
+}

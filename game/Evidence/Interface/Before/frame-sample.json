@@ -1,0 +1,39 @@
+{
+  "appOS" : "Version 27.2 (Build 24B91016s)",
+  "biome" : "kiln",
+  "build" : "Debug",
+  "callbackIntervalsMs" : {
+    "max" : 16.666666670062114,
+    "p50" : 16.666666666424135,
+    "p95" : 16.666666670062114,
+    "p99" : 16.666666670062114
+  },
+  "callbacks" : 480,
+  "device" : "iPhone Duo",
+  "durationSeconds" : 8,
+  "footprintMiB" : {
+    "end" : 22.43988037109375,
+    "sampledPeak" : 22.76800537109375,
+    "start" : 22.64300537109375
+  },
+  "intervalsOver33_4ms" : 0,
+  "meanCallbacksPerSecond" : 60,
+  "peakCounts" : {
+    "effectNodes" : 11,
+    "enemies" : 9,
+    "shots" : 6
+  },
+  "playfieldPoints" : [
+    951,
+    580
+  ],
+  "requestedRefreshHz" : 60,
+  "room" : 23,
+  "updateWorkMs" : {
+    "max" : 4.7610833316866774,
+    "p50" : 0.50666666720644571,
+    "p95" : 0.75870833461522125,
+    "p99" : 0.99904166927444749
+  },
+  "warmupSeconds" : 1
+}

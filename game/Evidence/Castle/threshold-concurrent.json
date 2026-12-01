@@ -1,0 +1,88 @@
+{
+  "appOS": "Version 27.2 (Build 24B91016s)",
+  "biome": "grove",
+  "build": "Debug",
+  "callbackIntervalsMs": {
+    "max": 147.10333333277958,
+    "p50": 16.666666666424135,
+    "p95": 16.666666670062114,
+    "p99": 16.666666670062114
+  },
+  "callbacks": 472,
+  "device": "iPhone Duo",
+  "durationSeconds": 8,
+  "footprintMiB": {
+    "end": 24.783653259277344,
+    "sampledPeak": 24.783653259277344,
+    "start": 23.643028259277344
+  },
+  "geometry": {
+    "allLandingsVisible": true,
+    "groundY": 440.5,
+    "landingEndpointsInView": [
+      [
+        100.60636138916016,
+        440.5000305175781,
+        850.5435180664062,
+        440.5000305175781
+      ],
+      [
+        337.2579345703125,
+        374.89361572265625,
+        452.2191162109375,
+        374.89361572265625
+      ]
+    ],
+    "lowestRushCharge": 1,
+    "player": [
+      48,
+      12
+    ],
+    "pointsPerWorldUnit": 2.3430851063829787,
+    "room": 0,
+    "sceneBoundsInWindow": [
+      0,
+      0,
+      951,
+      669
+    ],
+    "scenePoints": [
+      951,
+      669
+    ],
+    "simulationTime": 0,
+    "touchSafeBounds": [
+      0,
+      0,
+      951,
+      635
+    ],
+    "touchTargets": [],
+    "windowPoints": [
+      0,
+      0,
+      951,
+      669
+    ]
+  },
+  "intervalsOver33_4ms": 1,
+  "meanCallbacksPerSecond": 59,
+  "peakCounts": {
+    "effectNodes": 6,
+    "enemies": 0,
+    "shots": 0
+  },
+  "playfieldPoints": [
+    951,
+    669
+  ],
+  "requestedRefreshHz": 60,
+  "room": 0,
+  "updateWorkMs": {
+    "max": 106.45387499971548,
+    "p50": 0.06487500286311843,
+    "p95": 0.12458333367248997,
+    "p99": 0.5179583313292824
+  },
+  "warmupSeconds": 1
+}

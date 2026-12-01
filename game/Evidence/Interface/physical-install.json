@@ -1,0 +1,12 @@
+{
+  "bundleIdentifier": "games.lumenworks.roomrush",
+  "version": "1.0",
+  "build": "3",
+  "installation": "success",
+  "launch": "success",
+  "innerDisplayCapturePixels": [
+    2853,
+    2007
+  ],
+  "screen": "Title offered Resume shift for the pre-existing Room 05, Ash Exchange."
+}
